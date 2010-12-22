@@ -1,4 +1,5 @@
 #summary Downloading AndroidAnnotations
+#labels Featured
 
 = Introduction =
 
