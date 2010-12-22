@@ -1,0 +1,32 @@
+#summary Downloading AndroidAnnotations
+
+= Introduction =
+
+AndroidAnnotations is available as a JAR artifact in a Maven repository, that is hosted on this project's SVN repository.
+
+= Details =
+
+The latest JAR release can be downloaded [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/0.1.1/androidannotations-0.1.1.jar here].
+
+To add AndroidAnnotations to your project, you will need to add the following to your pom.xml :
+
+  # the AndroidAnnotations *dependency*
+{{{
+	<dependencies>
+		<dependency>
+			<groupId>com.googlecode.androidannotations</groupId>
+			<artifactId>androidannotations</artifactId>
+			<version>0.1.1</version>
+		</dependency>
+	</dependencies>
+}}}
+  # the AndroidAnnotations *repository*
+{{{
+    <repositories>
+        <repository>
+            <id>androidannotations-repository</id>
+            <name>androidannotations Maven2 repository</name>
+            <url>http://androidannotations.googlecode.com/svn/repository/</url>
+        </repository>
+    </repositories>
+}}}
