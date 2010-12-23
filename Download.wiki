@@ -7,7 +7,7 @@ AndroidAnnotations is available as a JAR artifact in a Maven repository, that is
 
 = Details =
 
-The latest JAR release can be downloaded [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/0.1.1/androidannotations-0.1.1.jar here].
+The latest JAR release can be downloaded [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/0.1.2/androidannotations-0.1.2.jar here].
 
 To add AndroidAnnotations to your project, you will need to add the following to your pom.xml :
 
@@ -17,7 +17,7 @@ To add AndroidAnnotations to your project, you will need to add the following to
 		<dependency>
 			<groupId>com.googlecode.androidannotations</groupId>
 			<artifactId>androidannotations</artifactId>
-			<version>0.1.1</version>
+			<version>0.1.2</version>
 		</dependency>
 	</dependencies>
 }}}
