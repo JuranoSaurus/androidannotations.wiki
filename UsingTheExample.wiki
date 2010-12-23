@@ -46,17 +46,17 @@ Edit the ~/.m2/settings.xml file :
 
 = Details =
 
-  # Checkout the [http://androidannotations.googlecode.com/svn/trunk/AndroidAnnotationProcessingExample AndroidAnnotationProcessingExample] project :
+  * Checkout the [http://androidannotations.googlecode.com/svn/trunk/AndroidAnnotationProcessingExample AndroidAnnotationProcessingExample] project :
 {{{
 svn checkout http://androidannotations.googlecode.com/svn/trunk/AndroidAnnotationProcessingExample
 }}}
 
-  # Generate the .factorypath file that Eclipse uses to enable Annotation Processing
+  * Generate the .factorypath file that Eclipse uses to enable Annotation Processing
 {{{
 mvn apt:eclipse
 }}}
 
-  # Import the Maven project into Eclipse
+  * Import the Maven project into Eclipse
 {{{
 File > Import... >  Maven > Existing Maven Projects > Browse (select the project folder) > Finish
 }}}
