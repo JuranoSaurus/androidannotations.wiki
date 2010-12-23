@@ -1,8 +1,8 @@
 #summary Instructions on how to open the example project
 
-= Introduction =
+= Prerequisites =
 
-You need the following software :
+== Installed software ==
 
   * JDK 1.6+ installed as required for Android development and Annotation Processing
   * Android SDK (r07) installed, preferably with all platforms, see http://developer.android.com/sdk/index.html
@@ -11,10 +11,38 @@ You need the following software :
   * Eclipse Galileo version 3.5+
   * Subversion
 
-And the following Eclipse plugins :
+== Installed Eclipse plugins ==
 
-[http://m2eclipse.sonatype.org/ M2Eclipse] version 0.12.0+ [http://m2eclipse.sonatype.org/sites/m2e update site]
-[http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/ m2eclipse-android-integration], [https://svn.codespot.com/a/eclipselabs.org/m2eclipse-android-integration/updates/m2eclipse-android-integration/ update site]
+  * [http://m2eclipse.sonatype.org/ M2Eclipse] version 0.12.0+ [http://m2eclipse.sonatype.org/sites/m2e update site]
+  * [http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/ m2eclipse-android-integration], [https://svn.codespot.com/a/eclipselabs.org/m2eclipse-android-integration/updates/m2eclipse-android-integration/ update site]
+
+Configure you settings.xml with the android.home variable, or your environement with ANDROID_HOME variable :
+
+== Tell Maven Android Plugin about the location of the SDK ==
+
+=== Either settings ANDROID_HOME environment variable ===
+
+Set environment variable ANDROID_HOME to the path of your installed Android SDK and add $ANDROID_HOME/tools to your $PATH. (or on Windows %ANBDROID_HOME%/tools) 
+
+=== Or configuring your ~/.m2/settings.xml ===
+
+{{{
+<settings>
+  [...]
+  <profiles>
+    <profile>
+      <id>android</id>
+      <properties>
+        <android.home>/path/to/android-sdk-linux_x86</android.home>
+      </properties>
+    </profile>
+  </profiles>
+
+  <activeProfiles>
+    <activeProfile>android</activeProfile>
+  </activeProfiles>
+</settings>
+}}}
 
 = Details =
 
