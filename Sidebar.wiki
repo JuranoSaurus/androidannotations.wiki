@@ -1,5 +1,4 @@
-
   * [Configuring Configuring an Android project]
   * [Download Downloading AndroidAnnotations]
-  * [AndroidAnnotationProcessingExample The example project]
+  * [HelloWorldEclipse HelloWorld in Eclipse]
   * [MaintainerInstructions Maintainer Instructions]
