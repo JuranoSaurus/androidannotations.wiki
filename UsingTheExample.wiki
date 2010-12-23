@@ -58,5 +58,5 @@ mvn apt:eclipse
 
   # Import the Maven project into Eclipse
 {{{
-File > Import... >  Maven > Existing Maven Projects > Browse (select the project folder > Finish
+File > Import... >  Maven > Existing Maven Projects > Browse (select the project folder) > Finish
 }}}
