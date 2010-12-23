@@ -1,6 +1,6 @@
 #summary Maintainer Instructions
 
-= Making a release =
+= Releasing =
 
 Add the scm user informations to your Settings.xml
 {{{
@@ -19,8 +19,11 @@ Add the scm user informations to your Settings.xml
 </settings>
 }}}
 
+
+
 Enter the following commands :
 {{{
+svn checkout https://androidannotations.googlecode.com/svn/trunk/AndroidAnnotations .
 mvn release:prepare
 mvn release:perform
 }}}
