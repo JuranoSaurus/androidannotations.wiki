@@ -8,7 +8,7 @@
   * Android SDK (r07) installed, preferably with all platforms, see http://developer.android.com/sdk/index.html
   * Android Developer Tools plug-in version 0.9.9+
   * [http://maven.apache.org Maven] 2.2.1+, see [http://maven.apache.org/download.html installation instructions]
-  * Eclipse Galileo version 3.5+
+  * [http://www.eclipse.org Eclipse] Galileo version 3.5+
   * Subversion
 
 == Installed Eclipse plugins ==
