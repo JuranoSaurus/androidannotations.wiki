@@ -23,6 +23,8 @@ Add the scm user informations to your Settings.xml
 
 Enter the following commands :
 {{{
+mkdir release
+cd release
 svn checkout https://androidannotations.googlecode.com/svn/trunk/AndroidAnnotations .
 mvn release:prepare
 mvn release:perform
