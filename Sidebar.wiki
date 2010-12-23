@@ -1,0 +1,5 @@
+
+  * [Configuring Configuring an Android project]
+  * [Download Downloading AndroidAnnotations]
+  * [AndroidAnnotationProcessingExample The example project]
+  * [MaintainerInstructions Maintainer Instructions]
