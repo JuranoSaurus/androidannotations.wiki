@@ -1,0 +1,12 @@
+#summary How to play with the HelloWorld Eclipse project
+
+= Instructions =
+
+This project is mainly used as a test project to see AndroidAnnotations effects. Therefor, it should not be imported as a standalone.
+
+  * Checkout AndroidAnnotations : http://androidannotations.googlecode.com/svn/trunk/AndroidAnnotations/
+  * Run "mvn install" to install the last snapshot in your local repository
+
+  * Checkout HelloWorldEclipse : http://androidannotations.googlecode.com/svn/trunk/HelloWorldEclipse/
+
+  * Import the project into Eclipse, as with any project. Please note that the M2_REPO variable should be set in your eclipse environment, pointing to your Maven2 repository. I don't use Maven2 directly with HelloWorldEclipse, mainly for integration issues (I promess, I tried hard, but there is still a lot of mess..)
