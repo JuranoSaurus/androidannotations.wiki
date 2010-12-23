@@ -17,5 +17,4 @@ Do the following to use the annotation processor within the Eclipse IDE:
   * Go to "Java Compiler - Annotation Processing" and choose "Enable annotation processing"
   * Go to "Java Compiler - Annotation Processing - Factory Path" and add the AndroidAnnotations.jar JAR
   * Confirm the workspace rebuild
-
   * You can start using AndroidAnnotations and you now should see any annotation problems as regular error markers within the editor and in the "Problem" view.
