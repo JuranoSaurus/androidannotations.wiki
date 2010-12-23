@@ -45,4 +45,6 @@ Set environment variable ANDROID_HOME to the path of your installed Android SDK 
 = Details =
 
   # Checkout the [http://androidannotations.googlecode.com/svn/trunk/AndroidAnnotationProcessingExample AndroidAnnotationProcessingExample] project :
-{{{svn checkout http://androidannotations.googlecode.com/svn/trunk/AndroidAnnotationProcessingExample}}}
+{{{
+svn checkout http://androidannotations.googlecode.com/svn/trunk/AndroidAnnotationProcessingExample
+}}}
