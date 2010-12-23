@@ -6,7 +6,6 @@
 
   * JDK 1.6+ installed as required for Android development and Annotation Processing
   * Android SDK (r07) installed, preferably with all platforms, see http://developer.android.com/sdk/index.html
-  * Android Developer Tools plug-in version 0.9.9+
   * [http://maven.apache.org Maven] 2.2.1+, see [http://maven.apache.org/download.html installation instructions]
   * [http://www.eclipse.org Eclipse] Galileo version 3.5+
   * Subversion
@@ -15,6 +14,7 @@
 
   * [http://m2eclipse.sonatype.org/ M2Eclipse] version 0.12.0, using the [http://m2eclipse.sonatype.org/sites/m2e update site]
   * [http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/ m2eclipse-android-integration], using the [https://svn.codespot.com/a/eclipselabs.org/m2eclipse-android-integration/updates/m2eclipse-android-integration/ update site]
+  * [http://developer.android.com/sdk/eclipse-adt.html Android Developer Tools] version 0.9.9+
 
 == Tell Maven Android Plugin about the location of the SDK ==
 
