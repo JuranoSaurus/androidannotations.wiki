@@ -16,8 +16,6 @@
   * [http://m2eclipse.sonatype.org/ M2Eclipse] version 0.12.0+ [http://m2eclipse.sonatype.org/sites/m2e update site]
   * [http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/ m2eclipse-android-integration], [https://svn.codespot.com/a/eclipselabs.org/m2eclipse-android-integration/updates/m2eclipse-android-integration/ update site]
 
-Configure you settings.xml with the android.home variable, or your environement with ANDROID_HOME variable :
-
 == Tell Maven Android Plugin about the location of the SDK ==
 
 === Either settings ANDROID_HOME environment variable ===
