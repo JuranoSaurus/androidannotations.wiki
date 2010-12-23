@@ -13,8 +13,8 @@
 
 == Installed Eclipse plugins ==
 
-  * [http://m2eclipse.sonatype.org/ M2Eclipse] version 0.12.0+ [http://m2eclipse.sonatype.org/sites/m2e update site]
-  * [http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/ m2eclipse-android-integration], [https://svn.codespot.com/a/eclipselabs.org/m2eclipse-android-integration/updates/m2eclipse-android-integration/ update site]
+  * [http://m2eclipse.sonatype.org/ M2Eclipse] version 0.12.0, using the [http://m2eclipse.sonatype.org/sites/m2e update site]
+  * [http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/ m2eclipse-android-integration], using the [https://svn.codespot.com/a/eclipselabs.org/m2eclipse-android-integration/updates/m2eclipse-android-integration/ update site]
 
 == Tell Maven Android Plugin about the location of the SDK ==
 
