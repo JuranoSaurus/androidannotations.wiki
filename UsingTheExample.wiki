@@ -48,3 +48,13 @@ Set environment variable ANDROID_HOME to the path of your installed Android SDK 
 {{{
 svn checkout http://androidannotations.googlecode.com/svn/trunk/AndroidAnnotationProcessingExample
 }}}
+
+  # Generate the .factorypath file that Eclipse uses to enable Annotation Processing
+{{{
+mvn apt:eclipse
+}}}
+
+  # Import the Maven project into Eclipse
+{{{
+File > Import... >  Maven > Existing Maven Projects > Browse (select the project folder > Finish
+}}}
