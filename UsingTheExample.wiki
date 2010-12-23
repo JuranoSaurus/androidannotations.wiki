@@ -1,0 +1,23 @@
+#summary Instructions on how to open the example project
+
+= Introduction =
+
+You need the following software :
+
+  * JDK 1.6+ installed as required for Android development and Annotation Processing
+  * Android SDK (r07) installed, preferably with all platforms, see http://developer.android.com/sdk/index.html
+  * Android Developer Tools plug-in version 0.9.9+
+  * [http://maven.apache.org Maven] 2.2.1+, see [http://maven.apache.org/download.html installation instructions]
+  * Eclipse Galileo version 3.5+
+  * Subversion
+
+And the following Eclipse plugins :
+
+[http://m2eclipse.sonatype.org/ M2Eclipse] version 0.12.0+ [http://m2eclipse.sonatype.org/sites/m2e update site]
+[http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/ m2eclipse-android-integration], [https://svn.codespot.com/a/eclipselabs.org/m2eclipse-android-integration/updates/m2eclipse-android-integration/ update site]
+
+= Details =
+
+Checkout the AndroidAnnotationProcessingExample project :
+
+svn checkout http://androidannotations.googlecode.com/svn/trunk/AndroidAnnotationProcessingExample
