@@ -15,7 +15,6 @@ Do the following to use the annotation processor within the Eclipse IDE:
   * Go to "Java Build Path - Libraries" and add the AndroidAnnotations.jar JAR
   * Go to "Java Compiler" and make sure, that "Compiler compliance level" is set to "1.6". Otherwise the processor won't be activated
   * Go to "Java Compiler - Annotation Processing" and choose "Enable annotation processing"
-  * Go to "Java Compiler - Annotation Processing - Generated source directory" and replace ".apt_generated" by "gen" (or whichever folder where you wanna put the generated files)
   * Go to "Java Compiler - Annotation Processing - Factory Path" and add the AndroidAnnotations.jar JAR
   * Confirm the workspace rebuild
 
