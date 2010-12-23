@@ -16,13 +16,15 @@
   * [http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/ m2eclipse-android-integration], using the [https://svn.codespot.com/a/eclipselabs.org/m2eclipse-android-integration/updates/m2eclipse-android-integration/ update site]
   * [http://developer.android.com/sdk/eclipse-adt.html Android Developer Tools] version 0.9.9+
 
-== Tell Maven Android Plugin about the location of the SDK ==
+== Location of the Android SDK ==
 
-=== Either settings ANDROID_HOME environment variable ===
+The [http://code.google.com/p/maven-android-plugin Maven Android Plugin] needs to know where your Android SDK is located. There are two ways to do so :
+
+=== Setting the ANDROID_HOME environment variable ===
 
 Set environment variable ANDROID_HOME to the path of your installed Android SDK and add $ANDROID_HOME/tools to your $PATH. (or on Windows %ANBDROID_HOME%/tools) 
 
-=== Or configuring your ~/.m2/settings.xml ===
+=== Configuring your ~/.m2/settings.xml ===
 
 {{{
 <settings>
