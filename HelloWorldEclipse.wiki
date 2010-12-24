@@ -6,6 +6,6 @@ HelloWorldEclipse is mainly used as a test project to see AndroidAnnotations eff
 
   * Checkout AndroidAnnotations : http://androidannotations.googlecode.com/svn/trunk/AndroidAnnotations/
   * Run "mvn package" to create the jar in the target folder of the AndroidAnnotations project
-  * Import the project AndroidAnnotations into Eclipse.
+  * Import the AndroidAnnotations project into Eclipse, as a Maven project (using M2Eclipse)
   * Checkout HelloWorldEclipse : http://androidannotations.googlecode.com/svn/trunk/HelloWorldEclipse/
   * Import the HelloWorldEclipse project into Eclipse.
