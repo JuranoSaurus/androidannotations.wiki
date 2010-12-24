@@ -2,7 +2,7 @@
 
 = Instructions =
 
-HelloWorldEclipse is mainly used as a test project to see AndroidAnnotations effects. Therefor, it should not be imported as a standalone.
+HelloWorldEclipse is mainly used as a test project to see AndroidAnnotations effects. Therefore, it should not be imported as a standalone.
 
   * Checkout AndroidAnnotations : http://androidannotations.googlecode.com/svn/trunk/AndroidAnnotations/
   * Run "mvn package" to create the jar in the target folder of the AndroidAnnotations project
