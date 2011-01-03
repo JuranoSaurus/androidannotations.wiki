@@ -1,6 +1,6 @@
   * [GettingStarted Getting Started]
-    * [Download Downloading AndroidAnnotations]
-    * [Configuring Configuring an Android project]
+    * [Download Download AndroidAnnotations]
+    * [Configuring Configure an Android project]
     * [FirstActivity Annotate your first activity]
   * [Roadmap Roadmap]
   * How it works
