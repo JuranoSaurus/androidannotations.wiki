@@ -1,10 +1,10 @@
-#summary One-sentence summary of this page.
+#summary How to get started with AndroidAnnotations
 #labels Featured
 
-
-    * [Download Downloading AndroidAnnotations]
-    * [Configuring Configuring an Android project]
-    * [FirstActivity Annotate your first activity]
+To get started with AndroidAnnotations, you just have to follow these 3 easy steps :
 
 
+== [Download Download] AndroidAnnotations ==
+== [Configuring Configure] an Android project ==
+== [FirstActivity Annotate] your first activity ==
 
