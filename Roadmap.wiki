@@ -1,15 +1,37 @@
-#summary Roadmap
+#summary Feature roadmap
 
-Target for 1.0 release (*not implemented yet!*):
+= Feature roadmap =
 
+== Current release ==
+@Layout, @UiView (will be changed to @ViewById), @Click
+
+== 0.3 release ==
+@ViewById, @Value (String, String array, Color)
+
+== 0.4 release ==
+@Extra (all Extra types, including primitive and wrapper types, as well as Parcelable and Serializable objects)
+
+== 0.5 release ==
+@SystemService
+
+== 0.6 release ==
+@UiThread and @Background (using java.lang.Thread)
+
+== 0.7 release ==
+@Background using something more efficient than java.lang.Thread (executors ? cf ASyncTask)
+
+== 0.8 release ==
+More @Value types (dimensions, drawable, raw resources, etc)
+
+== 1.0 release ==
 {{{
 @Layout(R.layout.main)
 public class MyActivity extends Activity {
 
-    @UiView
+    @ViewById
     EditText edit;
         
-    @UiView(R.id.myTv)
+    @ViewById(R.id.myTv)
     TextView text;
 
     @Value(R.string.hello)
@@ -19,24 +41,27 @@ public class MyActivity extends Activity {
     Color someColor;
 
     @Extra("someExtra")
-    Long myExtra;
+    long myExtra = Constants.SOME_DEFAULT_VALUE
 
-    @Service
+    @SystemService
     LocationManager locationManager;
 
-    @Service
+    @SystemService
     TelephonyManager telephonyManager;
     
-    @Override
-    public void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        
-        text.setText("Yahooo !");
-    }
- 
     @Click
-    public void myButton() {
-      // Do something
-    }
+    public void myButton() {}
+
+    @Click(R.id.mySecondButton)
+    public void someMethod() {}
+
+    @UiThread
+    public void someWorkToDoInUiThread() {}
+
+    @Background
+    public void someWorkInBackground(Object someParameter) {}
 }
 }}}
+
+== After 1.0 release ==
+Who knows... What about trying to add dependency injection using Guice at compile time, in a very way similar to what Gin does with GWT ? Gin uses GWT APIs, but the principles should remain close.
