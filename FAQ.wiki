@@ -12,6 +12,6 @@ In fact, I have used and contributed a [http://code.google.com/p/roboguice/peopl
 
 `AndroidAnnotations` and `RoboGuice` do not compete, but are rather complementary, depending on your needs.
 
-== @UiView and @Click look very similar to GWTs @UiField and @UiHandler, don't they ? ==
+== `@UiView` and `@Click` look very similar to GWTs `@UiField` and `@UiHandler`, don't they ? ==
 
 Sure. GWTs UiBinder is quite a good framework, so why not use some of its ideas ?
