@@ -2,13 +2,9 @@
 #labels Featured
 
 
+    * [Download Downloading AndroidAnnotations]
+    * [Configuring Configuring an Android project]
+    * [FirstActivity Annotate your first activity]
 
 
 
-
-
-
-You just have to register `MyActivity_` instead of `MyActivity` in your manifest :
-{{{
-<activity android:name=".MyActivity_" />
-}}}
