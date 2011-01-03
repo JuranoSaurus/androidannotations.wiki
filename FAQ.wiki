@@ -4,6 +4,10 @@
 
 [http://code.google.com/p/roboguice RoboGuice] is a great project that enables dependency injection on Android, using Guice. It also provides specific annotations that are very similar to  `AndroidAnnotations` ones (injection of views, etc).
 
+However, `RoboGuice` read those annotations at *runtime*, and inject the fields using reflection, which may impact the runtime *performances*.
+
+`AndroidAnnotations` generates the boilerplate code in subclasses at *compile time*, which obviously leads to *no runtime impact* on performances.
+
 In fact, I have used and contributed a [http://code.google.com/p/roboguice/people/list little bit] to `RoboGuice`, which is why `AndroidAnnotations` usage looks similar.
 
-However, `RoboGuice` read those annotations at *runtime*, and inject the fields using reflection, which may impact runtime performances. `AndroidAnnotations` 
+`AndroidAnnotations` and `RoboGuice` do not compete, but are rather complementary, depending on your needs.
