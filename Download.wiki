@@ -3,15 +3,15 @@
 
  = [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/0.1.4/androidannotations-0.1.4.jar Download AndroidAnnotations 0.1.4] =
 
-= Introduction =
+== Or Download Previous Releases ==
 
-AndroidAnnotations is available as a JAR artifact in a Maven repository, that is hosted on this project's SVN repository.
+AndroidAnnotations is available as a JAR artifact in a Maven 2 repository, that is hosted on this project's SVN repository.
 
-= Details =
+You can find our official releases at
 
-== Manual Download ==
-
-The latest JAR release can be [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/0.1.4/androidannotations-0.1.4.jar downloaded here].
+<font size="3">
+[http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/]
+</font>
 
 == Maven ==
 
