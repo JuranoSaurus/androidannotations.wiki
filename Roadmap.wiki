@@ -34,8 +34,8 @@ public class MyActivity extends Activity {
         text.setText("Yahooo !");
     }
  
-    @Click(R.id.myButton)
-    public void myButtonWasClicked(View myButton) {
+    @Click
+    public void myButton() {
       // Do something
     }
 }
