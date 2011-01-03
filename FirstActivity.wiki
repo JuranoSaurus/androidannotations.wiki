@@ -1,7 +1,25 @@
-#summary One-sentence summary of this page.
+#summary A brief example of what AndroidAnnotations does
 
+  * Create a new activity (or use an already existing one)
+  * Use @Layout, @UiView and @Click following this example :
+{{{
+@Layout(R.layout.main)
+public class MyActivity extends Activity {
 
-You just have to register `MyActivity_` instead of `MyActivity` in your manifest :
+    @UiView
+    EditText myInput;
+        
+    @UiView(R.id.myTextView)
+    TextView textView;
+        
+    @Click(R.id.myButton)
+    void myButtonWasClicked(View myButton) {
+         String name = myInput.getText().toString();
+    	 textView.setText("Hello "+name);
+    }
+}
+}}}
+  * Register `MyActivity_` instead of `MyActivity` in your manifest :
 {{{
 <activity android:name=".MyActivity_" />
 }}}
