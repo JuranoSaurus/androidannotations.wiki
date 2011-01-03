@@ -2,7 +2,7 @@
 
 = Feature roadmap =
 
-== Current release ==
+== Already supported features ==
 `@Layout`, `@UiView` (will be changed to `@ViewById`), @Click
 
 == 0.3 release ==
