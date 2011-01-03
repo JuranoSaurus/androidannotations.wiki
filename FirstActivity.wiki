@@ -1,7 +1,7 @@
 #summary A brief example of what AndroidAnnotations does
 
   * Create a new activity (or use an already existing one)
-  * Use @Layout, `@UiView` and @Click following this example :
+  * Use @Layout, `@UiView` and @Click on the activity, following this example :
 {{{
 @Layout(R.layout.main)
 public class MyActivity extends Activity {
@@ -23,3 +23,5 @@ public class MyActivity extends Activity {
 {{{
 <activity android:name=".MyActivity_" />
 }}}
+
+You should *always* register your activity with a *_* suffix in the Android Manifest. This is because `AndroidAnnotations` generates a subclass for each annotated activity.
