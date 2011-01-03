@@ -1,3 +1,9 @@
 #summary Frequently Asked Questions
 
-== How do you compare to RoboGuice ? ==
+== How do you compare to [http://code.google.com/p/roboguice RoboGuice] ? ==
+
+[http://code.google.com/p/roboguice RoboGuice] is a great project that enables dependency injection on Android, using Guice. It also provides specific annotations that are very similar to  `AndroidAnnotations` ones (injection of views, etc).
+
+In fact, I have used and contributed a [http://code.google.com/p/roboguice/people/list little bit] to `RoboGuice`, which is why `AndroidAnnotations` usage looks similar.
+
+However, `RoboGuice` read those annotations at *runtime*, and inject the fields using reflection, which may impact runtime performances. `AndroidAnnotations` 
