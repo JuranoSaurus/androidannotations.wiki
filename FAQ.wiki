@@ -16,9 +16,9 @@ However, `RoboGuice` read those annotations at *runtime*, and inject the fields 
 
 `AndroidAnnotations` generates the boilerplate code in subclasses at *compile time*, which obviously leads to *no runtime impact* on performances.
 
-In fact, I have used and contributed a [http://code.google.com/p/roboguice/people/list little bit] to `RoboGuice`, which is why `AndroidAnnotations` usage looks similar.
-
 `AndroidAnnotations` and `RoboGuice` do not compete, but are rather complementary, depending on your needs.
+
+To be honest, I have used and contributed a [http://code.google.com/p/roboguice/people/list little bit] to `RoboGuice`, which is why `AndroidAnnotations` usage looks similar.
 
 == `@UiView` and `@Click` look very similar to GWTs `@UiField` and `@UiHandler`, don't they ? ==
 
