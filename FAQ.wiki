@@ -11,7 +11,6 @@ Some people will argue that generating code should be avoided as much as possibl
 == Why generate subclasses instead of directly modifying the activities ? ==
 Because Java's Annotation Processing Tool does not allow code modification. The only exception to that rule is [http://projectlombok.org/ project Lombok], which is great but is not to work on all Java compilers.
 
-
 == How do you compare to [http://code.google.com/p/roboguice RoboGuice] ? ==
 
 [http://code.google.com/p/roboguice RoboGuice] is a great project that enables dependency injection on Android, using Guice. It also provides specific annotations that are very similar to  `AndroidAnnotations` ones (injection of views, etc).
