@@ -5,7 +5,7 @@
 
 == Or Download Previous Releases ==
 
-AndroidAnnotations is available as a JAR artifact in a Maven 2 repository, that is hosted on this project's SVN repository.
+`AndroidAnnotations` is available as a JAR artifact in a Maven 2 repository, that is hosted on this project's SVN repository.
 
 You can find our official releases [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/ on the repository].
 
