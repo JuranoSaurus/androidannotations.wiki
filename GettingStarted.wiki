@@ -4,7 +4,6 @@
 To get started with AndroidAnnotations, you just have to follow these 3 easy steps :
 
 
-== [Download Download] AndroidAnnotations ==
+== [Download Download] `AndroidAnnotations` ==
 == [Configuring Configure] an Android project ==
 == [FirstActivity Annotate] your first activity ==
-
