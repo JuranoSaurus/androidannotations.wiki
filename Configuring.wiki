@@ -1,15 +1,8 @@
 #summary Configuring your project to add the annotation processor
-= Introduction =
 
-This documentation is highly inspired (not to say c&p) from the [http://docs.jboss.org/hibernate/validator/4.1/reference/en-US/html/ch08.html Hibernate Validation Annotation Processor]
+= Configuring Eclipse =
 
-= Details =
-
-== IDE Builds ==
-
-=== Eclipse ===
-
-Do the following to use the annotation processor within the Eclipse IDE:
+Do the following to use `AndroidAnnotations` within the Eclipse IDE:
 
   * Right-click your project, choose "Properties"
   * Go to "Java Build Path - Libraries" and add the AndroidAnnotations.jar JAR
@@ -18,3 +11,8 @@ Do the following to use the annotation processor within the Eclipse IDE:
   * Go to "Java Compiler - Annotation Processing - Factory Path" and add the AndroidAnnotations.jar JAR
   * Confirm the workspace rebuild
   * You can start using AndroidAnnotations and you now should see any annotation problems as regular error markers within the editor and in the "Problem" view.
+
+
+
+
+This documentation is highly inspired (not to say c&p) from the [http://docs.jboss.org/hibernate/validator/4.1/reference/en-US/html/ch08.html Hibernate Validation Annotation Processor]
