@@ -1,7 +1,7 @@
 #summary A brief example of what AndroidAnnotations does
 
   * Create a new activity (or use an already existing one)
-  * Use @Layout, @UiView and @Click following this example :
+  * Use @Layout, `@UiView` and @Click following this example :
 {{{
 @Layout(R.layout.main)
 public class MyActivity extends Activity {
