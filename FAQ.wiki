@@ -11,3 +11,7 @@ However, `RoboGuice` read those annotations at *runtime*, and inject the fields 
 In fact, I have used and contributed a [http://code.google.com/p/roboguice/people/list little bit] to `RoboGuice`, which is why `AndroidAnnotations` usage looks similar.
 
 `AndroidAnnotations` and `RoboGuice` do not compete, but are rather complementary, depending on your needs.
+
+== @UiView and @Click look very similar to GWTs @UiField and @UiHandler, don't they ? ==
+
+Sure. GWTs UiBinder is quite a good framework, so why not use some of its ideas ?
