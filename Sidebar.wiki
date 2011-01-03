@@ -4,7 +4,7 @@
     * [FirstActivity Annotate] your first activity
   * [Roadmap Roadmap]
   * How it works
-  * FAQ
+  * [FAQ FAQ]
   * Working on `AndroidAnnotations`
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [MaintainerInstructions Maintainer Instructions]
