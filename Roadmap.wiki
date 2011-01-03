@@ -3,22 +3,22 @@
 = Feature roadmap =
 
 == Current release ==
-@Layout, @UiView (will be changed to @ViewById), @Click
+`@Layout`, `@UiView` (will be changed to `@ViewById`), @Click
 
 == 0.3 release ==
-@ViewById, @Value (String, String array, Color)
+`@ViewById`, @Value (String, String array, Color)
 
 == 0.4 release ==
 @Extra (all Extra types, including primitive and wrapper types, as well as Parcelable and Serializable objects)
 
 == 0.5 release ==
-@SystemService
+`@SystemService`
 
 == 0.6 release ==
-@UiThread and @Background (using java.lang.Thread)
+`@UiThread` and `@Background` (using java.lang.Thread)
 
 == 0.7 release ==
-@Background using something more efficient than java.lang.Thread (executors ? cf ASyncTask)
+@Background using something more efficient than java.lang.Thread (executors ? cf `ASyncTask`)
 
 == 0.8 release ==
 More @Value types (dimensions, drawable, raw resources, etc)
