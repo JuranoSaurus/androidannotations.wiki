@@ -8,6 +8,9 @@ Some people will argue that generating code should be avoided as much as possibl
   * Android does not (yet) provide quick reflection and dynamic code generation. Which means that we are currently have the choice with either *slow reflection*/Java dynamic proxies (limited to implementing interfaces), or generating code.
   * Most tools and IDEs *integrate seamlessly* with Java's Annotation Processing Tool : Maven, Ant, Eclipse, Netbeans...
 
+== Why generate subclasses instead of directly modifying the activities ? ==
+Because Java's Annotation Processing Tool does not allow code modification. The only exception to that rule is [http://projectlombok.org/ project Lombok], which is great but is not to work on all Java compilers.
+
 
 == How do you compare to [http://code.google.com/p/roboguice RoboGuice] ? ==
 
