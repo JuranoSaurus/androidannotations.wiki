@@ -13,7 +13,7 @@ You can find our official releases [http://androidannotations.googlecode.com/svn
 
 If you use Maven with your Android project, you will need to add the following to your pom.xml :
 
-  # the AndroidAnnotations *dependency*
+  # the `AndroidAnnotations` *dependency*
 {{{
 	<dependencies>
 		<dependency>
@@ -23,7 +23,7 @@ If you use Maven with your Android project, you will need to add the following t
 		</dependency>
 	</dependencies>
 }}}
-  # the AndroidAnnotations *repository*
+  # the `AndroidAnnotations` *repository*
 {{{
     <repositories>
         <repository>
