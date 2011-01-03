@@ -1,5 +1,13 @@
 #summary Frequently Asked Questions
 
+== Generating code ? Yuk! C'mon man, it's 2011 ==
+Some people will argue that generating code should be avoided as much as possible. Here are the reasons why I think it can still be a good idea :
+
+  * Thanks to Java6's Annotation Processing Tool, the code is automatically generated each time you compile. Which means the generated code is *always up to date*.
+  * Android does not (yet) provide quick reflection and dynamic code generation. Which means that we are currently have the choice with either slow reflection/Java dynamic proxies (limited to implementing interfaces), or generating code.
+  * Most tools and IDE integrate seamlessly with Java's Annotation Processing Tool : Maven, Ant, Eclipse, Netbeans...
+
+
 == How do you compare to [http://code.google.com/p/roboguice RoboGuice] ? ==
 
 [http://code.google.com/p/roboguice RoboGuice] is a great project that enables dependency injection on Android, using Guice. It also provides specific annotations that are very similar to  `AndroidAnnotations` ones (injection of views, etc).
