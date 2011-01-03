@@ -1,0 +1,42 @@
+#summary Roadmap
+
+Target for 1.0 release (*not implemented yet!*):
+
+{{{
+@Layout(R.layout.main)
+public class MyActivity extends Activity {
+
+    @UiView
+    EditText edit;
+        
+    @UiView(R.id.myTv)
+    TextView text;
+
+    @Value(R.string.hello)
+    String hello;
+
+    @Value(R.color.myColor)
+    Color someColor;
+
+    @Extra("someExtra")
+    Long myExtra;
+
+    @Service
+    LocationManager locationManager;
+
+    @Service
+    TelephonyManager telephonyManager;
+    
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        
+        text.setText("Yahooo !");
+    }
+ 
+    @Click(R.id.myButton)
+    public void myButtonWasClicked(View myButton) {
+      // Do something
+    }
+}
+}}}
