@@ -6,7 +6,7 @@ Do the following to use `AndroidAnnotations` within the Eclipse IDE:
 
   * Right-click your project, choose "Properties"
   * Go to "Java Build Path - Libraries" and add the [Download AndroidAnnotations.jar] JAR
-  * Go to "Java Compiler" and make sure, that "Compiler compliance level" is set to "1.6". Otherwise the processor won't be activated
+  * Go to "Java Compiler" and make sure that "Compiler compliance level" is set to "1.6", otherwise the processor won't be activated
   * Go to "Java Compiler - Annotation Processing" and choose "Enable annotation processing"
   * Go to "Java Compiler - Annotation Processing - Factory Path" and add the AndroidAnnotations.jar JAR
   * Confirm the workspace rebuild
