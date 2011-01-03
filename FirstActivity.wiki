@@ -20,9 +20,9 @@ public class MyActivity extends Activity {
 }
 }}}
   * Save the file (Eclipse will compile it, and generate a subclass of your activity)
-  * Register `MyActivity_` instead of `MyActivity` in your manifest :
+  * *Very important*: register `MyActivity_` instead of `MyActivity` in your manifest :
 {{{
 <activity android:name=".MyActivity_" />
 }}}
 
-*Attention*: you should *always* register your activity with a "`_`" suffix in the Android Manifest. This is because `AndroidAnnotations` *generates a subclass* for each annotated activity.
+You should *always* register your activity with a "`_`" suffix in the Android Manifest. This is because `AndroidAnnotations` *generates a subclass* for each annotated activity.
