@@ -1,1 +1,13 @@
 #summary One-sentence summary of this page.
+
+
+
+
+
+
+
+
+You just have to register `MyActivity_` instead of `MyActivity` in your manifest :
+{{{
+<activity android:name=".MyActivity_" />
+}}}
