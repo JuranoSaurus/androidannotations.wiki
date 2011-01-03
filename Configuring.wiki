@@ -1,6 +1,6 @@
 #summary Configuring your project to add the annotation processor
 
-Once you have [Downloading downloaded] AndroidAnnotations, you may add it to your projects.
+Once you have [Download downloaded] `AndroidAnnotations`, you may add it to your projects.
 
 = Configuring Eclipse =
 
