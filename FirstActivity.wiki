@@ -24,4 +24,4 @@ public class MyActivity extends Activity {
 <activity android:name=".MyActivity_" />
 }}}
 
-*Attention*: you should *always* register your activity with a "`_`" suffix in the Android Manifest. This is because `AndroidAnnotations` generates a subclass for each annotated activity.
+*Attention*: you should *always* register your activity with a "`_`" suffix in the Android Manifest. This is because `AndroidAnnotations` *generates a subclass* for each annotated activity.
