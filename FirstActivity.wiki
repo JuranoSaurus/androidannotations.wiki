@@ -1,5 +1,7 @@
 #summary A brief example of what AndroidAnnotations does
 
+Now that your project is [Configuring configured] to use AndroidAnnotations, let's have fun with it!
+
   * Create a new activity (or use an already existing one)
   * Use @Layout, `@UiView` and @Click on the activity, following this example :
 {{{
