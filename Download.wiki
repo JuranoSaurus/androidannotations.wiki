@@ -1,6 +1,8 @@
 #summary Downloading AndroidAnnotations
 #labels Featured
 
+ = [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/0.1.4/androidannotations-0.1.4.jar Download AndroidAnnotations 0.1.4] =
+
 = Introduction =
 
 AndroidAnnotations is available as a JAR artifact in a Maven repository, that is hosted on this project's SVN repository.
