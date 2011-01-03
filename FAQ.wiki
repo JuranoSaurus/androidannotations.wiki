@@ -1,0 +1,3 @@
+#summary Frequently Asked Questions
+
+== How do you compare to RoboGuice ? ==
