@@ -1,6 +1,8 @@
 #summary Frequently Asked Questions
 #labels Featured
 
+[Generating code ? Yuk! C'mon man, it's 2011!]
+
 == Generating code ? Yuk! C'mon man, it's 2011! ==
 Some people will argue that generating code should be avoided as much as possible. Here are the reasons why I think it can still be a good idea :
 
