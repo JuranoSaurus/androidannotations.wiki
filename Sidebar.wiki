@@ -1,6 +1,10 @@
   * [GettingStarted Getting Started]
-  * [Configuring Configuring an Android project]
-  * [Download Downloading AndroidAnnotations]
-  * [HelloWorldEclipse HelloWorld in Eclipse]
-  * [MaintainerInstructions Maintainer Instructions]
+    * [Download Downloading AndroidAnnotations]
+    * [Configuring Configuring an Android project]
+    * [FirstActivity Annotate your first activity]
   * [Roadmap Roadmap]
+  * How it works
+  * FAQ
+  * Working on AndroidAnnotations
+    * [HelloWorldEclipse HelloWorld in Eclipse]
+    * [MaintainerInstructions Maintainer Instructions]
