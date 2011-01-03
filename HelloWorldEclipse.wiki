@@ -6,6 +6,6 @@
 
   * Checkout `AndroidAnnotations` : http://androidannotations.googlecode.com/svn/trunk/AndroidAnnotations/
   * Run "mvn package" to create the jar in the target folder of the `AndroidAnnotations` project
-  * Import the `AndroidAnnotations` project into Eclipse, as a Maven project (using M2Eclipse)
+  * Import the `AndroidAnnotations` project into Eclipse, as a Maven project (using [http://m2eclipse.sonatype.org/installing-m2eclipse.html M2Eclipse])
   * Checkout `HelloWorldEclipse` : http://androidannotations.googlecode.com/svn/trunk/HelloWorldEclipse/
   * Import the `HelloWorldEclipse` project into Eclipse.
