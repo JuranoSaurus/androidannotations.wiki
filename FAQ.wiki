@@ -1,7 +1,10 @@
 #summary Frequently Asked Questions
 #labels Featured
 
-[#Generating_code_?_Yuk!_C%27mon_man,_it%27s_2011! Generating code ? Yuk! C'mon man, it's 2011!]
+  *[#Generating_code_?_Yuk!_C%27mon_man,_it%27s_2011! Generating code ? Yuk! C'mon man, it's 2011!]
+  *[Why generate subclasses instead of directly modifying the activities ?]
+  *[How do you compare to RoboGuice]
+  *[`@UiView` and `@Click` look very similar to GWTs `@UiField` and `@UiHandler`, don't they ?]
 
 == Generating code ? Yuk! C'mon man, it's 2011! ==
 Some people will argue that generating code should be avoided as much as possible. Here are the reasons why I think it can still be a good idea :
