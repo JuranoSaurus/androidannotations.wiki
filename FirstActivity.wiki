@@ -14,12 +14,38 @@ public class MyActivity extends Activity {
     @UiView(R.id.myTextView)
     TextView textView;
         
-    @Click(R.id.myButton)
-    void myButtonWasClicked(View myButton) {
+    @Click
+    void myButton() {
          String name = myInput.getText().toString();
     	 textView.setText("Hello "+name);
     }
 }
+}}}
+The main.xml layout works as usual :
+{{{
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    >
+	<EditText  
+	    android:id="@+id/myInput"
+	    android:layout_width="fill_parent" 
+	    android:layout_height="wrap_content" 
+	    />
+	<Button  
+	    android:id="@+id/myButton"
+	    android:layout_width="fill_parent" 
+	    android:layout_height="wrap_content" 
+	    android:text="Click me!"
+	    />        
+	<TextView  
+		android:id="@+id/myTextView"
+	    android:layout_width="fill_parent" 
+	    android:layout_height="wrap_content" 
+	    />    
+</LinearLayout>
 }}}
   * Save the file (Eclipse will compile it, and generate a subclass of your activity)
   * *Very important*: register `MyActivity_` instead of `MyActivity` in your manifest :
