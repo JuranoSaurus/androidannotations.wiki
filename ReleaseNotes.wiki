@@ -1,5 +1,9 @@
 #summary Release Notes
 
+= 0.4 =
+  * Support for @Background and @UiThread
+  * @Value is replaced by @StringArrayValue, @ColorValue and @StringResValue (will be necessary to support more values)
+
 = 0.3 =
   * Replaced @UiView with @ViewById
   * Added more constraints : private modifier not allowed
