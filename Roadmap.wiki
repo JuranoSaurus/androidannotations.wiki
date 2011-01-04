@@ -19,10 +19,10 @@ public class MyActivity extends Activity {
     @ViewById(R.id.myTv)
     TextView text;
 
-    @StringResValue(R.string.hello)
+    @StringRes(R.string.hello)
     String hello;
 
-    @ColorValue(R.color.myColor)
+    @ColorRes(R.color.myColor)
     Color someColor;
 
     @Extra("someExtra")
