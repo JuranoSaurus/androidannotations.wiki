@@ -7,5 +7,5 @@
   * How it works
   * [FAQ FAQ]
   * Working on `AndroidAnnotations`
-    * [HelloWorldEclipse HelloWorld in Eclipse
+    * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
