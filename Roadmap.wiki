@@ -3,18 +3,9 @@
 = Feature roadmap =
 
 == Already supported features ==
-`@Layout`, `@ViewById`, @Click, @Background, `@UiThread`, `@ColorValue`, `@StringResValue`, `@StringArrayValue`
-
-== 0.5 release ==
-@Extra (any Extra types)
+`@Layout`, `@ViewById`, @Click, @Background, `@UiThread`, `@SystemService`, @Extra, `@ColorRes`, `@StringRes`, `@StringArrayRes`, etc (all `@XXXRes`)
 
 == 0.6 release ==
-`@SystemService`
-
-== 0.7 release ==
-More @`*`Value types (dimensions, drawable, raw resources, etc).
-
-== 0.8 release ==
 `@UiThreadDelayed`
 
 == 1.0 release ==
