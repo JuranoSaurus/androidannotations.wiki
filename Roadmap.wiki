@@ -15,7 +15,7 @@
 @Background using something more efficient than java.lang.Thread (executors ? cf `ASyncTask`)
 
 == 0.8 release ==
-More @*Value types (dimensions, drawable, raw resources, etc).
+More @`*`Value types (dimensions, drawable, raw resources, etc).
 
 == 0.9 release ==
 `@UiThreadDelayed`
