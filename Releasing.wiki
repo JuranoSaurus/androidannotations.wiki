@@ -1,6 +1,6 @@
 #summary Release Instructions
 
-= Releasing =
+= Before releasing =
 
 Add the scm user informations to your Settings.xml
 {{{
@@ -19,9 +19,10 @@ Add the scm user informations to your Settings.xml
 </settings>
 }}}
 
+= For each release =
 
 
-Enter the following commands :
+  * Enter the following commands :
 {{{
 mkdir release
 cd release
@@ -29,3 +30,7 @@ svn checkout https://androidannotations.googlecode.com/svn/trunk/AndroidAnnotati
 mvn release:prepare
 mvn release:perform
 }}}
+  * Update the HelloWorldEclipse project with the new AndroidAnnotation snapshot version number : In project properties, fix build path and annotation processing factory path.
+  * Update the [Download download] wiki page with the latest version number (4 places)
+  * Update the [ReleaseNotes release notes] wiki page with this release notes (new features, bug fixes, etc)
+  * Update the [Roadmap roadmap] wiki page
