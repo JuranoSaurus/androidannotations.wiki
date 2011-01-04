@@ -3,22 +3,19 @@
 = Feature roadmap =
 
 == Already supported features ==
-`@Layout`, `@ViewById`, @Click, @Value (String, String array, Color)
-
-== 0.4 release ==
-@Extra (all Extra types, including primitive and wrapper types, as well as Parcelable and Serializable objects)
+`@Layout`, `@ViewById`, @Click, @Background, `@UiThread`, `@ColorValue`, `@StringResValue`, `@StringArrayValue`
 
 == 0.5 release ==
-`@SystemService`
+@Extra (all Extra types, including primitive and wrapper types, as well as Parcelable and Serializable objects)
 
 == 0.6 release ==
-`@UiThread` and `@Background` (using java.lang.Thread)
+`@SystemService`
 
 == 0.7 release ==
 @Background using something more efficient than java.lang.Thread (executors ? cf `ASyncTask`)
 
 == 0.8 release ==
-More @Value types (dimensions, drawable, raw resources, etc). This will probably mean removing @Value and creating `@StringValue`, `@ColorValue` etc, since there is no other way to distinguish all types of value.
+More @*Value types (dimensions, drawable, raw resources, etc).
 
 == 0.9 release ==
 `@UiThreadDelayed`
@@ -34,10 +31,10 @@ public class MyActivity extends Activity {
     @ViewById(R.id.myTv)
     TextView text;
 
-    @Value(R.string.hello)
+    @StringResValue(R.string.hello)
     String hello;
 
-    @Value(R.color.myColor)
+    @ColorValue(R.color.myColor)
     Color someColor;
 
     @Extra("someExtra")
