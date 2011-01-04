@@ -2,6 +2,7 @@
     * [Download Download] `AndroidAnnotations`
     * [Configuring Configure] an Android project
     * [FirstActivity Annotate] your first activity
+  * [ReleaseNotes Release Notes]
   * [Roadmap Roadmap]
   * How it works
   * [FAQ FAQ]
