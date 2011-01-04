@@ -9,3 +9,4 @@
   * Working on `AndroidAnnotations`
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [MaintainerInstructions Maintainer Instructions]
+    * [Releasing Releasing]
