@@ -1,7 +1,7 @@
 #summary Release Notes
 
 = 0.5 =
- * Support for @Extra, @SystemService, all @XXXRes (replacing @XXXValue)
+ * Support for @Extra, `@SystemService`, all @XXXRes (replacing @XXXValue)
  * startActivity is now overriden to replace MyActivity with MyActivity_ in Intents
 
 = 0.4 =
