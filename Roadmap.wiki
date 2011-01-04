@@ -20,6 +20,9 @@
 == 0.8 release ==
 More @Value types (dimensions, drawable, raw resources, etc). This will probably mean removing @Value and creating `@StringValue`, `@ColorValue` etc, since there is no other way to distinguish all types of value.
 
+== 0.9 release ==
+`@UiThreadDelayed`
+
 == 1.0 release ==
 {{{
 @Layout(R.layout.main)
