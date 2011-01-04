@@ -1,5 +1,9 @@
 #summary Release Notes
 
+= 0.5 =
+ * Support for @Extra, @SystemService, all @XXXRes (replacing @XXXValue)
+ * startActivity is now overriden to replace MyActivity with MyActivity_ in Intents
+
 = 0.4 =
   * Support for `@Background` and `@UiThread`
   * @Value is replaced by `@StringArrayValue`, `@ColorValue` and `@StringResValue` (will be necessary to support more values)
