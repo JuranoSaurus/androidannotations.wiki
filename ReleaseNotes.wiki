@@ -1,6 +1,6 @@
 #summary Release Notes
 
 = 0.3 =
-* Replaced @UiView with @ViewById
-* Added more constraints
-* Support for @Value on Strings, String arrays and colors
+  * Replaced @UiView with @ViewById
+  * Added more constraints : private modifier not allowed
+  * Support for @Value on Strings, String arrays and colors
