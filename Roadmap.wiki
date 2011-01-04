@@ -18,7 +18,7 @@
 @Background using something more efficient than java.lang.Thread (executors ? cf `ASyncTask`)
 
 == 0.8 release ==
-More @Value types (dimensions, drawable, raw resources, etc). This will probably mean removing @Value and creating @StringValue, @ColorValue etc, since there is no other way to distinguish all types of value.
+More @Value types (dimensions, drawable, raw resources, etc). This will probably mean removing @Value and creating `@StringValue`, `@ColorValue` etc, since there is no other way to distinguish all types of value.
 
 == 1.0 release ==
 {{{
@@ -55,10 +55,14 @@ public class MyActivity extends Activity {
     @UiThread
     public void someWorkToDoInUiThread() {}
 
+    @UiThreadDelayed(1000)
+    public void someWorkToDoInUiThreadAfter1000ms() {}
+
     @Background
     public void someWorkInBackground(Object someParameter) {}
 }
 }}}
 
 == After 1.0 release ==
-Who knows... What about trying to add dependency injection using Guice at compile time, in a very way similar to what Gin does with GWT ? Gin uses GWT APIs, but the principles should remain close.
+  * Add annotation helpers to `PreferenceActivity`
+  * Who knows... What about trying to add dependency injection using Guice at compile time, in a very way similar to what Gin does with GWT ? Gin uses GWT APIs, but the principles should remain close.
