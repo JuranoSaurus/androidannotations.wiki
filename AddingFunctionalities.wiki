@@ -2,4 +2,5 @@
 
 This page describes the process to follow when adding annotations and code generation :
 
-  # Create a new annotation in the package `com.googlecode.androidannotations.annotations`. It should have a SOURCE retention policy. Example: [http://code.google.com/p/androidannotations/source/browse/trunk/AndroidAnnotations/src/main/java/com/googlecode/androidannotations/annotations/Layout.java @Layout].
+  # Create a new annotation in the package `com.googlecode.androidannotations.annotations`. It should have a *source retention policy*. Example: [http://code.google.com/p/androidannotations/source/browse/trunk/AndroidAnnotations/src/main/java/com/googlecode/androidannotations/annotations/Layout.java @Layout].
+  # Create a validator for your annotation, in the package `com.googlecode.androidannotations.validation`. It must implement [http://code.google.com/p/androidannotations/source/browse/trunk/AndroidAnnotations/src/main/java/com/googlecode/androidannotations/validation/ElementValidator.java ElementValidator]. Example: [http://code.google.com/p/androidannotations/source/browse/trunk/AndroidAnnotations/src/main/java/com/googlecode/androidannotations/validation/ExtraValidator.java ExtraValidator]
