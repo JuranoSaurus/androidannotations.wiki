@@ -1,0 +1,7 @@
+#summary Resources
+
+=@StringRes=
+
+Usage example:
+
+Equivalent boilerplate code:
