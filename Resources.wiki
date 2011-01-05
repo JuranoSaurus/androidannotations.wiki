@@ -56,3 +56,22 @@ public void onCreate(Bundle savedInstanceState) {
     backgroundColor = resources.getColor(R.color.backgroundColor);
 }
 }}}
+
+= `@XXXRes` =
+
+Here is the list of other support resource annotations :
+
+  * `@AnimationRes`
+  * `@BooleanRes`
+  * `@ColorStateListRes`
+  * `@DimensionRes`
+  * `@DimensionPixelOffsetRes`
+  * `@DimensionPixelSizeRes`
+  * `@DrawableRes`
+  * `@IntArrayRes`
+  * `@IntegerRes`
+  * `@LayoutRes`
+  * `@MovieRes`
+  * `@TextRes`
+  * `@TextArrayRes`
+  * `@StringArrayRes`
