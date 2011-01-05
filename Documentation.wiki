@@ -2,6 +2,7 @@
 #labels Featured
 
 The following pages describe how to achieve specific goals with `AndroidAnnotations`:
+==[HowItWorks How it works]==
 ==[LayoutAndViews Layout and Views]==
 ==[HandlingEvents Handling events]==
 ==[Resources Resources]==
