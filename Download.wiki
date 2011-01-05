@@ -5,6 +5,8 @@
 
 and then [Configuring configure] your Android project.
 
+As you can see, this release is currently a *release candidate*. We need [http://code.google.com/p/androidannotations/issues/list your help] to reach the 1.0 final release.
+
 == Repository ==
 
 `AndroidAnnotations` is available as a JAR artifact in a Maven 2 repository, that is hosted on this project's SVN repository.
