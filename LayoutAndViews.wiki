@@ -1,0 +1,30 @@
+#summary Layout and views
+
+=@Layout=
+
+The @Layout annotation indicates that an activity is part of AndroidAnnotations. Its value parameter must be a valid layout id, that will be used as the content view for the activity.
+
+Usage example:
+{{{
+@Layout(R.layout.main)
+public class MyActivity extends Activity {
+[...]
+}}}
+
+=@ViewById=
+
+The @ViewById annotation indicates that an activity field should be injected with the corresponding View component from the layout. It is the same as calling `findViewById` methods. The view id can be set in the annotation parameter (`@ViewById(R.id.myTextView)`). It the view id is not set, the name of the field will be used.
+
+Usage example:
+{{{
+	@ViewById
+	EditText myEditText;
+
+	@ViewById(R.id.myTextView)
+	TextView textView;
+}}}
+This has the same effect as writing :
+{{{
+myEditText = (EditText) findViewById(R.id.myEditText);
+textView = (TextView) findViewById(R.id.myTextView);
+}}}
