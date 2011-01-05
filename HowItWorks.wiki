@@ -8,14 +8,16 @@ For instance, the following class:
 {{{
 package com.some.company;
 @Layout(R.id.main)
-public class MyActivity extends Activity {}
+public class MyActivity extends Activity {
+[...]
 }}}
 
 Will generate the following subclass, in the same package but in another folder:
 
 {{{
 package com.some.company;
-public class MyActivity_ extends MyActivity {}
+public class MyActivity_ extends MyActivity {
+[...]
 }}}
 
 This subclass adds behavior to your activity by overriding some methods (for instance onCreate()), yet delegating the calls to super.
