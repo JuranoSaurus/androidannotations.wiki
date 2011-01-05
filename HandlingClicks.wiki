@@ -1,0 +1,7 @@
+#summary Handling clicks
+
+=@Click=
+
+Usage example:
+
+Equivalent boilerplate code:
