@@ -11,10 +11,8 @@
     * [SystemServices System Services]
     * [WorkingWithThreads Working with threads]
   * Examples
-    * HelloWorldEclipse
-      * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/MyActivity.java MyActivity]
-      * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/ActivityWithExtra.java ActivityWithExtra]
-      * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/AndroidManifest.xml AndroidManifest.xml]
+    * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/MyActivity.java MyActivity]
+    * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/ActivityWithExtra.java ActivityWithExtra]
   * [Contributing Contributing]
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
