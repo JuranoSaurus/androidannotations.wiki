@@ -8,6 +8,6 @@ You may contribute [http://code.google.com/p/androidannotations/source/checkout 
 Shall you have any question regarding how to contribute, please contact the [http://code.google.com/u/py.ricau/ project owner].
 
 The following pages describe how to contribute to `AndroidAnnotations`:
-
+==[AddingFunctionalities Adding new functionalities]==
 ==[HelloWorldEclipse HelloWorld in Eclipse]==
 ==[Releasing Releasing]==
