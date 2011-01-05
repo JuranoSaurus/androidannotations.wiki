@@ -1,7 +1,30 @@
 #summary Resources
 
-=@StringRes=
+All @XXXRes annotations indicates that an activity field should be injected with the corresponding Android resource from your 'res' folder. The resource id can be set in the annotation parameter, ie @StringRes(R.string.hello). It the resource id is not set, the name of the field will be used. The field must not be private. 
+
+=`@StringRes`=
+
+The `@StringRes` annotation can be used to retrieve string resources.
 
 Usage example:
+{{{
+@StringRes(R.string.hello)
+String myHelloString;
+
+@StringRes
+String hello;
+}}}
 
 Equivalent boilerplate code:
+{{{
+String myHelloString;
+
+String hello;
+
+@Override
+public void onCreate(Bundle savedInstanceState) {
+    [...]
+    myHelloString = getString(R.string.hello);
+    hello = getString(R.string.hello);
+}
+}}}
