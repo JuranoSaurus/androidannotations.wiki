@@ -4,7 +4,7 @@
     * [FirstActivity Annotate] your first activity
   * [Documentation Documentation]
     * [LayoutAndViews Layout and Views]
-    * [HandlingClicks Handling clicks]
+    * [HandlingEvents Handling events]
     * [Resources Resources]
     * [Extras Extras]
     * [SystemServices System Services]
