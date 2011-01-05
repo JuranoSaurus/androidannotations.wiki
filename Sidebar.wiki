@@ -1,4 +1,4 @@
-  `*[GettingStarted Get Started]*
+ *[GettingStarted Get Started]*
     * [Download Download] `AndroidAnnotations`
     * [Configuring Configure] an Android project
     * [FirstActivity Annotate] your first activity
