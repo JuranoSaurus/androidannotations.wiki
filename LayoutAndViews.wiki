@@ -17,14 +17,15 @@ The @ViewById annotation indicates that an activity field should be injected wit
 
 Usage example:
 {{{
-	@ViewById
-	EditText myEditText;
+@ViewById
+EditText myEditText;
 
-	@ViewById(R.id.myTextView)
-	TextView textView;
+@ViewById(R.id.myTextView)
+TextView textView;
 }}}
 This has the same effect as writing :
 {{{
 myEditText = (EditText) findViewById(R.id.myEditText);
+
 textView = (TextView) findViewById(R.id.myTextView);
 }}}
