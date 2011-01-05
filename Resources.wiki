@@ -51,7 +51,8 @@ int backgroundColor;
 @Override
 public void onCreate(Bundle savedInstanceState) {
     [...]
-    someColor = getResources().getColor(R.color.backgroundColor);
-    backgroundColor = getResources().getColor(R.color.backgroundColor);
+    Resources resources = getResources();
+    someColor = resources.getColor(R.color.backgroundColor);
+    backgroundColor = resources.getColor(R.color.backgroundColor);
 }
 }}}
