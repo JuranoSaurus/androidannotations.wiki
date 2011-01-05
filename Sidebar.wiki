@@ -3,6 +3,7 @@
     * [Configuring Configure] an Android project
     * [FirstActivity Annotate] your first activity
   * [Documentation Documentation]
+    * [HowItWorks How it works]
     * [LayoutAndViews Layout and Views]
     * [HandlingEvents Handling events]
     * [Resources Resources]
@@ -11,7 +12,6 @@
     * [WorkingWithThreads Working with threads]
   * [ReleaseNotes Release Notes]
   * [Roadmap Roadmap]
-  * [HowItWorks How it works]
   * [FAQ FAQ]
   * [Contributing Contributing to AndroidAnnotations]
     * [HelloWorldEclipse HelloWorld in Eclipse]
