@@ -4,6 +4,7 @@ Now that your project is [Configuring configured] to use `AndroidAnnotations`, l
 
   * Create a new activity (or use an already existing one)
   * Use @Layout, `@UiView` and @Click on the activity, following this example :
+
 {{{
 @Layout(R.layout.main)
 public class MyActivity extends Activity {
