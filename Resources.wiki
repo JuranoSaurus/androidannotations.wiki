@@ -59,8 +59,10 @@ public void onCreate(Bundle savedInstanceState) {
 
 = `@XXXRes` =
 
-Here is the list of other support resource annotations :
+Here is the list of all supported resource annotations :
 
+  * `@ColorRes`
+  * `@StringRes`
   * `@AnimationRes`
   * `@BooleanRes`
   * `@ColorStateListRes`
