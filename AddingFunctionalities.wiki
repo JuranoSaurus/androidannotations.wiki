@@ -10,3 +10,4 @@ This page describes the process to follow when adding annotations and code gener
     # Add your annotation to the [http://code.google.com/p/androidannotations/source/browse/trunk/AndroidAnnotations/src/main/java/com/googlecode/androidannotations/processor/SupportedAnnotationClasses.java @SupportedAnnotationClasses] class list at the top of the [http://code.google.com/p/androidannotations/source/browse/trunk/AndroidAnnotations/src/main/java/com/googlecode/androidannotations/AndroidAnnotationProcessor.java AndroidAnnotationProcessor] class.
     # Register your validator in the `buildModelValidator()` method.
     # Register your processor in the `buildModelProcessor()` method.
+  # Test your new annotation with the HelloWorldEclipse project. Once you've configured everything, you only need to delete the `AndroidAnnotation` JAR in the target folder from Eclipse to see it automatically rebuilt and reloaded in HelloWorldEclipse.
