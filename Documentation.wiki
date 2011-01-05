@@ -1,0 +1,11 @@
+#summary Documentation
+
+The following pages describe how to achieve specific goals with `AndroidAnnotations`
+
+
+==[LayoutAndViews Layout and Views]==
+==[HandlingClicks Handling clicks]==
+==[Resources Resources]==
+==[Extras Extras]==
+==[SystemServices System Services]==
+==[WorkingWithThreads Working with threads]==
