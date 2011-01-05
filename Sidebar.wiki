@@ -1,4 +1,4 @@
-  [GettingStarted Get Started]
+  * [GettingStarted Get Started]
     * [Download Download] `AndroidAnnotations`
     * [Configuring Configure] an Android project
     * [FirstActivity Annotate] your first activity
@@ -6,6 +6,6 @@
   * [Roadmap Roadmap]
   * [HowItWorks How it works]
   * [FAQ FAQ]
-  * Working on `AndroidAnnotations`
-    * [HelloWorldEclipse HelloWorld in Eclipse]
-    * [Releasing Releasing]
+*Working on `AndroidAnnotations`*
+  * [HelloWorldEclipse HelloWorld in Eclipse]
+  * [Releasing Releasing]
