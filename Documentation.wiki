@@ -1,4 +1,5 @@
 #summary Documentation
+#labels Featured
 
 The following pages describe how to achieve specific goals with `AndroidAnnotations`:
 ==[LayoutAndViews Layout and Views]==
