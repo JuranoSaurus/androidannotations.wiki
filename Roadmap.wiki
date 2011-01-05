@@ -56,7 +56,13 @@ public class MyActivity extends Activity {
 
 == After 1.0 release ==
   * Add annotation helpers to `PreferenceActivity`
+
   * @Background(executorNumber=5) ? Limit the number of used threads with an executor, instead of starting a new thread each time. Should we use one executor per activity, one per @Background method, one for the whole application ? (see ASyncTask)
+
   * `@LongClick`, @Touch and other kind of events on views
+
   * Anything you might want :-) . If you have ideas, please provide them through the [http://code.google.com/p/androidannotations/issues/list issues page] and consider [Contributing contributing].
+
+  * Find out if we can read the res xml file at compile time. For instance, it would be nice to check at compile time that a view id exists in a layout.
+
   * Who knows... What about trying to add dependency injection using Guice at compile time, in a very way similar to what Gin does with GWT ? Gin uses GWT APIs, but the principles should remain close.
