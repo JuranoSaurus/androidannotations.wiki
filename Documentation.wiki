@@ -1,6 +1,6 @@
 #summary Documentation
 
-The following pages describe how to achieve specific goals with `AndroidAnnotations` :
+The following pages describe how to achieve specific goals with `AndroidAnnotations`:
 ==[LayoutAndViews Layout and Views]==
 ==[HandlingClicks Handling clicks]==
 ==[Resources Resources]==
