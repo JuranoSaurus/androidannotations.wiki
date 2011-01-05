@@ -2,10 +2,6 @@
 
 = Feature roadmap =
 
-== 1.0 RC1 release ==
-  * `@UiThreadDelayed` support
-  * Enough wiki documentation to easily get started and discover all the use cases
-
 == 1.0 release ==
   * At least one RC and enough feedback (issues + bug fixes if needed)
   * Detailed Java for each annotation, plus Javadoc for maintainers
