@@ -26,19 +26,19 @@ public void onCreate(Bundle savedInstanceState) {
     Intent intent = getIntent();
     Bundle extras = intent.getExtras();
     if (extras.containsKey("my_string_extra")) {
-      try {
-        myMessage = (String) extras.get("my_string_extra");
-      } catch (ClassCastException e) {
-        Log.e(TAG, "Could not cast extra to expected type, the field is left to its default value", e);
-      }
+        try {
+            myMessage = (String) extras.get("my_string_extra");
+        } catch (ClassCastException e) {
+            Log.e(TAG, "Could not cast extra to expected type, the field is left to its default value", e);
+        }
     }
 
     if (extras.containsKey("my_date_extra")) {
-      try {
-        myDateExtraWithDefaultValue = (Date) extras.get("my_date_extra");
-      } catch (ClassCastException e) {
-        Log.e(TAG, "Could not cast extra to expected type, the field is left to its default value", e);
-      }
+        try {
+            myDateExtraWithDefaultValue = (Date) extras.get("my_date_extra");
+        } catch (ClassCastException e) {
+            Log.e(TAG, "Could not cast extra to expected type, the field is left to its default value", e);
+        }
     }
 }
 }}}
