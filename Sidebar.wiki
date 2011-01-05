@@ -6,6 +6,5 @@
   * [Roadmap Roadmap]
   * [HowItWorks How it works]
   * [FAQ FAQ]
-*Working on `AndroidAnnotations`*
   * [HelloWorldEclipse HelloWorld in Eclipse]
   * [Releasing Releasing]
