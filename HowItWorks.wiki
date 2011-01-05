@@ -12,7 +12,7 @@ public class MyActivity extends Activity {
 [...]
 }}}
 
-Will generate the following subclass, in the same package but in another folder:
+Will generate the following subclass, in the same package but in another source folder:
 
 {{{
 package com.some.company;
