@@ -1,6 +1,6 @@
 #summary Resources
 
-All @XXXRes annotations indicates that an activity field should be injected with the corresponding Android resource from your 'res' folder. The resource id can be set in the annotation parameter, ie @StringRes(R.string.hello). It the resource id is not set, the name of the field will be used. The field must not be private. 
+All @XXXRes annotations indicates that an activity field should be injected with the corresponding Android resource from your 'res' folder. The resource id can be set in the annotation parameter, ie `@StringRes(R.string.hello)`. It the resource id is not set, the name of the field will be used. The field must not be private. 
 
 =`@StringRes`=
 
@@ -26,5 +26,32 @@ public void onCreate(Bundle savedInstanceState) {
     [...]
     myHelloString = getString(R.string.hello);
     hello = getString(R.string.hello);
+}
+}}}
+
+=`@ColorRes`=
+
+The `@ColorRes` annotation can be used to retrieve color resources.
+
+Usage example:
+{{{
+@ColorRes(R.color.backgroundColor)
+int someColor;
+
+@ColorRes
+int backgroundColor;
+}}}
+
+Equivalent boilerplate code:
+{{{
+int someColor;
+
+int backgroundColor;
+
+@Override
+public void onCreate(Bundle savedInstanceState) {
+    [...]
+    someColor = getResources().getColor(R.color.backgroundColor);
+    backgroundColor = getResources().getColor(R.color.backgroundColor);
 }
 }}}
