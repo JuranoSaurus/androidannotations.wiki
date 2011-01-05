@@ -3,7 +3,7 @@
 = 1.0-RC1 =
   * Support for `@UiThreadDelayed`
   * Enough wiki documentation to easily get started and discover all the use cases
-  * Added exception handling to @UiThread and @Background
+  * Added exception handling to `@UiThread` and @Background
 
 = 0.5 =
  * Support for @Extra, `@SystemService`, all @XXXRes (replacing @XXXValue)
