@@ -67,3 +67,40 @@ void doInUiThread(String aParam, long anotherParam) {
     [...]
 }
 }}}
+
+=`@UiThreadDelayed`=
+The `@UiThreadDelayed` annotation indicates that an activity method should be run in the [http://developer.android.com/guide/topics/fundamentals.html#threads ui thread], after the specified amount of time elapses. The method must not be private and must not declare throwing any exception.
+
+Usage example:
+{{{
+void myMethod() {
+    doInUiThreadDelayed("hello", 42);
+}
+
+@UiThreadDelayed(2000)
+void doInUiThreadDelayed(String aParam, long anotherParam) {
+    [...]
+}
+}}}
+
+Equivalent boilerplate code:
+{{{
+
+Handler handler = new Handler();
+
+void myMethod() {
+    handler.postDelayed(new Runnable() {
+        public void run() {
+            try {
+                 doInUiThreadDelayed("hello", 42);
+            } catch (RuntimeException e) {
+                Log.e(TAG, "A runtime exception was thrown while executing code in the ui thread", e);
+            }
+        }
+    }, 2000);
+}
+
+void doInUiThreadDelayed(String aParam, long anotherParam) {
+    [...]
+}
+}}}
