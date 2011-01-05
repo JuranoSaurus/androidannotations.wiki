@@ -2,57 +2,14 @@
 
 = Feature roadmap =
 
-== Already supported features ==
-`@Layout`, `@ViewById`, @Click, @Background, `@UiThread`, `@SystemService`, @Extra, `@ColorRes`, `@StringRes`, `@StringArrayRes`, etc (all `@XXXRes`)
-
-== 0.6 release ==
-`@UiThreadDelayed`
+== 1.0 RC1 release ==
+  * `@UiThreadDelayed` support
+  * Enough wiki documentation to easily get started and discover all use cases
 
 == 1.0 release ==
-  * At least one RC and enough feedback
-  * Documentation
-  * Support for the following features :
-{{{
-@Layout(R.layout.main)
-public class MyActivity extends Activity {
-
-    @ViewById
-    EditText edit;
-        
-    @ViewById(R.id.myTv)
-    TextView text;
-
-    @StringRes(R.string.hello)
-    String hello;
-
-    @ColorRes(R.color.myColor)
-    Color someColor;
-
-    @Extra("someExtra")
-    long myExtra = Constants.SOME_DEFAULT_VALUE
-
-    @SystemService
-    LocationManager locationManager;
-
-    @SystemService
-    TelephonyManager telephonyManager;
-    
-    @Click
-    public void myButton() {}
-
-    @Click(R.id.mySecondButton)
-    public void someMethod() {}
-
-    @UiThread
-    public void someWorkToDoInUiThread() {}
-
-    @UiThreadDelayed(1000)
-    public void someWorkToDoInUiThreadAfter1000ms() {}
-
-    @Background
-    public void someWorkInBackground(Object someParameter) {}
-}
-}}}
+  * At least one RC and enough feedback (issues + bug fixes if needed)
+  * Detailed Java for each annotation, plus Javadoc for maintainers
+  * Review of all wiki documentation
 
 == After 1.0 release ==
   * Add annotation helpers to `PreferenceActivity`
