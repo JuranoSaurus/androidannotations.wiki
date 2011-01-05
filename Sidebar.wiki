@@ -2,11 +2,17 @@
     * [Download Download] `AndroidAnnotations`
     * [Configuring Configure] an Android project
     * [FirstActivity Annotate] your first activity
+  * [Documentation Documentation]
+    * [LayoutAndViews Layout and Views]
+    * [HandlingClicks Handling clicks]
+    * [Resources Resources]
+    * [Extras Extras]
+    * [SystemServices System Services]
+    * [WorkingWithThreads Working with threads]
   * [ReleaseNotes Release Notes]
   * [Roadmap Roadmap]
   * [HowItWorks How it works]
   * [FAQ FAQ]
-=test=
   * *Contributing to `AndroidAnnotations`*
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
