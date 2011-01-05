@@ -2,4 +2,4 @@
 
 This page describes the process to follow when adding annotations and code generation :
 
-  # Create a new annotation in the package `com.googlecode.androidannotations.annotations`. It should have a SOURCE retention policy. Example: [http://code.google.com/p/androidannotations/source/browse/trunk/AndroidAnnotations/src/main/java/com/googlecode/androidannotations/annotations/Click.java @Click].
+  # Create a new annotation in the package `com.googlecode.androidannotations.annotations`. It should have a SOURCE retention policy. Example: [http://code.google.com/p/androidannotations/source/browse/trunk/AndroidAnnotations/src/main/java/com/googlecode/androidannotations/annotations/Layout.java @Layout].
