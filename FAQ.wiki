@@ -4,7 +4,7 @@
   * [#Generating_code_?_Yuk!_C%27mon_man,_it%27s_2011! Generating code ? Yuk! C'mon man, it's 2011!]
   * [#Why_generate_subclasses_instead_of_directly_modifying_the_activi Why generate subclasses instead of directly modifying the activities ?]
   * [#How_do_you_compare_to_? How do you compare to RoboGuice]
-  * [#@UiView_and_@Click_look_very_similar_to_GWTs_@UiField_and_@UiHan @UiView and @Click look very similar to GWTs @UiField and @UiHandler, don't they ?]
+  * [#@ViewById_and_@Click_look_very_similar_to_GWTs_@UiField_and_@UiHan @ViewById and @Click look very similar to GWTs @UiField and @UiHandler, don't they ?]
 
 == Generating code ? Yuk! C'mon man, it's 2011! ==
 Some people will argue that generating code should be avoided as much as possible. Here are the reasons why I think it can still be a good idea :
@@ -28,6 +28,6 @@ However, `RoboGuice` read those annotations at *runtime*, and inject the fields 
 
 To be honest, I have used and contributed a [http://code.google.com/p/roboguice/people/list little bit] to `RoboGuice`, which is why `AndroidAnnotations` usage looks similar.
 
-== `@UiView` and `@Click` look very similar to GWTs `@UiField` and `@UiHandler`, don't they ? ==
+== `@ViewById` and `@Click` look very similar to GWTs `@UiField` and `@UiHandler`, don't they ? ==
 
 Sure. GWTs `UiBinder` is quite a good framework, so why not use some of its ideas ?
