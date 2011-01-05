@@ -9,6 +9,9 @@
 `@UiThreadDelayed`
 
 == 1.0 release ==
+  * At least one RC and enough feedback
+  * Documentation
+  * Support for the following features :
 {{{
 @Layout(R.layout.main)
 public class MyActivity extends Activity {
