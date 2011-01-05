@@ -2,7 +2,7 @@
 
 =@Layout=
 
-The @Layout annotation indicates that an activity is part of `AndroidAnnotations`. Its value parameter must be a valid layout id, that will be used as the content view for the activity.
+The @Layout annotation indicates that an activity is part of `AndroidAnnotations`. Its value parameter must be a valid layout id, that will be used as the content view for the activity. The activity must not be final.
 
 Usage example:
 {{{
