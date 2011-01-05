@@ -2,7 +2,7 @@
 
 =@Layout=
 
-The @Layout annotation indicates that an activity is part of `AndroidAnnotations`. Its value parameter must be a valid layout id, that will be used as the content view for the activity. The activity must not be final.
+The @Layout annotation indicates that an activity is part of `AndroidAnnotations`. Its value parameter must be a valid layout id, that will be used as the [http://developer.android.com/reference/android/app/Activity.html#setContentView%28int%29 content view] for the activity. The activity must not be final.
 
 Usage example:
 {{{
@@ -23,7 +23,7 @@ public class MyActivity extends Activity {
 
 =`@ViewById`=
 
-The `@ViewById` annotation indicates that an activity field should be injected with the corresponding View component from the layout. It is the same as calling the `findViewById` method. The view id can be set in the annotation parameter, ie `@ViewById(R.id.myTextView)`. It the view id is not set, the name of the field will be used. The field must not be private.
+The `@ViewById` annotation indicates that an activity field should be injected with the corresponding View component from the layout. It is the same as calling the [http://developer.android.com/reference/android/app/Activity.html#findViewById%28int%29 findViewById] method. The view id can be set in the annotation parameter, ie `@ViewById(R.id.myTextView)`. It the view id is not set, the name of the field will be used. The field must not be private.
 
 Usage example:
 {{{
