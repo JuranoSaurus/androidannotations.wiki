@@ -2,7 +2,7 @@
 
 The following pages describe how to achieve specific goals with `AndroidAnnotations`:
 ==[LayoutAndViews Layout and Views]==
-==[HandlingClicks Handling clicks]==
+==[HandlingEvents Handling events]==
 ==[Resources Resources]==
 ==[Extras Extras]==
 ==[SystemServices System Services]==
