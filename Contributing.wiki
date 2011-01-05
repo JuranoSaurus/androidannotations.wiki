@@ -1,1 +1,8 @@
 #summary Contributing to AndroidAnnotations
+
+Contributions to AndroidAnnotations are welcome, greatly appreciated.
+
+You may contribute code, issues, documentation, or whatever comes to your mind, as long as you respect the project license.
+
+==[HelloWorldEclipse HelloWorld in Eclipse]==
+==[Releasing Releasing]==
