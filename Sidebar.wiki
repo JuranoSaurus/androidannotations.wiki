@@ -13,6 +13,6 @@
   * [ReleaseNotes Release Notes]
   * [Roadmap Roadmap]
   * [FAQ FAQ]
-  * [Contributing Contributing to AndroidAnnotations]
+  * [Contributing Contributing]
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
