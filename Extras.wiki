@@ -25,6 +25,7 @@ public void onCreate(Bundle savedInstanceState) {
     [...]
     Intent intent = getIntent();
     Bundle extras = intent.getExtras();
+
     if (extras.containsKey("my_string_extra")) {
         try {
             myMessage = (String) extras.get("my_string_extra");
