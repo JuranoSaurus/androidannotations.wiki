@@ -1,4 +1,3 @@
-
   * [GettingStarted Get Started]
     * [Download Download] `AndroidAnnotations`
     * [Configuring Configure] an Android project
@@ -8,5 +7,5 @@
   * [HowItWorks How it works]
   * [FAQ FAQ]
 ==== Contributing to `AndroidAnnotations` ====
-  * [HelloWorldEclipse HelloWorld in Eclipse]
-  * [Releasing Releasing]
+    * [HelloWorldEclipse HelloWorld in Eclipse]
+    * [Releasing Releasing]
