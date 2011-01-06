@@ -1,7 +1,7 @@
 #summary Downloading AndroidAnnotations
 #labels Featured
 
- = [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/1.0-RC1/androidannotations-1.0-RC1.jar Download AndroidAnnotations 1.0-RC1] =
+ = [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/1.0-RC2/androidannotations-1.0-RC2.jar Download AndroidAnnotations 1.0-RC2] =
 
 and then [Configuring configure] your Android project.
 
@@ -23,7 +23,7 @@ If you use Maven with your Android project, you will need to add the following t
 		<dependency>
 			<groupId>com.googlecode.androidannotations</groupId>
 			<artifactId>androidannotations</artifactId>
-			<version>1.0-RC1</version>
+			<version>1.0-RC2</version>
 		</dependency>
 	</dependencies>
 }}}
