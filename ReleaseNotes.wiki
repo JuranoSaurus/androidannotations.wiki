@@ -3,7 +3,7 @@
 = 1.0-RC2 =
   * android.R support
   * @Transactional
-  * Events : @LongClick, @ItemClick, @ItemSelect, @LongItemClick, @Touch
+  * Events : `@LongClick`, `@ItemClick`, `@ItemSelect`, `@LongItemClick`, @Touch
   * method names for events can have a specific suffix (myButtonClicked, myButtonSelected)
   * contraints on event methods : no exception allowed
 
