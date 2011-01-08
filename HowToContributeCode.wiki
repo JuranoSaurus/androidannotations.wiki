@@ -1,0 +1,53 @@
+#summary How to contribute code
+
+AndroidAnnotations greatly welcomes any contribution. Here is a small guide on how to contribute code, such as bug fixes, new functionalities, javadoc or refactoring.
+
+You should provide contributions through svn patches.
+
+= Creating a svn patch =
+
+  * Checkout the AndroidAnnotations svn
+{{{
+svn checkout https://androidannotations.googlecode.com/svn/trunk/ .
+}}}
+
+  * Import the HelloWorldEclipse project, to be able to test your changes.
+
+  * Make your changes
+
+  * Update the AndroidAnnotations svn (so that your patch works with the latest code base)
+{{{
+svn update
+}}}
+
+  * Create a patch file 
+{{{
+svn diff > my_patch.diff
+}}}
+
+= Sending a patch =
+
+  * Create a [http://code.google.com/p/androidannotations/issues/entry new issue] or contribute to an [http://code.google.com/p/androidannotations/issues/list existing one]
+
+  * Click on the "Attach a file" link and send the patch
+
+= Checklist for contributed code =
+
+  * All files should have an apache 2 license header. Here is an example :
+{{{
+/*
+ * Copyright 2010-2011 Pierre-Yves Ricau (py.ricau at gmail.com)
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License"); you may not
+ * use this file except in compliance with the License. You may obtain a copy of
+ * the License at
+ *
+ * http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
+ * WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the
+ * License for the specific language governing permissions and limitations under
+ * the License.
+ */
+}}}
