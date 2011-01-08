@@ -1,12 +1,12 @@
 #summary How to contribute code
 
-AndroidAnnotations greatly welcomes any contribution. Here is a small guide on how to contribute code, such as bug fixes, new functionalities, javadoc or refactoring.
+`AndroidAnnotations` greatly welcomes any contribution. Here is a small guide on how to contribute code, such as bug fixes, new functionalities, javadoc or refactoring.
 
 You should provide contributions through svn patches.
 
 = Creating a svn patch =
 
-  * Checkout the AndroidAnnotations svn
+  * Checkout the `AndroidAnnotations` svn
 {{{
 svn checkout https://androidannotations.googlecode.com/svn/trunk/ .
 }}}
@@ -15,7 +15,7 @@ svn checkout https://androidannotations.googlecode.com/svn/trunk/ .
 
   * Make your changes
 
-  * Update the AndroidAnnotations svn (so that your patch works with the latest code base)
+  * Update the `AndroidAnnotations` svn (so that your patch works with the latest code base)
 {{{
 svn update
 }}}
@@ -50,4 +50,14 @@ svn diff > my_patch.diff
  * License for the specific language governing permissions and limitations under
  * the License.
  */
+}}}
+
+  * You should add an @author comment to any class you have contributed to, as well as the usual Javadoc comments of course.
+{{{
+/**
+ * This class handles the blah blah blah
+ * @author Pierre-Yves Ricau
+ */
+public class MyClass {
+[...]
 }}}
