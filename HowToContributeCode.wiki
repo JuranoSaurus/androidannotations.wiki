@@ -33,7 +33,7 @@ svn diff > my_patch.diff
 
 = Checklist for contributed code =
 
-  * All files should have an apache 2 license header. Here is an example :
+  * All files should have an [http://www.apache.org/licenses/LICENSE-2.0 apache license 2]. Here is an example :
 {{{
 /*
  * Copyright 2010-2011 Pierre-Yves Ricau (py.ricau at gmail.com)
