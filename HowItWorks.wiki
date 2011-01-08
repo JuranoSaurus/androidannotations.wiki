@@ -22,4 +22,7 @@ public class MyActivity_ extends MyActivity {
 
 This subclass adds behavior to your activity by overriding some methods (for instance onCreate()), yet delegating the calls to super.
 
-That is the reason why you must add "`_`" to your activity names in `AndroidManifest.xml`.
+That is the reason why you must add "`_`" to your activity names in `AndroidManifest.xml`: 
+{{{
+<activity android:name=".MyListActivity_" />
+}}}
