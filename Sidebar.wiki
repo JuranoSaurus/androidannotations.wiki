@@ -15,6 +15,7 @@
     * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/ActivityWithExtra.java ActivityWithExtra]
     * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/MyListActivity.java MyListActivity]
   * [Contributing Contributing]
+    * [HowToContributeCode How to contribute code]
     * [AddingFunctionalities Adding new functionalities]
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
