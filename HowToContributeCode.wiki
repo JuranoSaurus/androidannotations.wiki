@@ -33,7 +33,7 @@ svn diff > my_patch.diff
 
   * Click on the "Attach a file" link and send the patch
 
-= Checklist for contributed code =
+== Checklist for contributed code ==
 
   * All files should have an [http://www.apache.org/licenses/LICENSE-2.0 apache license 2]. Here is an example :
 {{{
