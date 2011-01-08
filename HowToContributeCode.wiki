@@ -1,10 +1,12 @@
 #summary How to contribute code
 
+= Contributing is not a crime =
+
 `AndroidAnnotations` greatly welcomes any contribution. Here is a small guide on how to contribute code, such as bug fixes, new functionalities, javadoc or refactoring.
 
 You should provide contributions through svn patches.
 
-= Creating a svn patch =
+== Creating a svn patch ==
 
   * Checkout the `AndroidAnnotations` svn
 {{{
@@ -25,7 +27,7 @@ svn update
 svn diff > my_patch.diff
 }}}
 
-= Sending a patch =
+== Sending a patch ==
 
   * Create a [http://code.google.com/p/androidannotations/issues/entry new issue] or contribute to an [http://code.google.com/p/androidannotations/issues/list existing one]
 
@@ -62,7 +64,7 @@ public class MyClass {
 [...]
 }}}
 
-= Integrating a patch =
+== Integrating a patch ==
 
 Once you have svn access, you can contribute your own patches, but you can also integrate patches from other contributors. Here is how:
 
