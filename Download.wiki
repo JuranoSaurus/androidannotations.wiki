@@ -3,6 +3,8 @@
 
  = [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/1.0-RC2/androidannotations-1.0-RC2.jar Download AndroidAnnotations 1.0-RC2] =
 
+as well as the [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/1.0-RC2/androidannotations-1.0-RC2-javadoc.jar Javadoc]
+
 and then [Configuring configure] your Android project.
 
 As you can see, this release is currently a *release candidate*. We need [http://code.google.com/p/androidannotations/issues/list your help] to reach the 1.0 final release.
