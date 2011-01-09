@@ -1,6 +1,8 @@
 #summary Integration with RoboGuice
 
 `AndroidAnnotations` fully integrates with [http://code.google.com/p/roboguice/ RoboGuice].
+<a href="http://code.google.com/p/androidannotations/wiki/GettingStarted"><img src="http://androidannotations.googlecode.com/svn/trunk/logo.png" /></a>
+<a href="http://code.google.com/p/roboguice/"><img src="http://roboguice.googlecode.com/files/roboguice.png" /></a>
 
 == Integrating `RoboGuice` and `AndroidAnnotation`==
   # [GettingStarted Add AndroidAnnotations] to your project.
