@@ -9,3 +9,4 @@ The following pages describe how to achieve specific goals with `AndroidAnnotati
 ==[Extras Extras]==
 ==[SystemServices System Services]==
 ==[WorkingWithThreads Working with threads]==
+==[RoboGuiceIntegration Integration with RoboGuice]==
