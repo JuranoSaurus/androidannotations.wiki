@@ -1,6 +1,6 @@
 #summary Integration with RoboGuice
 
-`AndroidAnnotations` fully integrates with [http://code.google.com/p/roboguice/ RoboGuice] which means that you can you both frameworks at the same time.
+`AndroidAnnotations` fully integrates with [http://code.google.com/p/roboguice/ RoboGuice], which means that you can you both frameworks at the same time.
 
 == Integrating `RoboGuice` and `AndroidAnnotation`==
   # [GettingStarted Add AndroidAnnotations] to your project
