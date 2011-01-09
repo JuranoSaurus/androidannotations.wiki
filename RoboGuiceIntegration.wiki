@@ -8,7 +8,7 @@
 <tr>
 <td>
 <a href="http://code.google.com/p/androidannotations/wiki/GettingStarted"><img src="http://androidannotations.googlecode.com/svn/trunk/logo.png" /></a>
-<a height="100" width="100" href="http://code.google.com/p/roboguice/"><img src="http://roboguice.googlecode.com/files/roboguice.png" /></a>
+<a href="http://code.google.com/p/roboguice/"><img height="100" width="100" src="http://roboguice.googlecode.com/files/roboguice.png" /></a>
 </td>
 <td>
 == Integrating `RoboGuice` and `AndroidAnnotation`==
