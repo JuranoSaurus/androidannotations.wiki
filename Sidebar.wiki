@@ -10,6 +10,7 @@
     * [Extras Extras]
     * [SystemServices System Services]
     * [WorkingWithThreads Working with threads]
+    * [RoboGuiceIntegration Integration with RoboGuice]
   * Examples
     * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/MyActivity.java MyActivity]
     * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/ActivityWithExtra.java ActivityWithExtra]
