@@ -1,5 +1,9 @@
 #summary Release Notes
 
+
+= 1.0-RC3 =
+  * Support for integration with [http://code.google.com/p/roboguice/ RoboGuice]
+
 = 1.0-RC2 =
   * android.R support
   * @Transactional
