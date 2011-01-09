@@ -13,4 +13,4 @@
 == What are the advantages of using `AndroidAnnotations` ?==
   * Compile time injection of Android components (=> no perf impact)
   * Extending `GuiceActivity` is not needed any more. This basically mean that you can inherit from any activity class, even those not supported by RoboGuice
-  * Support for @Click, @Background, @UiThread, @UiThreadDelayed, @ItemSelected, etc.
+  * Support for @Click, @Background, `@UiThread`, `@UiThreadDelayed`, `@ItemSelected`, etc.
