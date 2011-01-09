@@ -3,6 +3,6 @@
 `AndroidAnnotations` fully integrates with [http://code.google.com/p/roboguice/ RoboGuice] which means that you can you both frameworks at the same time.
 
 == What are the advantages of using `RoboGuice` ?==
-RoboGuice brings the power of the Guice framework to your Android application. It means that you can benefit from the power of dependency injection : low coupling, higher maintainability. Furthermore, `RoboGuice` allow injection of Android components in any class (whereas `AndroidAnnotations` only works on activities).
+[http://code.google.com/p/roboguice/ RoboGuice] brings the power of the Guice framework to your Android application. It means that you can benefit from the power of dependency injection : low coupling, higher maintainability. Furthermore, `RoboGuice` allow injection of Android components in any class (whereas `AndroidAnnotations` only works on activities).
 
 == What are the advantages of using `AndroidAnnotations` ?==
