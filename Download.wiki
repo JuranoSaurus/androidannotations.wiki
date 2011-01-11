@@ -40,4 +40,4 @@ If you use Maven with your Android project, you will need to add the following t
     </repositories>
 }}}
 
-If you wonder how to use Maven with Android, you may want to read this [http://blog.springsource.com/2010/12/17/spring-android-and-maven-part-1/ excellent article].
+If you wonder how to use Maven with Android, you should read this [http://blog.springsource.com/2010/12/17/spring-android-and-maven-part-1/ excellent article].
