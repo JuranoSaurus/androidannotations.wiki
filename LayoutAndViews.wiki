@@ -1,8 +1,10 @@
 #summary Layout and views
 
-=@Layout=
+=@Enhance=
 
-The @Layout annotation indicates that an activity is part of `AndroidAnnotations`. Its value parameter must be a valid layout id, that will be used as the [http://developer.android.com/reference/android/app/Activity.html#setContentView%28int%29 content view] for the activity. The activity must not be final.
+The @Enhance annotation indicates that an activity is part of `AndroidAnnotations`. Its value parameter must be a valid layout id, that will be used as the [http://developer.android.com/reference/android/app/Activity.html#setContentView%28int%29 content view] for the activity. The activity must not be final.
+
+You can leave the value parameter empty, which means that no content view will be set. You will probably combine this with using `@BeforeCreate`, to set the content view yourself before injection is done.
 
 Usage example:
 {{{
