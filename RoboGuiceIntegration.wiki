@@ -10,7 +10,7 @@
   # [http://code.google.com/p/roboguice/wiki/Installation Add RoboGuice] to your project.
   # Instead of having activities that inherit from `GuiceActivity`, simply annotate them with `@RoboGuice`:
 {{{
-@Layout(R.layout.main)
+@Enhance(R.layout.main)
 @RoboGuice
 public class AstroGirl extends Activity {
 	
