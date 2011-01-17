@@ -8,7 +8,7 @@ You can leave the value parameter empty, which means that no content view will b
 
 Usage example:
 {{{
-@Layout(R.layout.main)
+@Enhance(R.layout.main)
 public class MyActivity extends Activity {
 [...]
 }}}
