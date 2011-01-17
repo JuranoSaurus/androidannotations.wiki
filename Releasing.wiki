@@ -29,6 +29,8 @@ cd release
 svn checkout https://androidannotations.googlecode.com/svn/trunk/AndroidAnnotations .
 mvn release:prepare
 mvn release:perform
+cd ..
+rm -rf release
 }}}
   * In case something went wrong, you *must* run `mvn release:rollback`
   * Update the HelloWorldEclipse project with the new `AndroidAnnotation` snapshot version number : In project properties, fix build path and annotation processing factory path.
