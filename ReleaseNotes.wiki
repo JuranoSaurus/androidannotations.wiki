@@ -1,11 +1,11 @@
 #summary Release Notes
 
 = 1.0-RC4 =
-  * Fixed issue 11 : overriding more startActivity`*`() methods
-  * Fixed issue 12 : @Extra throws NPE when extra not set
+  * Fixed issue 11: overriding more startActivity`*`() methods
+  * Fixed issue 12: @Extra throws NPE when extra not set
   * Support for `@BeforeCreate` (issue 13)
   * Renamed @Layout to @Enhance
-  * Fixed issue 10 : remove the need for @Layout
+  * Fixed issue 10: remove the need for @Layout
 
 = 1.0-RC3 =
   * Support for integrating with [http://code.google.com/p/roboguice/ RoboGuice]
