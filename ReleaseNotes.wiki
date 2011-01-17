@@ -1,8 +1,13 @@
 #summary Release Notes
 
+= 1.0-RC4 =
+  * Support for @BeforeCreate (issue 13)
+  * Fixed issue 12 : @Extra throws NPE when extra not set
+  * Fixed issue 11 : overriding more startActivity*() methods
+
 
 = 1.0-RC3 =
-  * Support for integration with [http://code.google.com/p/roboguice/ RoboGuice]
+  * Support for integrating with [http://code.google.com/p/roboguice/ RoboGuice]
 
 = 1.0-RC2 =
   * android.R support
