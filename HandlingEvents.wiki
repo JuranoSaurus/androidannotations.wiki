@@ -4,7 +4,7 @@ Currently, `AndroidAnnotations` support the following [http://developer.android.
 
 =@Click=
 
-The @Click annotation indicates that an activity method should be called when the corresponding view is clicked. The view id can be set in the annotation parameter, ie @Click(R.id.myButton). It the view id is not set, the name of the method will be used. The method may have zero or one parameter, and this parameter can only be a View. The method must not be private.
+The @Click annotation indicates that an activity method should be called when the corresponding view is clicked. The view id can be set in the annotation parameter, ie @Click(R.id.myButton). It the view id is not set, the name of the method will be used. The method may have zero or one parameter, and this parameter can only be a View. The method must not be private. Two different methods cannot handle the same view.
 
 Usage example:
 {{{
