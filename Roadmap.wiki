@@ -2,10 +2,4 @@
 
 = Feature roadmap =
 
-== 1.0 release ==
-  * At least one RC and enough feedback (issues + bug fixes if needed)
-  * Detailed Java for each annotation, plus Javadoc for maintainers
-  * Review of all wiki documentation
-
-== After 1.0 release ==
-  * Please [http://code.google.com/p/androidannotations/issues/list vote for issues] or [http://code.google.com/p/androidannotations/issues/entry create new ones], so that we may choose appropriately what should come next!
+The 1.0 version has just been released. The feature roadmap for the 1.1 release must be decided. Please [http://code.google.com/p/androidannotations/issues/list vote for issues] or [http://code.google.com/p/androidannotations/issues/entry create new ones], so that we may choose appropriately what should come next!
