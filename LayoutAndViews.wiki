@@ -25,7 +25,7 @@ public class MyActivity extends Activity {
 
 =`@ViewById`=
 
-The `@ViewById` annotation indicates that an activity field should be injected with the corresponding View component from the layout. It is the same as calling the [http://developer.android.com/reference/android/app/Activity.html#findViewById%28int%29 findViewById] method. The view id can be set in the annotation parameter, ie `@ViewById(R.id.myTextView)`. It the view id is not set, the name of the field will be used. The field must not be private.
+The `@ViewById` annotation indicates that an activity field should be injected with the corresponding View component from the layout. It is the same as calling the [http://developer.android.com/reference/android/app/Activity.html#findViewById%28int%29 findViewById()] method. The view id can be set in the annotation parameter, ie `@ViewById(R.id.myTextView)`. It the view id is not set, the name of the field will be used. The field must not be private.
 
 Usage example:
 {{{
