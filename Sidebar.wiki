@@ -15,7 +15,7 @@
     * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/MyActivity.java MyActivity]
     * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/ActivityWithExtra.java ActivityWithExtra]
     * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/MyListActivity.java MyListActivity]
-    * [http://code.google.com/p/androidannotations/source/browse/trunk/RoboGuiceExample/src/com/googlecode/androidannotations/roboguiceexample/AstroGirl.java AndroidAnnotations + RoboGuice]
+    * [http://code.google.com/p/androidannotations/source/browse/trunk/RoboGuiceExample/src/com/googlecode/androidannotations/roboguiceexample/AstroGirl.java @RoboGuice]
   * [Contributing Contributing]
     * [HowToContributeCode How to contribute code]
     * [AddingFunctionalities Adding new functionalities]
