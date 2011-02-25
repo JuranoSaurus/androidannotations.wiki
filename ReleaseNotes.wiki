@@ -1,5 +1,14 @@
 #summary Release Notes
 
+= 1.0.1 =
+
+  * Fixed issue 17 : support for `RoboGuice` 1.0 and 1.1. Event listeners (RoboGuice 1.1) are supported as well.
+  * Fixed issue 18 : injection happens before `@BeforeCreate` method calls (except view injection of course)
+  * Fixed issue 2 : @Click and other listener methods cannot be used twice for the same id
+  * Improved javadocs
+  * Improved code generation, with support for imports
+  * @Enhance annotated classes may now be abstract (useful with `RoboGuice` : you can let your activity implement `InjectorProvider` and call the getInjector method, which will be implemented in the generated subclass)
+
 = 1.0-RC4 =
   * Fixed issue 11: overriding more startActivity`*`() methods
   * Fixed issue 12: @Extra throws NPE when extra not set
