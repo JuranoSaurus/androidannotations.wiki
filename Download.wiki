@@ -1,13 +1,11 @@
 #summary Downloading AndroidAnnotations
 #labels Featured
 
- = [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/1.0-RC4/androidannotations-1.0-RC4.jar Download AndroidAnnotations 1.0-RC4] =
+ = [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/1.0.1/androidannotations-1.0.1.jar Download AndroidAnnotations 1.0.1] =
 
-as well as the [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/1.0-RC4/androidannotations-1.0-RC4-javadoc.jar Javadoc]
+as well as the [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/1.0-RC4/androidannotations-1.0.1-javadoc.jar Javadoc]
 
 and then [Configuring configure] your Android project.
-
-As you can see, this release is currently a *release candidate*. We need [http://code.google.com/p/androidannotations/issues/list your help] to reach the 1.0 final release.
 
 == Repository ==
 
@@ -25,7 +23,7 @@ If you use Maven with your Android project, you will need to add the following t
 		<dependency>
 			<groupId>com.googlecode.androidannotations</groupId>
 			<artifactId>androidannotations</artifactId>
-			<version>1.0-RC4</version>
+			<version>1.0.1</version>
 		</dependency>
 	</dependencies>
 }}}
