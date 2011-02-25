@@ -9,10 +9,10 @@ Now that your project is [Configuring configured] to use `AndroidAnnotations`, l
 @Enhance(R.layout.main)
 public class MyActivity extends Activity {
 
-    @UiView
+    @ViewById
     EditText myInput;
         
-    @UiView(R.id.myTextView)
+    @ViewById(R.id.myTextView)
     TextView textView;
         
     @Click
