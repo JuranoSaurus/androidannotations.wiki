@@ -1,6 +1,6 @@
 #summary Handling events
 
-Currently, AndroidAnnotations support the following [http://developer.android.com/guide/topics/ui/ui-events.html#EventListeners events] on views: [http://developer.android.com/reference/android/view/View.OnClickListener.html clicks] (@Click), long clicks (`@LongClick`), touches (@Touch), items clicks (`@ItemClick`), long item clicks (`@LongItemClick`), item selects (`@ItemSelect`).
+Currently, `AndroidAnnotations` support the following [http://developer.android.com/guide/topics/ui/ui-events.html#EventListeners events] on views: [http://developer.android.com/reference/android/view/View.OnClickListener.html clicks] with @Click, [http://developer.android.com/reference/android/view/View.OnLongClickListener.html long clicks] with `@LongClick`, [http://developer.android.com/reference/android/view/View.OnTouchListener.html touches] with @Touch, [http://developer.android.com/reference/android/widget/AdapterView.OnItemClickListener.html items clicks] with `@ItemClick`, [http://developer.android.com/reference/android/widget/AdapterView.OnItemLongClickListener.html long item clicks] with `@LongItemClick`, [http://developer.android.com/reference/android/widget/AdapterView.OnItemSelectedListener.html item selection] with `@ItemSelect`.
 
 =@Click=
 
