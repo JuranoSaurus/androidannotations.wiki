@@ -36,7 +36,6 @@ public class MyListener {
         public void doSomethingOnResume(@Observes OnResumeEvent onResume) {
                 Toast.makeText(context, "Activity has been resumed", Toast.LENGTH_LONG).show();
         }
-
 }
 }}}
 
