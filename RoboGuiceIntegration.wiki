@@ -11,7 +11,7 @@
   # Instead of having activities that inherit from `GuiceActivity`, simply annotate them with `@RoboGuice`:
 {{{
 @Enhance(R.layout.main)
-@RoboGuice({SomeListener.class, AnotherListener.class})
+@RoboGuice({AstroListener.class, AnotherListener.class})
 public class AstroGirl extends Activity {
 	
 	@ViewById
@@ -28,7 +28,7 @@ public class AstroGirl extends Activity {
 }
 }}}
 {{{
-public class MyListener {
+public class AstroListener {
 
         @Inject
         Context context;
