@@ -8,7 +8,7 @@
 == Integrating `RoboGuice` and `AndroidAnnotation`==
   # [GettingStarted Add AndroidAnnotations] to your project.
   # [http://code.google.com/p/roboguice/wiki/Installation Add RoboGuice] to your project.
-  # Instead of having activities that inherit from `RoboActivity`, simply annotate them with `@RoboGuice`
+  # Instead of having activities that inherit from `RoboActivity`, simply annotate them with `@RoboGuice`.
   # Looking for a working example ? Have a look [http://code.google.com/p/androidannotations/source/browse/trunk/RoboGuiceExample RoboGuiceExample]!
 {{{
 @Enhance(R.layout.main)
