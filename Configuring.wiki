@@ -10,7 +10,7 @@ Do the following to use `AndroidAnnotations` within the Eclipse IDE:
   * Go to "Java Build Path - Libraries" and add the [Download androidannotations-X.X.X-api.jar] JAR
   * Go to "Java Compiler" and make sure that "Compiler compliance level" is set to "1.6", otherwise the processor won't be activated
   * Go to "Java Compiler - Annotation Processing" and choose "Enable annotation processing"
-  * Go to "Java Compiler - Annotation Processing - Factory Path" and add the `AndroidAnnotations.jar` JAR
+  * Go to "Java Compiler - Annotation Processing - Factory Path" and add the [Download androidannotations-X.X.X.jar] JAR
   * Confirm the workspace rebuild
   * You can [FirstActivity start using] `AndroidAnnotations` and you now should see any annotation problems as regular error markers within the editor and in the _Problem_ view.
 ----
