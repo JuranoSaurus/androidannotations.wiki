@@ -3,12 +3,12 @@
 
  = [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/1.0.2/ Download AndroidAnnotations 1.0.2] =
 
-You will need the following files :
+You will need the following JARs :
 
   * *androidannotations-X.X.X.jar* : the annotation processor JAR, that will generate the Android boilerplate code based on annotations in your code.
   * *androidannotations-X.X.X-api.jar* : The API JAR that only contains the annotations you will use in your code. 
 
-Those files might be of some help too :
+Those JARs might be of some help too :
 
   * *androidannotations-X.X.X-javadoc.jar* : The javadocs JAR, to be linked with the API JAR so that you may read Javadoc comments on how to use the annotations.
   * *androidannotations-X.X.X-sources.jar* : The sources JAR for code explorers and other curious minded people ;-) .
