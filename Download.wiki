@@ -1,17 +1,19 @@
 #summary Downloading AndroidAnnotations
 #labels Featured
 
- = [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/1.0.1/androidannotations-1.0.1.jar Download AndroidAnnotations 1.0.1] =
+ = [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/1.0.2/ Download AndroidAnnotations 1.0.2] =
 
-as well as the [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/1.0-RC4/androidannotations-1.0.1-javadoc.jar Javadoc]
+You will need the following files :
 
-and then [Configuring configure] your Android project.
+  * *androidannotations-X.X.X.jar* : the annotation processor JAR, that will generate the Android boilerplate code based on annotations in your code.
+  * *androidannotations-X.X.X-api.jar* : The API JAR that only contains the annotations you will use in your code. 
 
-== Repository ==
+Those files might be of some help too :
 
-`AndroidAnnotations` is available as a JAR artifact in a Maven 2 repository, that is hosted on this project's SVN repository.
+  * *androidannotations-X.X.X-javadoc.jar* : The javadocs JAR, to be linked with the API JAR so that you may read Javadoc comments on how to use the annotations.
+  * *androidannotations-X.X.X-sources.jar* : The sources JAR for code explorers and other curious minded people ;-) .
 
-You can find our official releases [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/ on the repository].
+When done with downloading AndroidAnnotations, [Configuring configure] your Android project.
 
 == Maven ==
 
@@ -23,7 +25,12 @@ If you use Maven with your Android project, you will need to add the following t
 		<dependency>
 			<groupId>com.googlecode.androidannotations</groupId>
 			<artifactId>androidannotations</artifactId>
-			<version>1.0.1</version>
+			<version>X.X.X</version>
+		</dependency>
+		<dependency>
+			<groupId>com.googlecode.androidannotations</groupId>
+			<artifactId>androidannotations-api</artifactId>
+			<version>X.X.X</version>
 		</dependency>
 	</dependencies>
 }}}
@@ -39,3 +46,5 @@ If you use Maven with your Android project, you will need to add the following t
 }}}
 
 If you wonder how to use Maven with Android, you should read this [http://blog.springsource.com/2010/12/17/spring-android-and-maven-part-1/ excellent article].
+
+I didn't test AndroidAnnotations integration with Maven. If you happen to do so, please do not hesitate to contribute a tutorial ;-) .
