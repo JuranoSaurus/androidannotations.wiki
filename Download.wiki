@@ -29,7 +29,8 @@ If you use Maven with your Android project, you will need to add the following t
 		</dependency>
 		<dependency>
 			<groupId>com.googlecode.androidannotations</groupId>
-			<artifactId>androidannotations-api</artifactId>
+			<artifactId>androidannotations</artifactId>
+                        <classifier>api</classifier>
 			<version>X.X.X</version>
 		</dependency>
 	</dependencies>
@@ -47,4 +48,4 @@ If you use Maven with your Android project, you will need to add the following t
 
 If you wonder how to use Maven with Android, you should read this [http://blog.springsource.com/2010/12/17/spring-android-and-maven-part-1/ excellent article].
 
-I didn't test AndroidAnnotations integration with Maven. If you happen to do so, please do not hesitate to contribute a tutorial ;-) .
+I didn't test `AndroidAnnotations` integration with Maven. If you happen to do so, please do not hesitate to contribute a tutorial ;-) .
