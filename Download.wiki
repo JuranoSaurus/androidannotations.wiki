@@ -13,7 +13,7 @@ Those JARs might be of some help too :
   * *androidannotations-X.X.X-javadoc.jar* : The javadocs JAR, to be linked with the API JAR so that you may read Javadoc comments on how to use the annotations.
   * *androidannotations-X.X.X-sources.jar* : The sources JAR for code explorers and other curious minded people ;-) .
 
-When done with downloading AndroidAnnotations, [Configuring configure] your Android project.
+When done with downloading the JARs, [Configuring configure] your Android project.
 
 == Maven ==
 
