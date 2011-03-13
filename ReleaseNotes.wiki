@@ -1,5 +1,11 @@
 #summary Release Notes
 
+= 1.0.2 =
+
+  * Fixed issue 22: Support for `RoboGuice` 1.1.1, removed support for `RoboGuice` 1.0 and 1.1 (too much hassle). `RoboGuice` 1.1.1 bug fixes have been successfully backported to AndroidAnnotations.
+  * Fixed issue 24: synchronized keyword is not allowed anymore on @UiThread and @Background methods.
+  * Fixed issue 21: Created a thin API JAR that should be included in the build path instead of the whole preprocessor JAR. AndroidAnnotations has a much smaller footprint !
+
 = 1.0.1 =
 
   * Fixed issue 17: support for `RoboGuice` 1.0 and 1.1. Event listeners (`RoboGuice 1.1`) are supported as well.
