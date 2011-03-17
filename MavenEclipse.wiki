@@ -5,12 +5,7 @@ Follow the [http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integra
 == Add the following pom configuration ==
 {{{
 <dependencies>
-	<dependency>
-		<groupId>com.google.android</groupId>
-		<artifactId>android</artifactId>
-		<version>2.2.1</version>
-		<scope>provided</scope>
-	</dependency>
+        <!-- [...] -->
 	<dependency>
 		<groupId>com.googlecode.androidannotations</groupId>
 		<artifactId>androidannotations</artifactId>
