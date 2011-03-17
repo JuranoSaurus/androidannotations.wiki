@@ -58,9 +58,9 @@ Add the following to your pom configuration
 			</executions>
 			<dependencies>
 				<dependency>
-					<groupId>info.piwai.buildergen</groupId>
-					<artifactId>buildergen</artifactId>
-					<version>${project.version}</version>
+					<groupId>com.googlecode.androidannotations</groupId>
+					<artifactId>androidannotations</artifactId>
+					<version>1.0.3</version>
 				</dependency>
 			</dependencies>
 		</plugin>
