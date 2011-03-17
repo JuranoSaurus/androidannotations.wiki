@@ -21,29 +21,29 @@ If you use Maven with your Android project, you will need to add the following t
 
   # the `AndroidAnnotations` *dependency*
 {{{
-	<dependencies>
-		<dependency>
-			<groupId>com.googlecode.androidannotations</groupId>
-			<artifactId>androidannotations</artifactId>
-			<version>X.X.X</version>
-		</dependency>
-		<dependency>
-			<groupId>com.googlecode.androidannotations</groupId>
-			<artifactId>androidannotations</artifactId>
-                        <classifier>api</classifier>
-			<version>X.X.X</version>
-		</dependency>
-	</dependencies>
+<dependencies>
+	<dependency>
+		<groupId>com.googlecode.androidannotations</groupId>
+		<artifactId>androidannotations</artifactId>
+		<version>X.X.X</version>
+	</dependency>
+	<dependency>
+		<groupId>com.googlecode.androidannotations</groupId>
+		<artifactId>androidannotations</artifactId>
+                <classifier>api</classifier>
+		<version>X.X.X</version>
+	</dependency>
+</dependencies>
 }}}
   # the `AndroidAnnotations` *repository*
 {{{
-    <repositories>
-        <repository>
-            <id>androidannotations-repository</id>
-            <name>androidannotations Maven2 repository</name>
-            <url>http://androidannotations.googlecode.com/svn/repository/</url>
-        </repository>
-    </repositories>
+<repositories>
+	<repository>
+		<id>androidannotations-repository</id>
+		<name>androidannotations Maven2 repository</name>
+		<url>http://androidannotations.googlecode.com/svn/repository/</url>
+	</repository>
+</repositories>
 }}}
 
 If you wonder how to use Maven with Android, you should read this [http://blog.springsource.com/2010/12/17/spring-android-and-maven-part-1/ excellent article].
