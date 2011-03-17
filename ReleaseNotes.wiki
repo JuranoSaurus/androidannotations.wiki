@@ -1,5 +1,10 @@
 #summary Release Notes
 
+= 1.0.3 =
+
+  * Fixed issue 25: Missing View import when using @RoboGuice without some other annotations.
+  * Removed an unused @Inject import in some cases
+
 = 1.0.2 =
 
   * Fixed issue 22: Support for `RoboGuice` 1.1.1, removed support for `RoboGuice` 1.0 and 1.1 (too much hassle). `RoboGuice` 1.1.1 bug fixes have been successfully backported to `AndroidAnnotations`.
