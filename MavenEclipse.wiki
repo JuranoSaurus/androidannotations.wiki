@@ -28,6 +28,11 @@ Add the following to your pom configuration
 		<id>maven-annotation-plugin-repo</id>
 		<url>http://maven-annotation-plugin.googlecode.com/svn/trunk/mavenrepo</url>
 	</pluginRepository>
+	<pluginRepository>
+		<id>androidannotations-repository</id>
+		<name>androidannotations Maven2 repository</name>
+		<url>http://androidannotations.googlecode.com/svn/repository/</url>
+	</pluginRepository>
 </pluginRepositories>
 }}}
 {{{
