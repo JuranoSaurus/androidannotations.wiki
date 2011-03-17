@@ -1,0 +1,3 @@
+
+
+  * Follow the [http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/wiki/GettingStarted GettingStarted]
