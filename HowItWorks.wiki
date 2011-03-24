@@ -38,8 +38,3 @@ However, with `AndroidAnnotations`, the real activity that should be started is 
 {{{
 startActivity(this, MyListActivity_.class);
 }}}
-
-Please notice that `AndroidAnnotations` adds a [http://code.google.com/p/androidannotations/source/browse/trunk/AndroidAnnotations/src/main/java/com/googlecode/androidannotations/generation/StartActivityInstruction.java bit of magic] to let you start activities without adding the "`_`". From any annotated activity, you can start another annotated activity without adding "`_`" (which will be automatically added):
-{{{
-startActivity(this, MyListActivity.class);
-}}}
