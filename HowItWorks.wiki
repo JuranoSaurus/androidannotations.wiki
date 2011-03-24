@@ -34,7 +34,7 @@ In Android, you usually start an activity this way:
 startActivity(this, MyListActivity.class);
 }}}
 
-However, with `AndroidAnnotations`, the real activity that should be started is `MyListActivity_.`:
+However, with `AndroidAnnotations`, the real activity that should be started is `MyListActivity_`:
 {{{
 startActivity(this, MyListActivity_.class);
 }}}
