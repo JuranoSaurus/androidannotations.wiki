@@ -2,6 +2,8 @@
 
 _Warning: `AndroidAnnotations` integration with Maven and Eclipse currently only works with 2.0-SNAPSHOT version of `AndroidAnnotations`._
 
+Looking for a working example? See [http://code.google.com/p/androidannotations/source/browse/trunk/maveneclipse this project].
+
 = Create / import a project =
 
 Follow the [http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/wiki/GettingStarted GettingStarted] page of the m2eclipse-android-integration plugin to create / import your project as a Maven+Android project.
