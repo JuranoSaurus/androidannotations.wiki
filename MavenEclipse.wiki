@@ -1,6 +1,6 @@
 #summary Using AndroidAnnotations with Maven and Eclipse
 
-_Warning: AndroidAnnotations integration with Maven and Eclipse currently only works with 2.0-SNAPSHOT version of AndroidAnnotations._
+_Warning: `AndroidAnnotations` integration with Maven and Eclipse currently only works with 2.0-SNAPSHOT version of `AndroidAnnotations`._
 
 = Create / import a project =
 
