@@ -15,4 +15,4 @@ Those JARs might be of some help too :
 
 When done with downloading the JARs, [Configuring configure] your Android project.
 
-Maven user? Please see the [MavenEclipse dedicated page].
+*Maven* user? Please see the [MavenEclipse dedicated page].
