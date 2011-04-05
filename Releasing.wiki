@@ -1,8 +1,13 @@
-#summary Release Instructions
+#summary This page describes how to create a new AndroidAnnotations release.
 
-= Before releasing =
+= Introduction =
 
-Add the scm user informations to your Settings.xml
+This page is addressed at AndroidAnnotations developers. It documents the steps that should be followed when creating a new AndroidAnnotations release.
+
+= Needed software and configuration =
+
+  * Install [http://maven.apache.org/download.html Maven]
+  * Add the scm user informations to your Settings.xml
 {{{
 <?xml version="1.0" encoding="UTF-8"?>
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
@@ -19,8 +24,7 @@ Add the scm user informations to your Settings.xml
 </settings>
 }}}
 
-= For each release =
-
+= Releasing =
 
   * Enter the following commands :
 {{{
@@ -33,6 +37,9 @@ cd ..
 rm -rf release
 }}}
   * In case something went wrong, you *must* run `mvn release:rollback`
+
+= After releasing =
+
   * Update the HelloWorldEclipse project with the new `AndroidAnnotation` snapshot version number : In project properties, fix build path and annotation processing factory path.
   * Update the `RoboGuiceExample` project with the new `AndroidAnnotation` snapshot version number : In project properties, fix build path and annotation processing factory path.
   * Update the [Download download] wiki page with the latest version number (6 places)
