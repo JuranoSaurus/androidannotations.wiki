@@ -14,3 +14,5 @@ Those JARs might be of some help too :
   * *androidannotations-X.X.X-sources.jar* : The sources JAR for code explorers and other curious minded people ;-) .
 
 When done with downloading the JARs, [Configuring configure] your Android project.
+
+Maven user? Please see the [MavenEclipse dedicated page].
