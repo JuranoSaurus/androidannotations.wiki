@@ -1,6 +1,6 @@
   * [GettingStarted Get Started]
     * [Download Download]
-    * [Configuring Configure]
+    * [Configuring Configure] your project
     * [FirstActivity Annotate] your first activity
   * [Documentation Documentation]
     * [HowItWorks How it works]
