@@ -1,5 +1,5 @@
   * [GettingStarted Get Started]
-    * [Download Download]
+    * [Download Download] the jar
     * [Configuring Configure] your project
     * [FirstActivity Annotate] your first activity
   * [Documentation Documentation]
