@@ -61,3 +61,30 @@ Make sure your project is built with Java 1.6:
 
 = Eclipse configuration =
 The previous configuration enables AndroidAnnotations usage from the command line (e.g using `mvn package`). However, since Eclipse uses its own compiler, you'll need to configure it to use AnnotationProcessing.
+
+The steps are quite simple though:
+
+  * Right-click your project, choose *Properties*
+  * Go to *Java Compiler - Annotation Processing* and choose *Enable annotation processing*
+  * Go to *Java Compiler - Annotation Processing - Factory Path*, click on *Add Variable*, select on *M2_REPO* and click on *Extend...* and select the following JAR : *com/googlecode/androidannotations/androidannotations/2.0-SNAPSHOT/androidannotations-2.0-SNAPSHOT.jar*
+  * Confirm the workspace rebuild
+
+Done!
+
+The previous manual configuration can also be created by adding the following files at the root of your project:
+
+*.factorypath*
+{{{
+<factorypath>
+    <factorypathentry kind="PLUGIN" id="org.eclipse.jst.ws.annotations.core" enabled="true" runInBatchMode="false"/>
+    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations/2.0-SNAPSHOT/androidannotations-2.0-SNAPSHOT.jar" enabled="true" runInBatchMode="false"/>
+</factorypath>
+}}}
+
+*.settings/org.eclipse.jdt.apt.core.prefs*
+{{{
+eclipse.preferences.version=1
+org.eclipse.jdt.apt.aptEnabled=true
+org.eclipse.jdt.apt.genSrcDir=.apt_generated
+org.eclipse.jdt.apt.reconcileEnabled=true
+}}}
