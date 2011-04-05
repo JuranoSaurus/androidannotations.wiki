@@ -17,9 +17,23 @@ When done with downloading the JARs, [Configuring configure] your Android projec
 
 == Maven ==
 
-If you use Maven with your Android project, you will need to add the following to your pom.xml :
+If you use Maven in your Android project, you need to add the AndroidAnnotations repository and the AndroidAnnotations dependency to your pom.xml. 
 
-  # the `AndroidAnnotations` *dependency*
+=== Current Releases (pre 2.0) ===
+
+You will need the following repository in your Maven project:
+
+{{{
+<repositories>
+    <repository>
+        <id>androidannotations-releases</id>
+        <url>http://androidannotations.googlecode.com/svn/repository/</url>
+    </repository>
+</repositories>
+}}}
+
+As well as the following dependency:
+
 {{{
 <dependencies>
 	<dependency>
@@ -35,17 +49,70 @@ If you use Maven with your Android project, you will need to add the following t
 	</dependency>
 </dependencies>
 }}}
-  # the `AndroidAnnotations` *repository*
+
+=== Future Releases (starting at 2.0) ===
+
+You will need the following repository in your Maven project:
+
 {{{
 <repositories>
-	<repository>
-		<id>androidannotations-repository</id>
-		<name>androidannotations Maven2 repository</name>
-		<url>http://androidannotations.googlecode.com/svn/repository/</url>
-	</repository>
+    <repository>
+        <id>androidannotations-releases</id>
+        <url>http://androidannotations.googlecode.com/svn/repository/releases</url>
+    </repository>
 </repositories>
 }}}
 
+As well as the following dependency:
+
+{{{
+<dependencies>
+	<dependency>
+		<groupId>com.googlecode.androidannotations</groupId>
+		<artifactId>androidannotations</artifactId>
+		<version>X.X.X</version>
+	</dependency>
+	<dependency>
+		<groupId>com.googlecode.androidannotations</groupId>
+		<artifactId>androidannotations</artifactId>
+                <classifier>api</classifier>
+		<version>X.X.X</version>
+	</dependency>
+</dependencies>
+}}}
+
+=== Snapshots ===
+
+You will need the following repository in your Maven project:
+
+{{{
+<repositories>
+    <repository>
+        <id>androidannotations-snapshots</id>
+        <url>http://androidannotations.googlecode.com/svn/repository/snapshots</url>
+    </repository>
+</repositories>
+}}}
+
+As well as the following dependency:
+
+{{{
+<dependencies>
+	<dependency>
+		<groupId>com.googlecode.androidannotations</groupId>
+		<artifactId>androidannotations</artifactId>
+		<version>X.X.X-SNAPSHOT</version>
+	</dependency>
+	<dependency>
+		<groupId>com.googlecode.androidannotations</groupId>
+		<artifactId>androidannotations</artifactId>
+                <classifier>api</classifier>
+		<version>X.X.X-SNAPSHOT</version>
+	</dependency>
+</dependencies>
+}}}
+
+
 If you wonder how to use Maven with Android, you should read this [http://blog.springsource.com/2010/12/17/spring-android-and-maven-part-1/ excellent article].
 
-I didn't test `AndroidAnnotations` integration with Maven. If you happen to do so, please do not hesitate to contribute a tutorial ;-) .
+I didn't test fully `AndroidAnnotations` integration with Maven yet. If you happen to do so, please do not hesitate to contribute (see [MavenEclipse]).
