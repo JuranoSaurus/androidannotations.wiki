@@ -1,5 +1,7 @@
 = WARNING : Work In Progress =
 
+This page needs to be rewritten.
+
 == Old stuff from the [Download] page ==
 
 If you use Maven in your Android project, you need to add the `AndroidAnnotations` repository and the `AndroidAnnotations` dependency to your pom.xml. 
