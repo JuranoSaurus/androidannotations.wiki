@@ -60,7 +60,7 @@ Make sure your project is built with Java 1.6:
 }}}
 
 = Eclipse configuration =
-The previous configuration enables AndroidAnnotations usage from the command line (e.g using `mvn package`). However, since Eclipse uses its own compiler, you'll need to configure it to use AnnotationProcessing.
+The previous configuration enables `AndroidAnnotations` usage from the command line (e.g using `mvn package`). However, since Eclipse uses its own compiler, you'll need to configure it to use too.
 
 The steps are quite simple though:
 
