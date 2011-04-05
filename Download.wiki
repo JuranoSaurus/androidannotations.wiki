@@ -17,7 +17,7 @@ When done with downloading the JARs, [Configuring configure] your Android projec
 
 == Maven ==
 
-If you use Maven in your Android project, you need to add the AndroidAnnotations repository and the AndroidAnnotations dependency to your pom.xml. 
+If you use Maven in your Android project, you need to add the `AndroidAnnotations` repository and the `AndroidAnnotations` dependency to your pom.xml. 
 
 === Current Releases (pre 2.0) ===
 
