@@ -39,3 +39,14 @@ rm -rf release
   * Update the [ReleaseNotes release notes] wiki page with this release notes (new features, bug fixes, etc)
   * Update the [Roadmap roadmap] wiki page
   * Update the welcome page if necessary, from the "Administer" tab
+
+= Deploying a snapshot =
+
+You might want to deploy a snapshot, for instance to let users test a bugfix without having to create a stable release.
+
+To do so, enter the following command :
+{{{
+mvn clean deploy
+}}}
+
+The snapshot should be available in the in the *snapshots* Maven [http://androidannotations.googlecode.com/svn/repository/snapshots/com/googlecode/androidannotations/androidannotations/ repository].
