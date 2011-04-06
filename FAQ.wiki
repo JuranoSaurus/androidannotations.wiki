@@ -7,7 +7,7 @@
   * [#@ViewById_and_@Click_look_very_similar_to_GWTs_@UiField_and_@UiHan @ViewById and @Click look very similar to GWTs @UiField and @UiHandler, don't they ?]
 
 == Generating code ? Yuk! C'mon man, it's 2011! ==
-Some people will argue that generating code should be avoided as much as possible. Here are the reasons why I think it can still be a good idea :
+Some people will argue that generating code should be avoided as much as possible. Here are the reasons why I think it can still be a good idea:
 
   * Thanks to Java6's Annotation Processing Tool, the code is automatically generated each time you compile. Which means the generated code is *always up to date*.
   * Android does not (yet) provide quick reflection and dynamic code generation. Which means that we are currently have the choice with either *slow reflection*/Java dynamic proxies (limited to implementing interfaces), or generating code.
