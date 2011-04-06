@@ -6,7 +6,7 @@ So much things... Those release notes are still a WIP, I'll clean them up ASAP.
   * CodeModel
   * Maven instructions
   * RClassFinder does not return null anymore when the r class is not found. Fixes issue 26
-  * Removed overriding of startActivity* methods. Closes  issue 27 .
+  * Removed overriding of startActivity`*` methods. Closes  issue 27 .
   * Fixed a bug when the @ItemSelect method has no parameter (it would not compile)
   * better printing of unexpected exceptions
   * bug fix for @Transactional, which didn't call through super
