@@ -12,6 +12,7 @@
     * [WorkingWithThreads Working with threads]
     * [RoboGuiceIntegration Integration with RoboGuice]
     * [MavenEclipse Maven + Eclipse]
+    * [http://androidannotations.googlecode.com/svn/javadoc/2.0-SNAPSHOT/index.html Javadoc]
   * Examples
     * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/MyActivity.java MyActivity]
     * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/ActivityWithExtra.java ActivityWithExtra]
