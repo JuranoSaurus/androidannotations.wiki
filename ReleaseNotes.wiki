@@ -19,8 +19,7 @@ snapshots in the snapshot repo. Fixes  issue 36
   * Using an executor service instead of a new thread each time an @Background method is called. Fixes issue 4. I also had to catch FilerExceptions that happens when creating twice the same file for different rounds...
   * Renamed @Enhance to @EActivity. Fixes  issue 35 . Also updated the examples, and
 fixed some bugs linked startActivity calls
-  * Improvements based on the Hibernate Metamodel Generator, as well as more
-comments
+  * Improvements based on the Hibernate Metamodel Generator, as well as morecomments
 
 = 1.0.3 =
 
