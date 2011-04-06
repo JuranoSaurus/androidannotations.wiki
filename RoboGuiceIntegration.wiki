@@ -11,7 +11,7 @@
   # Instead of having activities that inherit from `RoboActivity`, simply annotate them with `@RoboGuice`.
   # Looking for a working example ? Have a look [http://code.google.com/p/androidannotations/source/browse/trunk/RoboGuiceExample RoboGuiceExample]!
 {{{
-@Enhance(R.layout.main)
+@EActivity(R.layout.main)
 @RoboGuice({AstroListener.class, AnotherListener.class})
 public class AstroGirl extends Activity {
 	
