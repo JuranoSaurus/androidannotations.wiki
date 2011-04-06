@@ -3,7 +3,7 @@
 Now that your project is [Configuring configured] to use `AndroidAnnotations`, let's have fun with it!
 
   * Create a new activity (or use an already existing one)
-  * Use @Enhance, `@UiView` and @Click on the activity, following this example :
+  * Use @EActivity, `@UiView` and @Click on the activity, following this example :
 
 {{{
 @Enhance(R.layout.main)
