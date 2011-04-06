@@ -14,7 +14,7 @@ Some people will argue that generating code should be avoided as much as possibl
   * Most tools and IDEs *integrate seamlessly* with Java's Annotation Processing Tool : Maven, Ant, Eclipse, Netbeans...
 
 == Why generate subclasses instead of directly modifying the activities ? ==
-Because Java's Annotation Processing Tool does not allow code modification. The only exception to that rule is [http://projectlombok.org/ project Lombok], which is great but is not to work on all Java compilers.
+Because Java's Annotation Processing Tool does not allow code modification. The only exception to that rule is [http://projectlombok.org/ project Lombok], which is great but does not work on all Java compilers.
 
 == How do you compare to [http://code.google.com/p/roboguice RoboGuice] ? ==
 
