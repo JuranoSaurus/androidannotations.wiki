@@ -2,6 +2,6 @@
 
 = Feature roadmap =
 
-The 1.0 version has just been released. 
+The 2.0 version has just been released. 
 
-The feature roadmap for the 1.1 release must be decided. Please [http://code.google.com/p/androidannotations/issues/list vote for issues] or [http://code.google.com/p/androidannotations/issues/entry create new ones], so that we may choose appropriately what should come next!
+The feature roadmap for the 2.1 release must be decided. Please [http://code.google.com/p/androidannotations/issues/list vote for issues] or [http://code.google.com/p/androidannotations/issues/entry create new ones], so that we may choose appropriately what should come next!
