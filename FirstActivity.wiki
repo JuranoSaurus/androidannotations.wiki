@@ -6,7 +6,7 @@ Now that your project is [Configuring configured] to use `AndroidAnnotations`, l
   * Use @EActivity, `@UiView` and @Click on the activity, following this example :
 
 {{{
-@Enhance(R.layout.main)
+@EActivity(R.layout.main)
 public class MyActivity extends Activity {
 
     @ViewById
