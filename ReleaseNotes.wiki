@@ -1,7 +1,7 @@
 #summary Release Notes
 
 = 2.0 =
-  * So much things... I'll dig through the SVN and update this page soon.
+So much things... Those release notes are still a WIP, I'll clean them up ASAP.
 
   * CodeModel
   * Maven instructions
