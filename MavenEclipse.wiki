@@ -77,7 +77,7 @@ The previous manual configuration can also be created by adding the following fi
 {{{
 <factorypath>
     <factorypathentry kind="PLUGIN" id="org.eclipse.jst.ws.annotations.core" enabled="true" runInBatchMode="false"/>
-    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations/2.0-SNAPSHOT/androidannotations-2.0.jar" enabled="true" runInBatchMode="false"/>
+    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations/2.0/androidannotations-2.0.jar" enabled="true" runInBatchMode="false"/>
 </factorypath>
 }}}
 
