@@ -1,8 +1,12 @@
 #summary Release Notes
 
+= 2.0 =
+  * So much things... I'll dig through the SVN and update this page soon.
+
+
 = 1.0.3 =
 
-  * Fixed issue 25: Missing View import when using @RoboGuice without some other annotations.
+  * Fixed issue 25: Missing View import when using `@RoboGuice` without some other annotations.
   * Removed an unused @Inject import in some cases
 
 = 1.0.2 =
