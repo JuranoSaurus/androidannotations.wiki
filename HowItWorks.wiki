@@ -2,12 +2,12 @@
 
 `AndroidAnnotations` works in a very simple way. It automatically adds an extra compilation step that generates source code, using the standard [http://download.oracle.com/javase/6/docs/technotes/guides/apt/index.html Java Annotation Processing Tool].
 
-What source code ? For each @Enhance annotated activity, a subclass of this activity is generated, with the same name plus an underscore appended at the end.
+What source code ? For each @EActivity annotated activity, a subclass of this activity is generated, with the same name plus an underscore appended at the end.
 
 For instance, the following class:
 {{{
 package com.some.company;
-@Enhance(R.id.main)
+@EActivity(R.id.main)
 public class MyActivity extends Activity {
 [...]
 }}}
