@@ -10,15 +10,13 @@ So much things... Those release notes are still a WIP, I'll clean them up ASAP.
   * Fixed a bug when the @ItemSelect method has no parameter (it would not compile)
   * better printing of unexpected exceptions
   * bug fix for @Transactional, which didn't call through super
-  * Updated configuration to create new releases in the new release repo, and
-snapshots in the snapshot repo. Fixes  issue 36 
+  * Updated configuration to create new releases in the new release repo, and snapshots in the snapshot repo. Fixes  issue 36 
   * Activities do not need any more to be in the same package as the R class (because we read the AndroidManifest.xml to read the package)
   * Uploaded Javadoc
   * Removed compile errors on fields when @Enhance is available but has compile errors. Fixes issue 39. Also updated error messages, replacing 'should' with 'can'
   * warnings / compile errors are issued when the activities are not registered in the AndroidManifest.xml file.
   * Using an executor service instead of a new thread each time an @Background method is called. Fixes issue 4. I also had to catch FilerExceptions that happens when creating twice the same file for different rounds...
-  * Renamed @Enhance to @EActivity. Fixes  issue 35 . Also updated the examples, and
-fixed some bugs linked startActivity calls
+  * Renamed @Enhance to @EActivity. Fixes  issue 35 . Also updated the examples, and fixed some bugs linked startActivity calls
   * Improvements based on the Hibernate Metamodel Generator, as well as morecomments
 
 = 1.0.3 =
