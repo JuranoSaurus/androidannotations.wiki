@@ -10,3 +10,4 @@ The following pages describe how to achieve specific goals with `AndroidAnnotati
 ==[SystemServices System Services]==
 ==[WorkingWithThreads Working with threads]==
 ==[RoboGuiceIntegration Integration with RoboGuice]==
+==[http://androidannotations.googlecode.com/svn/javadoc/2.0-SNAPSHOT/index.html Javadoc]==
