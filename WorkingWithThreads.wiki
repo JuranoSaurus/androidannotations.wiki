@@ -33,6 +33,7 @@ void someBackgroundWork(String aParam, long anotherParam) {
     [...]
 }
 }}}
+_In fact, it is not stricly equivalent to the previous code : we use a shared cached thread executor to prevent creating too much threads._
 
 =`@UiThread`=
 The `@UiThread` annotation indicates that an activity method should be run in the [http://developer.android.com/guide/topics/fundamentals.html#threads ui thread]. The method must not be private and must not declare throwing any exception.
