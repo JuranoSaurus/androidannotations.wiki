@@ -59,10 +59,11 @@ svn checkout https://androidannotations.googlecode.com/svn/trunk/AndroidAnnotati
 mvn release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPSHOT -DreleaseVersion=<release-ver> -Dtag=androidannotations-<release-ver>
 # To cancel the release after prepare, you may use "mvn release:rollback".
 mvn release:perform
-svn checkout https://androidannotations.googlecode.com/svn/javadoc
-cp -r target/apidocs javadoc/<release-ver>
-cd javadoc
-svn add <release-ver>
+svn mkdir https://androidannotations.googlecode.com/svn/javadoc/<release-ver> -m "Creating Javadoc folder for version <release-ver>"
+svn checkout https://androidannotations.googlecode.com/svn/javadoc/<release-ver>
+cp -r target/apidocs/* <release-ver>
+cd <release-ver>
+svn add . --force
 svn commit -m "Uploading Javadocs for version <release-ver>"
 cd ../..
 rm -rf release
