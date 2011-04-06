@@ -56,7 +56,7 @@ _This procedure is merely a [http://code.google.com/p/maven-googlecode-plugin/wi
 mkdir release
 cd release
 svn checkout https://androidannotations.googlecode.com/svn/trunk/AndroidAnnotations .
-mvn release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPSHOT -DreleaseVersion=<release-ver> -Dtag=acra-<release-ver>
+mvn release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPSHOT -DreleaseVersion=<release-ver> -Dtag=androidannotations-<release-ver>
 # To cancel the release after prepare, you may use "mvn release:rollback".
 mvn release:perform
 svn checkout https://androidannotations.googlecode.com/svn/javadoc
