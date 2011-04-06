@@ -51,17 +51,22 @@ _This procedure is merely a [http://code.google.com/p/maven-googlecode-plugin/wi
 
 = Releasing =
 
-  * Enter the following commands :
+  * To create a new release, simply enter the following commands, after replacing `<release-ver>` (e.g. *2.0*) and `<next-dev-ver>` (e.g *2.1*) with the good values.
 {{{
 mkdir release
 cd release
 svn checkout https://androidannotations.googlecode.com/svn/trunk/AndroidAnnotations .
-mvn release:prepare
+mvn release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPSHOT -DreleaseVersion=<release-ver> -Dtag=acra-<release-ver>
+# To cancel the release after prepare, you may use "mvn release:rollback".
 mvn release:perform
-cd ..
+svn checkout https://androidannotations.googlecode.com/svn/javadoc
+cp -r target/apidocs javadoc/<release-ver>
+cd javadoc
+svn add <release-ver>
+svn commit -m "Uploading Javadocs for version <release-ver>"
+cd ../..
 rm -rf release
 }}}
-  * In case something went wrong, you *must* run `mvn release:rollback`
 
 = After releasing =
 
