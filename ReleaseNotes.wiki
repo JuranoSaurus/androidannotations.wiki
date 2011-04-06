@@ -3,6 +3,12 @@
 = 2.0 =
   * So much things... I'll dig through the SVN and update this page soon.
 
+* CodeModel
+* Maven instructions
+* RClassFinder does not return null anymore when the r class is not found. Fixes issue 26
+* Removed overriding of startActivity* methods. Closes  issue 27 .
+* Fixed a bug when the @ItemSelect method has no parameter (it would not compile)
+* better printing of unexpected exceptions
 
 = 1.0.3 =
 
