@@ -15,9 +15,9 @@ So much things... Those release notes are still a WIP, I'll clean them up ASAP.
   * Issue 29: Added online [http://androidannotations.googlecode.com/svn/javadoc/2.0/index.html Javadoc]
   * Issue 39: Removed compile errors on class members when @EActivity is available but has compile errors.
   * Issue 34: Compile errors are issued when @EActivity annotated activities are not registered in the AndroidManifest.xml file.
-  * Issue 4: Using an executor service instead of a new thread each time an @Background method is called. I also had to catch FilerExceptions that happens when creating twice the same file for different rounds...
-  * Renamed @Enhance to @EActivity. Fixes  issue 35 . Also updated the examples, and fixed some bugs linked startActivity calls
-  * Improvements based on the Hibernate Metamodel Generator, as well as morecomments
+  * Issue 4: Using a shared executor service instead of creating a new thread each time an @Background method is called.
+  * Issue 35: Renamed @Enhance to @EActivity.
+  * Global improvements based on the Hibernate Metamodel Generator (which is an annotation processor).
 
 Bug fixes:
   * Issue 26: RClassFinder returned null when the r class was not found, which lead to NPE in CoumpoundRClass at compile time instead of a clear error message.
