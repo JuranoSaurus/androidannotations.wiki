@@ -21,7 +21,7 @@ So much things... Those release notes are still a WIP, I'll clean them up ASAP.
 
 Bug fixes:
   * Issue 26: RClassFinder returned null when the r class was not found, which led to NPE in CoumpoundRClass at compile time instead of a clear error message.
-  * Compile time bug when an @ItemSelect method had no parameter (the generated code did not compile)
+  * Compile time bug when an `@ItemSelect` method had no parameter (the generated code did not compile)
   * @Transactional overridden method did not call through super (Stack overflow)
 
 
