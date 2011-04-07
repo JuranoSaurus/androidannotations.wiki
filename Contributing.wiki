@@ -9,6 +9,7 @@ Shall you have any question regarding how to contribute, please use the [http://
 
 The following pages describe how to contribute to `AndroidAnnotations`:
 ==[HowToContributeCode How to contribute code]==
+==[WhatCanIDo What can I do?]==
 ==[AddingFunctionalities Adding new functionalities]==
 ==[HelloWorldEclipse HelloWorld in Eclipse]==
 ==[Releasing Releasing]==
