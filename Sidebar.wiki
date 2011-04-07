@@ -21,6 +21,7 @@
     * [http://code.google.com/p/androidannotations/source/browse/trunk/maveneclipse Maven + Eclipse]
   * [Contributing Contributing]
     * [HowToContributeCode How to contribute code]
+    * [WhatCanIDo What can I do?]
     * [AddingFunctionalities Adding new functionalities]
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
