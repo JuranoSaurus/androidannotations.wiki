@@ -1,0 +1,5 @@
+#summary What can I do?
+
+If you're willing to help, but need ideas, here are some suggestions:
+
+  * Pick up an [http://code.google.com/p/androidannotations/issues/list issue], and give your opinion or [http://code.google.com/p/androidannotations/wiki/HowToContributeCode provide a patch].
