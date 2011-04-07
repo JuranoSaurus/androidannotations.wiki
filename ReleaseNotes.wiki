@@ -7,8 +7,8 @@ The version number went from *1.0.3* to *2.0* because we made some API changes t
 So much things... Those release notes are still a WIP, I'll clean them up ASAP.
 
   * Issue 7: Code generation using [http://codemodel.java.net/ CodeModel] instead of Strings
-  * Issue 37: Created a [http://code.google.com/p/androidannotations/source/browse/trunk/maveneclipse sample project] to show how to integrate Maven and AndroidAnnotations. Also created a dedicated [MavenEclipse wiki page].
-  * Issue 27: Removed overriding of startActivity`*`() methods. One cannot anymore start an enhanced activity without using the generated name (ie MyActivity*`_`*).
+  * Issue 37: Created a [http://code.google.com/p/androidannotations/source/browse/trunk/maveneclipse sample project] to show how to integrate Maven and `AndroidAnnotations`. Also created a dedicated [MavenEclipse wiki page].
+  * Issue 27: Removed overriding of startActivity`*`() methods. One cannot anymore start an enhanced activity without using the generated name (ie `MyActivity`*`_`*).
   * Better stack trace printing of compile time unexpected exceptions.
   * Issue 36: Created a [http://androidannotations.googlecode.com/svn/repository/snapshots/ snapshots] and a [http://androidannotations.googlecode.com/svn/repository/releases/ releases] Maven repository, instead of a common repository. The old repository is still available for previous releases.
   * Activities do not need any more to be in the same package as the R class (we read the AndroidManifest.xml to determine the R class package)
@@ -20,7 +20,7 @@ So much things... Those release notes are still a WIP, I'll clean them up ASAP.
   * Global improvements based on the Hibernate Metamodel Generator (which is an annotation processor).
 
 Bug fixes:
-  * Issue 26: RClassFinder returned null when the r class was not found, which lead to NPE in CoumpoundRClass at compile time instead of a clear error message.
+  * Issue 26: RClassFinder returned null when the r class was not found, which led to NPE in CoumpoundRClass at compile time instead of a clear error message.
   * Compile time bug when an @ItemSelect method had no parameter (the generated code did not compile)
   * @Transactional overridden method did not call through super (Stack overflow)
 
