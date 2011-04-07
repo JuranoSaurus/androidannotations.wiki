@@ -4,8 +4,6 @@
 
 The version number went from *1.0.3* to *2.0* because we made some API changes that are not backward compatible (@EActivity, startActivity`*` methods), and because a whole part of the internals have been rewritten (i.e. code generation).
 
-So much things... Those release notes are still a WIP, I'll clean them up ASAP.
-
   * Issue 7: Code generation using [http://codemodel.java.net/ CodeModel] instead of Strings
   * Issue 37: Created a [http://code.google.com/p/androidannotations/source/browse/trunk/maveneclipse sample project] to show how to integrate Maven and `AndroidAnnotations`. Also created a dedicated [MavenEclipse wiki page].
   * Issue 27: Removed overriding of startActivity`*`() methods. One cannot anymore start an enhanced activity without using the generated name (ie `MyActivity`*`_`*).
