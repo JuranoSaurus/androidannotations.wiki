@@ -9,10 +9,8 @@ So much things... Those release notes are still a WIP, I'll clean them up ASAP.
   * Issue 7: Code generation using [http://codemodel.java.net/ CodeModel] instead of Strings
   * Issue 37: Created a [http://code.google.com/p/androidannotations/source/browse/trunk/maveneclipse sample project] to show how to integrate Maven and AndroidAnnotations. Also created a dedicated [MavenEclipse wiki page].
   * Issue 27: Removed overriding of startActivity`*`() methods. One cannot anymore start an enhanced activity without using the generated name (ie MyActivity*`_`*).
-  * Fixed a bug when the @ItemSelect method has no parameter (it would not compile)
-  * better printing of unexpected exceptions
-  * bug fix for @Transactional, which didn't call through super
-  * Updated configuration to create new releases in the new release repo, and snapshots in the snapshot repo. Fixes  issue 36 
+  * Better stacktrace printing of compile time unexpected exceptions.
+  * Issue 36: Created a *snapshots* and a *releases* maven repository, instead of a common repository.
   * Activities do not need any more to be in the same package as the R class (because we read the AndroidManifest.xml to read the package)
   * Uploaded Javadoc
   * Removed compile errors on fields when @Enhance is available but has compile errors. Fixes issue 39. Also updated error messages, replacing 'should' with 'can'
@@ -22,7 +20,10 @@ So much things... Those release notes are still a WIP, I'll clean them up ASAP.
   * Improvements based on the Hibernate Metamodel Generator, as well as morecomments
 
 Bug fixes:
-  * RClassFinder does not return null when the r class is not found (issue 26). This bug lead to NPE at compile time instead of a clear error message.
+  * Issue 26: RClassFinder returned null when the r class was not found, which lead to NPE in CoumpoundRClass at compile time instead of a clear error message.
+  * Compile time bug when an @ItemSelect method had no parameter (the generated code did not compile)
+  * @Transactional overridden method did not call through super (Stack overflow)
+  * 
 
 
 = 1.0.3 =
