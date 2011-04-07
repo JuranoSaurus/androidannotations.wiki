@@ -6,10 +6,9 @@ The version number went from *1.0.3* to *2.0* because we made some API changes t
 
 So much things... Those release notes are still a WIP, I'll clean them up ASAP.
 
-  * Code generation using CodeModel instead of `StringBuilder`s (issue 7)
-  * Maven instructions
-  * RClassFinder does not return null anymore when the r class is not found. Fixes issue 26
-  * Removed overriding of startActivity`*` methods. Closes  issue 27 .
+  * Code generation using [http://codemodel.java.net/ CodeModel] instead of Strings (issue 7)
+  * Created a [http://code.google.com/p/androidannotations/source/browse/trunk/maveneclipse sample project] to show how to integrate Maven and AndroidAnnotations (issue 37). Also created a dedicated [MavenEclipse wiki page].
+  * Removed overriding of startActivity`*`() methods (issue 27). One cannot anymore start an enhanced activity without using the generated name (ie MyActivity*`_`*).
   * Fixed a bug when the @ItemSelect method has no parameter (it would not compile)
   * better printing of unexpected exceptions
   * bug fix for @Transactional, which didn't call through super
@@ -21,6 +20,10 @@ So much things... Those release notes are still a WIP, I'll clean them up ASAP.
   * Using an executor service instead of a new thread each time an @Background method is called. Fixes issue 4. I also had to catch FilerExceptions that happens when creating twice the same file for different rounds...
   * Renamed @Enhance to @EActivity. Fixes  issue 35 . Also updated the examples, and fixed some bugs linked startActivity calls
   * Improvements based on the Hibernate Metamodel Generator, as well as morecomments
+
+Bug fixes:
+  * RClassFinder does not return null when the r class is not found (issue 26). This bug lead to NPE at compile time instead of a clear error message.
+
 
 = 1.0.3 =
 
