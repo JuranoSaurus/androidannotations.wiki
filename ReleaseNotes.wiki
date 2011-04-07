@@ -11,10 +11,10 @@ So much things... Those release notes are still a WIP, I'll clean them up ASAP.
   * Issue 27: Removed overriding of startActivity`*`() methods. One cannot anymore start an enhanced activity without using the generated name (ie `MyActivity`*`_`*).
   * Better stack trace printing of compile time unexpected exceptions.
   * Issue 36: Created a [http://androidannotations.googlecode.com/svn/repository/snapshots/ snapshots] and a [http://androidannotations.googlecode.com/svn/repository/releases/ releases] Maven repository, instead of a common repository. The old repository is still available for previous releases.
-  * Activities do not need any more to be in the same package as the R class (we read the AndroidManifest.xml to determine the R class package)
+  * Activities do not need any more to be in the same package as the R class (we read the `AndroidManifest.xml` to determine the R class package)
   * Issue 29: Added online [http://androidannotations.googlecode.com/svn/javadoc/2.0/index.html Javadoc]
   * Issue 39: Removed compile errors on class members when @EActivity is available but has compile errors.
-  * Issue 34: Compile errors are issued when @EActivity annotated activities are not registered in the AndroidManifest.xml file.
+  * Issue 34: Compile errors are issued when @EActivity annotated activities are not registered in the `AndroidManifest.xml` file.
   * Issue 4: Using a shared executor service instead of creating a new thread each time an @Background method is called.
   * Issue 35: Renamed @Enhance to @EActivity.
   * Global improvements based on the Hibernate Metamodel Generator (which is an annotation processor).
