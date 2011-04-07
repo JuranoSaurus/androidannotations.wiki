@@ -14,8 +14,8 @@ So much things... Those release notes are still a WIP, I'll clean them up ASAP.
   * Activities do not need any more to be in the same package as the R class (we read the AndroidManifest.xml to determine the R class package)
   * Issue 29: Added online [http://androidannotations.googlecode.com/svn/javadoc/2.0/index.html Javadoc]
   * Issue 39: Removed compile errors on class members when @EActivity is available but has compile errors.
-  * Issue 34: warnings / compile errors are issued when the activities are not registered in the AndroidManifest.xml file.
-  * Using an executor service instead of a new thread each time an @Background method is called. Fixes issue 4. I also had to catch FilerExceptions that happens when creating twice the same file for different rounds...
+  * Issue 34: Compile errors are issued when @EActivity annotated activities are not registered in the AndroidManifest.xml file.
+  * Issue 4: Using an executor service instead of a new thread each time an @Background method is called. I also had to catch FilerExceptions that happens when creating twice the same file for different rounds...
   * Renamed @Enhance to @EActivity. Fixes  issue 35 . Also updated the examples, and fixed some bugs linked startActivity calls
   * Improvements based on the Hibernate Metamodel Generator, as well as morecomments
 
@@ -23,7 +23,7 @@ Bug fixes:
   * Issue 26: RClassFinder returned null when the r class was not found, which lead to NPE in CoumpoundRClass at compile time instead of a clear error message.
   * Compile time bug when an @ItemSelect method had no parameter (the generated code did not compile)
   * @Transactional overridden method did not call through super (Stack overflow)
-  * 
+
 
 
 = 1.0.3 =
