@@ -6,7 +6,7 @@ You need the following JARs :
   * *androidannotations-X.X.X.jar* : the annotation processor JAR, that will generate the Android boilerplate code based on annotations in your code.
   * *androidannotations-X.X.X-api.jar* : The API JAR that only contains the annotations you will use in your code. 
 
- = [http://androidannotations.googlecode.com/svn/repository/releases/com/googlecode/androidannotations/androidannotations/2.0/ Download AndroidAnnotations 2.0] =
+ = [http://androidannotations.googlecode.com/svn/repository/releases/com/googlecode/androidannotations/androidannotations/2.0.1/ Download AndroidAnnotations 2.0.1] =
 
 Those JARs might be of some help too :
 
