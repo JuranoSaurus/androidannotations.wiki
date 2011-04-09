@@ -2,7 +2,7 @@
 
 = 2.0.1 =
 
-  * Issue 42: AndroidAnnotations could not find the AndroidManifest.xml file if there was a space in the project path. 
+  * Issue 42: `AndroidAnnotations` could not find the `AndroidManifest.xml` file if there was a space in the project path. 
 
 = 2.0 =
 
