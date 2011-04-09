@@ -1,5 +1,9 @@
 #summary Release Notes
 
+= 2.0.1 =
+
+  * Issue 42: AndroidAnnotations could not find the AndroidManifest.xml file if there was a space in the project path. 
+
 = 2.0 =
 
 The version number went from *1.0.3* to *2.0* because we made some API changes that are not backward compatible (@EActivity, startActivity`*` methods), and because a whole part of the internals has been rewritten (i.e. code generation).
