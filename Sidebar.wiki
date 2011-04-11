@@ -2,7 +2,7 @@
     * [Download Download] the jar
     * [Configuring Configure] your project
     * [FirstActivity Annotate] your first activity
-  * [Documentation Documentation]
+  * Documentation
     * [HowItWorks How it works]
     * [LayoutAndViews Layout and Views]
     * [HandlingEvents Handling events]
