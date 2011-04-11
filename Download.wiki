@@ -8,6 +8,8 @@ You need the following JARs :
 
  = [http://androidannotations.googlecode.com/svn/repository/releases/com/googlecode/androidannotations/androidannotations/2.0.1/ Download AndroidAnnotations 2.0.1] =
 
+If you are upgrading, please read the [ReleaseNotes release notes].
+
 Those JARs might be of some help too :
 
   * *androidannotations-X.X.X-javadoc.jar* : The javadocs JAR, to be linked with the API JAR so that you may read Javadoc comments on how to use the annotations.
