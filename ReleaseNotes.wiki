@@ -1,5 +1,7 @@
 #summary Release Notes
 
+_Items in *bold* are not backward compatible._
+
 = 2.0.1 =
 
   * Issue 42: `AndroidAnnotations` could not find the `AndroidManifest.xml` file if there was a space in the project path. 
@@ -10,23 +12,21 @@ The version number went from *1.0.3* to *2.0* because we made some API changes t
 
   * Issue 7: Code generation using [http://codemodel.java.net/ CodeModel] instead of Strings
   * Issue 37: Created a [http://code.google.com/p/androidannotations/source/browse/trunk/maveneclipse sample project] to show how to integrate Maven and `AndroidAnnotations`. Also created a dedicated [MavenEclipse wiki page].
-  * Issue 27: Removed overriding of startActivity`*`() methods. One cannot anymore start an enhanced activity without using the generated name (ie `MyActivity`*`_`*).
+  * Issue 27: *Removed overriding of startActivity`*`() methods. One cannot anymore start an enhanced activity without using the generated name (ie `MyActivity`*`_`*).*
   * Better stack trace printing of compile time unexpected exceptions.
-  * Issue 36: Created a [http://androidannotations.googlecode.com/svn/repository/snapshots/ snapshots] and a [http://androidannotations.googlecode.com/svn/repository/releases/ releases] Maven repository, instead of a common repository. The old repository is still available for previous releases.
+  * Issue 36: *Created a [http://androidannotations.googlecode.com/svn/repository/snapshots/ snapshots] and a [http://androidannotations.googlecode.com/svn/repository/releases/ releases] Maven repository, instead of a common repository. The old repository is still available for previous releases.*
   * Activities do not need any more to be in the same package as the R class (we read the `AndroidManifest.xml` to determine the R class package)
   * Issue 29: Added online [http://androidannotations.googlecode.com/svn/javadoc/2.0/index.html Javadoc]
   * Issue 39: Removed compile errors on class members when @EActivity is available but has compile errors.
-  * Issue 34: Compile errors are issued when @EActivity annotated activities are not registered in the `AndroidManifest.xml` file.
+  * Issue 34: *Compile errors are issued when @EActivity annotated activities are not registered in the `AndroidManifest.xml` file.*
   * Issue 4: Using a shared executor service instead of creating a new thread each time an @Background method is called.
-  * Issue 35: Renamed @Enhance to @EActivity.
+  * Issue 35: *Renamed @Enhance to @EActivity.*
   * Global improvements based on the Hibernate Metamodel Generator (which is an annotation processor).
 
 Bug fixes:
   * Issue 26: RClassFinder returned null when the r class was not found, which led to NPE in CoumpoundRClass at compile time instead of a clear error message.
   * Compile time bug when an `@ItemSelect` method had no parameter (the generated code did not compile)
   * @Transactional overridden method did not call through super (Stack overflow)
-
-
 
 = 1.0.3 =
 
@@ -35,8 +35,8 @@ Bug fixes:
 
 = 1.0.2 =
 
-  * Fixed issue 22: Support for `RoboGuice` 1.1.1, removed support for `RoboGuice` 1.0 and 1.1 (too much hassle). `RoboGuice` 1.1.1 bug fixes have been successfully backported to `AndroidAnnotations`.
-  * Fixed issue 24: synchronized keyword is not allowed anymore on `@UiThread` and @Background methods.
+  * Issue 22: *Support for `RoboGuice` 1.1.1, removed support for `RoboGuice` 1.0 and 1.1 (too much hassle). `RoboGuice` 1.1.1 bug fixes have been successfully backported to `AndroidAnnotations`.*
+  * Issue 24: *synchronized keyword is not allowed anymore on `@UiThread` and @Background methods.*
   * Fixed issue 21: Created a thin API JAR that should be included in the build path instead of the whole preprocessor JAR. `AndroidAnnotations` has a much smaller footprint !
 
 = 1.0.1 =
