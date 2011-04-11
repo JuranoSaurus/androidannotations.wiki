@@ -2,7 +2,7 @@
 
 Due to how `FragmentActivity` works, `AndroidAnnotations` integration will lead to a `ClassCastException` being thrown. See [http://code.google.com/p/androidannotations/issues/detail?id=43 issue 43] for details.
 
-However, there is a simple solution : call super.onCreate() before AndroidAnnotations sets the content view. Here is how :
+However, there is a simple solution : call super.onCreate() before `AndroidAnnotations` sets the content view. Here is how :
 
 {{{
 @EActivity(R.layout.mylayout);
