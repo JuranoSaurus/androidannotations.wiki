@@ -87,3 +87,8 @@ mvn clean deploy
 }}}
 
 The snapshot should be available in the in the *snapshots* Maven [http://androidannotations.googlecode.com/svn/repository/snapshots/com/googlecode/androidannotations/androidannotations/ repository].
+
+= Deploying a new frozen version of CodeModel =
+{{{
+ mvn deploy:deploy-file -Dfile=/home/pyricau/.m2/repository/com/sun/codemodel/codemodel/2.5-SNAPSHOT/codemodel-2.5-SNAPSHOT-sources.jar -Dversion=2.5-FROZEN-AA -Durl=file:///home/pyricau/projects/AndroidAnnotations/repository/repository/snapshots -DgroupId=com.sun.codemodel -DartifactId=codemodel -Dpackaging=jar -Dclassifier=sources
+}}}
