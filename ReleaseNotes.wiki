@@ -37,23 +37,23 @@ Bug fixes:
 
   * Issue 22: *Support for `RoboGuice` 1.1.1, removed support for `RoboGuice` 1.0 and 1.1 (too much hassle). `RoboGuice` 1.1.1 bug fixes have been successfully backported to `AndroidAnnotations`.*
   * Issue 24: *synchronized keyword is not allowed anymore on `@UiThread` and @Background methods.*
-  * Fixed issue 21: Created a thin API JAR that should be included in the build path instead of the whole preprocessor JAR. `AndroidAnnotations` has a much smaller footprint !
+  * Issue 21: Created a thin API JAR that should be included in the build path instead of the whole preprocessor JAR. `AndroidAnnotations` has a much smaller footprint !
 
 = 1.0.1 =
 
-  * Fixed issue 17: support for `RoboGuice` 1.0 and 1.1. Event listeners (`RoboGuice 1.1`) are supported as well.
-  * Fixed issue 18: injection happens before `@BeforeCreate` method calls (except view injection of course)
-  * Fixed issue 2: @Click and other listener methods cannot be used twice for the same id
+  * Issue 17: support for `RoboGuice` 1.0 and 1.1. Event listeners (`RoboGuice 1.1`) are supported as well.
+  * Issue 18: *injection happens before `@BeforeCreate` method calls (except view injection of course)*
+  * Issue 2: *@Click and other listener methods cannot be used twice for the same id*
   * Improved javadocs
   * Improved code generation, with support for imports
   * @Enhance annotated classes may now be abstract (useful with `RoboGuice` : you can let your activity implement `InjectorProvider` and call the getInjector method, which will be implemented in the generated subclass)
 
 = 1.0-RC4 =
-  * Fixed issue 11: overriding more startActivity`*`() methods
-  * Fixed issue 12: @Extra throws NPE when extra not set
-  * Support for `@BeforeCreate` (issue 13)
-  * Renamed @Layout to @Enhance
-  * Fixed issue 10: remove the need for @Layout
+  * Issue 11: overriding more startActivity`*`() methods
+  * Issue 12: *@Extra throws NPE when extra not set*
+  * Issue 13: Support for `@BeforeCreate`
+  * *Renamed @Layout to @Enhance*
+  * Issue 10: remove the need for @Layout
 
 = 1.0-RC3 =
   * Support for integrating with [http://code.google.com/p/roboguice/ RoboGuice]
@@ -63,7 +63,7 @@ Bug fixes:
   * @Transactional
   * Events : `@LongClick`, `@ItemClick`, `@ItemSelect`, `@LongItemClick`, @Touch
   * method names for events can have a specific suffix (myButtonClicked, myButtonSelected)
-  * contraints on event methods : no exception allowed
+  * *constraints on event methods: no exception allowed*
 
 = 1.0-RC1 =
   * Support for `@UiThreadDelayed`
@@ -79,6 +79,6 @@ Bug fixes:
   * @Value is replaced by `@StringArrayValue`, `@ColorValue` and `@StringResValue` (will be necessary to support more values)
 
 = 0.3 =
-  * Replaced `@UiView` with `@ViewById`
-  * Added more constraints : private modifier not allowed
+  * *Replaced `@UiView` with `@ViewById`*
+  * *Added more constraints : private modifier not allowed*
   * Support for @Value on Strings, String arrays and colors
