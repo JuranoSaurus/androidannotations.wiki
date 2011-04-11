@@ -2,6 +2,11 @@
 
 _Items in *bold* are not backward compatible._
 
+= Upcoming release =
+
+  * BackgroundExecutor_ is now part of the API package instead of being generated at compile time (r858).
+
+
 = 2.0.1 =
 
   * Issue 42: `AndroidAnnotations` could not find the `AndroidManifest.xml` file if there was a space in the project path. 
