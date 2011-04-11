@@ -7,7 +7,7 @@ _Items in *bold* are not backward compatible._
   * `BackgroundExecutor_` is now part of the API package instead of being generated at compile time (r858).
   * Added a compile scoped dependency on Android for `AndroidAnnotations`, which allows Javadoc links as well as including some classes in the API Jar (r856 and r857).
   * Issue 45: *Renamed `@BeforeCreate` to `@BeforeViews`*.
-  * Issue 46:  support for onBackPressed for pre ECLAIR (2.0) Android versions.
+  * Issue 46: handling of onBackPressed for pre ECLAIR (2.0) Android versions.
 
 
 = 2.0.1 =
