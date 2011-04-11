@@ -1,3 +1,4 @@
+  * [ReleaseNotes Release Notes]
   * [GettingStarted Get Started]
     * [Download Download] the jar
     * [Configuring Configure] your project
@@ -26,5 +27,4 @@
     * [AddingFunctionalities Adding new functionalities]
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
-  * [ReleaseNotes Release Notes]
   * [FAQ FAQ]
