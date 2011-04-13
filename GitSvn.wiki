@@ -36,4 +36,11 @@ Eventually edit the commit message
 git commit --amend
 }}}
 
-Edit the project version and svn url in the pom.xml, and then follow the standard [Releasing release procedure].
+Edit the project version and svn url in the pom.xml.
+
+Push your changes
+{{{
+git svn dcommit
+}}}
+
+Then follow the standard [Releasing release procedure].
