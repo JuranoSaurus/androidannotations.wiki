@@ -28,4 +28,5 @@
     * [AddingFunctionalities Adding new functionalities]
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
+    * [BugFixesForReleases Bug fixes for releases]
   * [FAQ FAQ]
