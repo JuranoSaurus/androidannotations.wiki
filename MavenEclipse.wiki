@@ -99,7 +99,7 @@ Some companies use a central nexus repository that works as a cache, so that all
                <mirror>
                        <id>internal-repo</id>
                        <name>Maven 2 Repository</name>
-                       <url>http://maven.excilys.com/content/groups/excilys</url>
+                       <url>http://maven.mycompany.com/content/groups/mycompany</url>
                        <mirrorOf>*</mirrorOf>
                </mirror>
        </mirrors>
