@@ -11,8 +11,10 @@ _A snapshot is available on the [http://androidannotations.googlecode.com/svn/re
   * Issue 45: *Renamed `@BeforeCreate` to `@BeforeViews`*.
   * Issue 46: handling of [http://developer.android.com/reference/android/app/Activity.html#onBackPressed%28%29 Activity.onBackPressed] for pre ECLAIR (2.0) Android versions.
   * Issue 47: Creating helpers for `SharedPreferences`
-  * Issue 48: Unexpected warnings for registered activities that have a different package than the application package.
 
+= 2.0.2 =
+
+  * Issue 48: Unexpected warnings for registered activities that have a different package than the application package.
 
 = 2.0.1 =
 
