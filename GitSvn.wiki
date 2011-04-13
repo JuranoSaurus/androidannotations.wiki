@@ -25,3 +25,13 @@ Create a local branch tracking the remote branch
 {{{
 git checkout -b local/2.0.1-bugfix-48 2.0.1-bugfix-48
 }}}
+
+Pick a bug fix that was done on another branch
+{{{
+git cherry-pick 60125f9fbc3003eb6acbafabcfb682f7e5229862
+}}}
+
+Eventually edit the commit message
+{{{
+git commit --amend
+}}}
