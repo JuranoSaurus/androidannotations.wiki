@@ -45,7 +45,7 @@ Bug fixes:
   * @Transactional overridden method did not call through super (Stack overflow)
 
 
-Pre 2.0 releases are available on the old [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/ Maven repository].
+_*Pre 2.0* releases are available on the old [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/ Maven repository]._
 
 = 1.0.3 =
 
