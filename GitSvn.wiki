@@ -4,19 +4,19 @@ This page is more of a reminder than a real doc page.
 
 = Initial import =
 
-Creating the git svn repo
+Create the git svn repo
 {{{
 git svn clone --stdlayout https://androidannotations.googlecode.com/svn AndroidAnnotations
 }}}
 
 = Bugfixes after releases=
 
-Checkouting the release tag
+Checkout the release tag
 {{{
 git checkout tags/androidannotations-2.0.1
 }}}
 
-Creating a remote svn branch
+Create a remote svn branch
 {{{
 git svn branch -m "Branch to fix issue 48 on 2.0.1 release" 2.0.1-bugfix-48
 }}}
