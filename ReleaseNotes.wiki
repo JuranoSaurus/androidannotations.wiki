@@ -1,5 +1,7 @@
 #summary Release Notes
 
+Releases are available on the [http://androidannotations.googlecode.com/svn/repository/releases/com/googlecode/androidannotations/androidannotations/ Maven repository].
+
 _Items in *bold* are not backward compatible._
 
 = Upcoming release: 2.1 =
@@ -41,6 +43,9 @@ Bug fixes:
   * Issue 26: RClassFinder returned null when the r class was not found, which led to NPE in CoumpoundRClass at compile time instead of a clear error message.
   * Compile time bug when an `@ItemSelect` method had no parameter (the generated code did not compile)
   * @Transactional overridden method did not call through super (Stack overflow)
+
+
+Pre 2.0 releases are available on the old [http://androidannotations.googlecode.com/svn/repository/com/googlecode/androidannotations/androidannotations/ Maven repository].
 
 = 1.0.3 =
 
