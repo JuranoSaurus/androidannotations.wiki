@@ -1,7 +1,7 @@
 #summary Contributing to AndroidAnnotations
 #labels Featured
 
-Contributions to `AndroidAnnotations` are welcome, greatly appreciated.
+Contributions to `AndroidAnnotations` are welcome, and greatly appreciated.
 
 You may contribute [http://code.google.com/p/androidannotations/source/checkout code], [http://code.google.com/p/androidannotations/issues/list issues], [http://code.google.com/p/androidannotations/wiki/GettingStarted documentation], or whatever comes to your mind, as long as you respect the project license.
 
