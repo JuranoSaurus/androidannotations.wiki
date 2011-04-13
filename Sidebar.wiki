@@ -21,7 +21,8 @@
     * [http://code.google.com/p/androidannotations/source/browse/trunk/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/MyListActivity.java MyListActivity]
     * [http://code.google.com/p/androidannotations/source/browse/trunk/RoboGuiceExample/src/com/googlecode/androidannotations/roboguiceexample/AstroGirl.java @RoboGuice]
     * [http://code.google.com/p/androidannotations/source/browse/trunk/maveneclipse Maven + Eclipse]
-  * [Contributing Contributing]
+  * Contributing
+    * [Contributing Introduction]
     * [HowToContributeCode How to contribute code]
     * [WhatCanIDo What can I do?]
     * [AddingFunctionalities Adding new functionalities]
