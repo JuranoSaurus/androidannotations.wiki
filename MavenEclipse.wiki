@@ -88,3 +88,21 @@ org.eclipse.jdt.apt.aptEnabled=true
 org.eclipse.jdt.apt.genSrcDir=.apt_generated
 org.eclipse.jdt.apt.reconcileEnabled=true
 }}}
+
+= When using a central company repository =
+
+Some companies use a central nexus repository that works as a cache, so that all artifacts are download from this repository to accelerate artifact download. Usually, you will find the following configuration in settings.xml :
+
+{{{
+<settings>
+       <mirrors>
+               <mirror>
+                       <id>internal-repo</id>
+                       <name>Maven 2 Repository</name>
+                       <url>http://maven.excilys.com/content/groups/excilys</url>
+                       <mirrorOf>*</mirrorOf>
+               </mirror>
+       </mirrors>
+<!-- ... -->
+</settings>
+}}}
