@@ -135,4 +135,4 @@ If you don't have access to the configuration of this repository to add `Android
        </profiles>
 </settings>
 }}}
-The key setting here is "<mirrorOf>*,!androidannotations-releases</mirrorOf>", it says : "download everything from the central repository, except artifacts comming from the AndroidAnnotations repository".
+The key setting here is *`<mirrorOf>*,!androidannotations-releases</mirrorOf>`*, it says : "download everything from the central repository, except artifacts comming from the AndroidAnnotations repository".
