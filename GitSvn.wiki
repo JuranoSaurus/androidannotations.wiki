@@ -35,3 +35,5 @@ Eventually edit the commit message
 {{{
 git commit --amend
 }}}
+
+Edit the project version and svn url in the pom.xml, and then follow the standard [Releasing release procedure].
