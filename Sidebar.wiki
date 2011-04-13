@@ -29,4 +29,5 @@
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
     * [BugFixesForReleases Bug fixes for releases]
+    * [GitSvn Git svn reminder]
   * [FAQ FAQ]
