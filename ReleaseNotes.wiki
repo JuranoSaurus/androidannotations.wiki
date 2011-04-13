@@ -13,7 +13,6 @@ _A snapshot is available on the [http://androidannotations.googlecode.com/svn/re
   * Issue 47: Creating helpers for `SharedPreferences`
 
 = 2.0.2 =
-
   * Issue 48: Unexpected warnings for registered activities that have a different package than the application package.
 
 = 2.0.1 =
