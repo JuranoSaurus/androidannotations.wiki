@@ -106,3 +106,33 @@ Some companies use a central nexus repository that works as a cache, so that all
 <!-- ... -->
 </settings>
 }}}
+
+If you don't have access to the configuration of this repository to add `AndroidAnnotations`' repository, or if it takes time, don't panic, and change your settings.xml to match the following configuration :
+{{{
+<settings>
+       <mirrors>
+               <mirror>
+                       <id>internal-repo</id>
+                       <name>Maven 2 Repository</name>
+                       <url>http://maven.mycompany.com/content/groups/mycompany</url>
+                       <mirrorOf>*,!androidannotations-releases</mirrorOf>
+               </mirror>
+       </mirrors>
+       <profiles>
+               <profile>
+                       <id>AndroidAnnotationsRepository</id>
+                       <activation>
+                               <activeByDefault>true</activeByDefault>
+                       </activation>
+                       <repositories>
+				<repository>
+					<id>androidannotations-releases</id>
+					<name>androidannotations Maven2 repository</name>
+					<url>http://androidannotations.googlecode.com/svn/repository/releases</url>
+				</repository>
+                       </repositories>
+               </profile>
+       </profiles>
+</settings>
+}}}
+The key setting here is "<mirrorOf>*,!androidannotations-releases</mirrorOf>", it says : "download everything from the central repository, except artifacts comming from the AndroidAnnotations repository".
