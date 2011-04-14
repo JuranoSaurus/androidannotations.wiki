@@ -1,7 +1,7 @@
 #summary Frequently Asked Questions
 #labels Featured
 
-  * [#Warning_/_error_related_to_AndroidManifest.xml_won't_disa Warning / error related to AndroidManifest.xml, won't disappear?]
+  * [#Warning_/_error_related_to_AndroidManifest.xml_won%27t_disapp Warning / error related to AndroidManifest.xml, won't disappear?]
   * [#Generating_code_?_Yuk!_C%27mon_man,_it%27s_2011! Generating code ? Yuk! C'mon man, it's 2011!]
   * [#Why_generate_subclasses_instead_of_directly_modifying_the_activi Why generate subclasses instead of directly modifying the activities ?]
   * [#How_do_you_compare_to_? How do you compare to RoboGuice]
