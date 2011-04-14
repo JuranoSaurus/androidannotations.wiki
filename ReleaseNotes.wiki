@@ -13,6 +13,9 @@ _A snapshot is available on the [http://androidannotations.googlecode.com/svn/re
   * Issue 45: *Renamed `@BeforeCreate` to `@BeforeViews`*.
   * Issue 46: handling of [http://developer.android.com/reference/android/app/Activity.html#onBackPressed%28%29 Activity.onBackPressed] for pre ECLAIR (2.0) Android versions.
   * Issue 47: Creating helpers for `SharedPreferences`
+  * Issue 49: Create an assembly Zip for releases
+  * Issue 51: Add automatic functional tests
+  * Issue 53: Add compile error if @Click/`@ViewById` used with @EActivith with no layout and with no `@BeforeViews` method.
 
 = 2.0.2 =
 
