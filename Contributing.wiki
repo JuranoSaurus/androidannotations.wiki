@@ -1,5 +1,4 @@
 #summary Contributing to AndroidAnnotations
-#labels Featured
 
 Contributions to `AndroidAnnotations` are welcome, and greatly appreciated.
 
