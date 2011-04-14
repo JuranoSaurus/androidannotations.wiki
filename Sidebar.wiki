@@ -1,4 +1,5 @@
   * [ReleaseNotes Release Notes]
+  * [FAQ FAQ]
   * [GettingStarted Get Started]
     * [Download Download] the jar
     * [Configuring Configure] your project
@@ -29,4 +30,3 @@
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
     * [GitSvn Git Svn reminder]
-  * [FAQ FAQ]
