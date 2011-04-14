@@ -49,6 +49,13 @@ _This procedure is merely a [http://code.google.com/p/maven-googlecode-plugin/wi
 </settings>
 }}}
 
+  * Configure subversion to accept google certificate : 
+
+{{{
+nano ~/.subversion/servers
+ssl-authority-files = /path/to/AndroidAnnotations/google.pem
+}}}
+
 = Releasing =
 
   * To create a new release, simply enter the following commands, after replacing `<release-ver>` (e.g. *2.0*) and `<next-dev-ver>` (e.g *2.1*) with the good values.
