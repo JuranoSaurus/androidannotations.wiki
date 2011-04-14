@@ -7,7 +7,7 @@
   * [#How_do_you_compare_to_? How do you compare to RoboGuice]
   * [#@ViewById_and_@Click_look_very_similar_to_GWTs_@UiField_and_@UiHan @ViewById and @Click look very similar to GWTs @UiField and @UiHandler, don't they ?]
 
-== I have a warning / an error related to `AndroidManifest.xml` that won't disappear ==
+== Warning / an error related to `AndroidManifest.xml`, won't disappear? ==
 
 `AndroidAnnotations` is activated when you compile your classes. If an activity is annotated with @EActivity but not registered in your `AndroidManifest.xml`, a warning is added to the activity. When you fix your `AndroidManifest.xml`, the warning won't disappear: you have to recompile the class. This can be done in eclipse either by modifying the class and saving it, or by doing a "project > clean".
 
