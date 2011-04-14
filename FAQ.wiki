@@ -1,5 +1,4 @@
 #summary Frequently Asked Questions
-#labels Featured
 
   * [#Warning_/_error_related_to_AndroidManifest.xml_won%27t_disapp Warning / error related to AndroidManifest.xml, won't disappear?]
 
