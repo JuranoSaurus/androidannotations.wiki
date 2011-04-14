@@ -1,8 +1,7 @@
 #summary How to get started with AndroidAnnotations
 #labels Featured
 
-To get started with `AndroidAnnotations`, you just have to follow these 3 easy steps :
-
+To get started with `AndroidAnnotations`, 3 easy steps:
 
 == [Download Download] `AndroidAnnotations` ==
 == [Configuring Configure] an Android project ==
