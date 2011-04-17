@@ -26,7 +26,7 @@
     * [Contributing Introduction]
     * [HowToContributeCode How to contribute code]
     * [WhatCanIDo What can I do?]
-    * [AddingFunctionalities Adding new functionalities]
+    * [AddingFunctionalities New annotations]
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
     * [GitSvn Git Svn reminder]
