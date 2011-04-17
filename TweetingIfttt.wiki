@@ -1,4 +1,4 @@
-#summary Tweeting with http://ifttt.com
+#summary Tweeting with ifttt
 
 = Introduction =
 
