@@ -12,3 +12,14 @@ Quote from ifttt website:
 
 
 = Details =
+
+== Tweeting new releases ==
+
+=== Trigger ===
+  * *Feed* > New feed item matches 
+  * Keyword: /repository/releases/com/googlecode/androidannotations/androidannotations/maven-metadata.xml
+  * Feed url: http://code.google.com/feeds/p/androidannotations/svnchanges/basic?path=/repository/releases
+
+=== Action ===
+  * *Twitter* > Post a new tweet
+  * Content: A new release of #AndroidAnnotations has been deployed on the Maven repository! {{EntryUrl}} (Release Notes: http://goo.gl/3RtiM)
