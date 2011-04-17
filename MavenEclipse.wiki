@@ -20,7 +20,7 @@ You will need the following repository in your Maven project:
 	</repository>
 </repositories>
 }}}
-_If you want to use snapshots, you should configure your project with the snapshot repository instead: http://androidannotations.googlecode.com/svn/repository/releases_
+_If you want to use snapshots, you should configure your project with the snapshot repository instead:_ http://androidannotations.googlecode.com/svn/repository/releases
 
 As well as the following dependencies:
 
