@@ -1,4 +1,4 @@
-#summary Contributing annotations
+#summary New annotations
 
 This page describes the process to follow when adding annotations and code generation :
 
