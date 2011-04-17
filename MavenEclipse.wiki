@@ -16,7 +16,7 @@ You will need the following repository in your Maven project:
 	<repository>
 		<id>releases-repository</id>
 		<name>androidannotations Maven2 repository</name>
-		<url>http://androidannotations.googlecode.com/svn/repository/releases</url>
+		<url>http://androidannotations.googlecode.com/svn/repository/snapshots</url>
 	</repository>
 </repositories>
 }}}
