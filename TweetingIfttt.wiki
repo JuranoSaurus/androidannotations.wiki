@@ -2,12 +2,13 @@
 
 = Introduction =
 
-Add your content here.
+`AndroidAnnotations` bug fixes, snapshot deployments and new releases are automatically tweeted on the [@AndAnnotations http://twitter.com/AndAnnotations] twitter account. To do so, with use http://ifttt.com (ifttt = if this then that).
+
+Quote from ifttt website:
+
+ ifttt puts the internet to work for you by creating tasks that fit this simple structure:
+ if*this*then*that*
+ Think of all the things you could do if you were able to define any task as: when something happens (this) then do something else (that).
 
 
 = Details =
-
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
