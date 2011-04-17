@@ -16,6 +16,7 @@ _A snapshot is available on the [http://androidannotations.googlecode.com/svn/re
   * Issue 49: Create an assembly Zip for releases
   * Issue 51: Add automatic functional tests
   * Issue 53: Add compile error if @Click/`@ViewById` is used while @EActivity has no layout and there is no `@BeforeViews` method.
+  * Added NOTE messages at compile time to let the user know which files are generated. Can be viewed in Eclipse with the _Error log_ view. Done at r976.
 
 = 2.0.2 =
 
