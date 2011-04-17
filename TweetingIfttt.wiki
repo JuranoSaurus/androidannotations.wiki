@@ -22,4 +22,4 @@ Quote from ifttt website:
 
 === Action ===
   * *Twitter* > Post a new tweet
-  * Content: A new release of #AndroidAnnotations has been deployed on the Maven repository! {{EntryUrl}} (Release Notes: http://goo.gl/3RtiM)
+  * Content: A new release of `#AndroidAnnotations` has been deployed on the Maven repository! {{EntryUrl}} (Release Notes: http://goo.gl/3RtiM)
