@@ -7,7 +7,9 @@
 Quote from ifttt website:
 
  ifttt puts the internet to work for you by creating tasks that fit this simple structure:
+
  if*this*then*that*
+
  Think of all the things you could do if you were able to define any task as: when something happens (this) then do something else (that).
 
 
