@@ -2,7 +2,7 @@
 
 = Introduction =
 
-`AndroidAnnotations` bug fixes, snapshot deployments and new releases are automatically tweeted on the [@AndAnnotations http://twitter.com/AndAnnotations] twitter account. To do so, we use [ifttt http://ifttt.com], which means _if this then that_.
+`AndroidAnnotations` bug fixes, snapshot deployments and new releases are automatically tweeted on the [http://twitter.com/AndAnnotations @AndAnnotations] twitter account. To do so, we use [http://ifttt.com ifttt], which means _if this then that_.
 
 Quote from ifttt website:
 
