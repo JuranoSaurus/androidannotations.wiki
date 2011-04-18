@@ -19,7 +19,7 @@ _A snapshot is available on the [http://androidannotations.googlecode.com/svn/re
   * Added NOTE messages at compile time to let the user know which files are generated. Can be viewed in Eclipse with the _Error log_ view. Done at r976.
   * Issue 64: *The generated classes are now final.*
   * Issue 55: Rest API using Spring Android
-  * Issue 65: Add documentation for the Rest API and the SharedPref API
+  * Issue 65: Add documentation for the Rest API and the `SharedPref` API
 
 = 2.0.2 =
 
