@@ -18,6 +18,8 @@
 
 `AndroidAnnotations` is activated when you compile your classes. If an activity is annotated with @EActivity but not registered in your `AndroidManifest.xml`, a warning is added to the activity. When you fix your `AndroidManifest.xml`, the warning won't disappear: you have to recompile the class. This can be done in eclipse either by modifying the class and saving it, or by doing a "project > clean".
 
+↑[#Questions Back to top]
+
 == "XXX cannot be resolved or is not a field" error in the generated code ==
 
 The most probable cause to this error is the R class not being found by Eclipse, although `AndroidAnnotations` was able to access it at compile time. There seems to be a bug with the latest releases of the ADT plugin (especially on Mac), related to the generation of the R class. 
@@ -26,6 +28,8 @@ To fix the error, try to do the following in Eclipse: "Project > Clean" and clea
 
 If it still does not work, please consider creating [http://code.google.com/p/androidannotations/issues/entry an issue].
 
+↑[#Questions Back to top]
+
 == Generating code ? Yuk! C'mon man, it's 2011! ==
 Some people will argue that generating code should be avoided as much as possible. Here are the reasons why I think it can still be a good idea:
 
@@ -33,12 +37,12 @@ Some people will argue that generating code should be avoided as much as possibl
   * Android does not (yet) provide quick reflection and dynamic code generation. Which means that we are currently have the choice with either *slow reflection*/Java dynamic proxies (limited to implementing interfaces), or generating code.
   * Most tools and IDEs *integrate seamlessly* with Java's Annotation Processing Tool : Maven, Ant, Eclipse, Netbeans...
 
-[#Questions Back to top]
+↑[#Questions Back to top]
 
 == Why generate subclasses instead of directly modifying the activities ? ==
 Because Java's Annotation Processing Tool does not allow code modification. The only exception to that rule is [http://projectlombok.org/ project Lombok], which is great but does not work with all Java compilers.
 
-[#Questions Back to top]
+↑[#Questions Back to top]
 
 == How do you compare to [http://code.google.com/p/roboguice RoboGuice] ? ==
 
