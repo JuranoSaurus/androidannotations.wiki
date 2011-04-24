@@ -2,6 +2,8 @@
 
   * [#Warning_/_error_related_to_AndroidManifest.xml_won%27t_disapp Warning / error related to AndroidManifest.xml, won't disappear?]
 
+  * [#%22XXX_cannot_be_resolved_or_is_not_a_field%22_error_in_th "XXX cannot be resolved or is not a field" error in the generated code]
+
   * [#Generating_code_?_Yuk!_C%27mon_man,_it%27s_2011! Generating code ? Yuk! C'mon man, it's 2011!]
 
   * [#Why_generate_subclasses_instead_of_directly_modifying_the_activi Why generate subclasses instead of directly modifying the activities ?]
