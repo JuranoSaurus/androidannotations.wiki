@@ -52,4 +52,4 @@ However, `RoboGuice` read those annotations at *runtime*, and inject the fields 
 
 To be honest, I have used and contributed a [http://code.google.com/p/roboguice/people/list little bit] to `RoboGuice`, which is why `AndroidAnnotations` usage looks similar.
 
-`[`[#Questions Back to top]`]`
+&uarr;[#Questions Back to top]
