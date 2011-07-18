@@ -22,6 +22,7 @@ _A snapshot is available on the [http://androidannotations.googlecode.com/svn/re
   * Issue 65: Add documentation for the Rest API and the `SharedPref` API
   * Issue 74: `InputMethodManager` service can not be injected
   * Issue 69: `SensorManager` service can not be injected
+  * Issue 75: Using @Extra without value adds an additional unexpected compile error
 
 = 2.0.2 =
 
