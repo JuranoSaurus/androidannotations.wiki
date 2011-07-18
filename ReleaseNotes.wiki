@@ -23,6 +23,8 @@ _A snapshot is available on the [http://androidannotations.googlecode.com/svn/re
   * Issue 74: `InputMethodManager` service can not be injected
   * Issue 69: `SensorManager` service can not be injected
   * Issue 75: Using @Extra without value adds an additional unexpected compile error
+  * Issue 68: @Extra does not work with Generics
+  * Issue 70: @Extra does not work with Arrays
 
 = 2.0.2 =
 
