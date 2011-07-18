@@ -20,6 +20,7 @@ _A snapshot is available on the [http://androidannotations.googlecode.com/svn/re
   * Issue 64: *The generated classes are now final.*
   * Issue 55: Rest API using Spring Android
   * Issue 65: Add documentation for the Rest API and the `SharedPref` API
+  * Issue 74: InputMethodManager service can not be injected
 
 = 2.0.2 =
 
