@@ -3,7 +3,7 @@
   * [http://stackoverflow.com/questions/4078479/what-android-3rd-party-libraries-are-there/4078596#4078596 What Android 3rd-party libraries are there?]  on `StackOverflow`
   * A Russian [http://habrahabr.ru/blogs/android_development/123966 blog article], introducing `AndroidAnnotations`.
   * A French [http://labs.excilys.com/2011/03/14/androidannotations-ou-comment-simplifier-le-dev-android blog article], introducing `AndroidAnnotations`.
-  * A Spannish [http://quepagina.es/android/android-annotations-como-mejorar-la-legibilidad-de-nuestro-codigo-de-android.html blog article], introducing `AndroidAnnotations`.
+  * A Spanish [http://quepagina.es/android/android-annotations-como-mejorar-la-legibilidad-de-nuestro-codigo-de-android.html blog article], introducing `AndroidAnnotations`.
   * A [http://stackoverflow.com/questions/6580436/android-using-androidannotations-in-library-project-eclipseA bug] reported on `StackOverflow` instead of the [http://code.google.com/p/androidannotations/issues/detail?id=77 bug tracker].
   * A [http://www.jug-montpellier.org/attachment/4/Pr-sentationAndroid-JUGMontpellier-2011.pdf French presentation] at a JUG, with a few slides on `AndroidAnnotations` (slides 69-72)
   * It seems that Alfred Manser [http://www.oscon.com/oscon2011/public/schedule/detail/19993 will talk] about `AndroidAnnotations` at the Open Source Android convention
