@@ -3,3 +3,4 @@
   * [http://stackoverflow.com/questions/4078479/what-android-3rd-party-libraries-are-there/4078596#4078596 What Android 3rd-party libraries are there?]  on `StackOverflow`
   * A Russian [http://habrahabr.ru/blogs/android_development/123966 blog article], introducing `AndroidAnnotations`.
   * A French [http://labs.excilys.com/2011/03/14/androidannotations-ou-comment-simplifier-le-dev-android blog article], introducing `AndroidAnnotations`.
+  * A Spannish [http://quepagina.es/android/android-annotations-como-mejorar-la-legibilidad-de-nuestro-codigo-de-android.html blog article], introducing `AndroidAnnotations`.
