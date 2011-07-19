@@ -1,0 +1,3 @@
+#summary They speak about AndroidAnnotations
+
+  * [What Android 3rd-party libraries are there?] http://stackoverflow.com/questions/4078479/what-android-3rd-party-libraries-are-there/4078596#4078596 on StackOverflow 
