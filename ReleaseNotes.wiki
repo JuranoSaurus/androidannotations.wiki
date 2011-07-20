@@ -86,7 +86,7 @@ Released on Mar 13, 2011
 
 Released on Jan 25, 2011
 
-  * Retrofitted a bug fix from RoboGuice (r557)
+  * Retrofitted a bug fix from `RoboGuice` (r557)
 
 = 1.0 =
 
