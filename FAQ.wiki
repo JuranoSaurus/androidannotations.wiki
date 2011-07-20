@@ -3,6 +3,7 @@
 = Questions =
 
   * [#Does_AndroidAnnotations_have_any_perf_impact? Does `AndroidAnnotations` have any perf impact?]
+Short answer: *no*. `AndroidAnnotations` has a little compilation overhead (see [HowItWorks how it works]), but the generated classes are good old classic Android code. No *reflection*. No *startup* time, and no runtime impact.
 
   * [#Warning_/_error_related_to_AndroidManifest.xml_won%27t_disapp Warning / error related to AndroidManifest.xml, won't disappear?]
 
