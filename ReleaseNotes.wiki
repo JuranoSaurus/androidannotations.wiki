@@ -27,6 +27,7 @@ _A snapshot is available on the [http://androidannotations.googlecode.com/svn/re
   * Issue 70: @Extra does not work with Arrays
   * Added compiler notes when activities declared in the manifest are not found in the compile path. Done at r1139.
   * Issue 61: Inject Application with @App
+  * Issue 79: Add a license checker
 
 = 2.0.2 =
 
