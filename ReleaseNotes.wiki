@@ -25,7 +25,8 @@ _A snapshot is available on the [http://androidannotations.googlecode.com/svn/re
   * Issue 75: Using @Extra without value adds an additional unexpected compile error
   * Issue 68: @Extra does not work with Generics
   * Issue 70: @Extra does not work with Arrays
-  * Added compiler notes when activities declared in the manifest are not found in the compile path
+  * Added compiler notes when activities declared in the manifest are not found in the compile path. Done at r1139.
+  * Issue 61: Inject Application with @App
 
 = 2.0.2 =
 
