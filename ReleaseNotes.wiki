@@ -30,13 +30,19 @@ _A snapshot is available on the [http://androidannotations.googlecode.com/svn/re
 
 = 2.0.2 =
 
+Released on Apr 13, 2011
+
   * Issue 48: Unexpected warnings for registered activities that have a different package than the application package.
 
 = 2.0.1 =
 
+Released on Apr 9, 2011
+
   * Issue 42: `AndroidAnnotations` could not find the `AndroidManifest.xml` file if there was a space in the project path. 
 
 = 2.0 =
+
+Released on Apr 6, 2011
 
 The version number went from *1.0.3* to *2.0* because we made some API changes that are not backward compatible (@EActivity, startActivity`*` methods), and because a whole part of the internals has been rewritten (i.e. code generation).
 
@@ -63,16 +69,28 @@ _*Pre 2.0* releases are available on the old [http://androidannotations.googleco
 
 = 1.0.3 =
 
+Released on Mar 17, 2011
+
   * Fixed issue 25: Missing View import when using `@RoboGuice` without some other annotations.
   * Removed an unused @Inject import in some cases
 
 = 1.0.2 =
+
+Released on Mar 13, 2011
 
   * Issue 22: *Support for `RoboGuice` 1.1.1, removed support for `RoboGuice` 1.0 and 1.1 (too much hassle). `RoboGuice` 1.1.1 bug fixes have been successfully backported to `AndroidAnnotations`.*
   * Issue 24: *synchronized keyword is not allowed anymore on `@UiThread` and @Background methods.*
   * Issue 21: Created a thin API JAR that should be included in the build path instead of the whole preprocessor JAR. `AndroidAnnotations` has a much smaller footprint !
 
 = 1.0.1 =
+
+Released on Jan 25, 2011
+
+  * Retrofitted a bug fix from RoboGuice (r557)
+
+= 1.0 =
+
+Released on Jan 25, 2011
 
   * Issue 17: support for `RoboGuice` 1.0 and 1.1. Event listeners (`RoboGuice 1.1`) are supported as well.
   * Issue 18: *injection happens before `@BeforeCreate` method calls (except view injection of course)*
@@ -82,6 +100,9 @@ _*Pre 2.0* releases are available on the old [http://androidannotations.googleco
   * @Enhance annotated classes may now be abstract (useful with `RoboGuice` : you can let your activity implement `InjectorProvider` and call the getInjector method, which will be implemented in the generated subclass)
 
 = 1.0-RC4 =
+
+Released on Jan 17, 2011
+
   * Issue 11: overriding more startActivity`*`() methods
   * Issue 12: *@Extra throws NPE when extra not set*
   * Issue 13: Support for `@BeforeCreate`
@@ -89,9 +110,13 @@ _*Pre 2.0* releases are available on the old [http://androidannotations.googleco
   * Issue 10: remove the need for @Layout
 
 = 1.0-RC3 =
+
+Released on Jan 9, 2011
+
   * Support for integrating with [http://code.google.com/p/roboguice/ RoboGuice]
 
 = 1.0-RC2 =
+Released on Jan 6, 2011
   * android.R support
   * @Transactional
   * Events : `@LongClick`, `@ItemClick`, `@ItemSelect`, `@LongItemClick`, @Touch
@@ -99,20 +124,31 @@ _*Pre 2.0* releases are available on the old [http://androidannotations.googleco
   * *constraints on event methods: no exception allowed*
 
 = 1.0-RC1 =
+
+Released on Jan 5, 2011
+
   * Support for `@UiThreadDelayed`
   * Enough wiki documentation to easily get started and discover all the use cases
   * Added exception handling to `@UiThread` and @Background
 
 = 0.5 =
+
+Released on Jan 4, 2011
+
  * Support for @Extra, `@SystemService`, all @XXXRes (replacing @XXXValue)
  * startActivity is now overriden to replace `MyActivity` with `MyActivity_` in Intents
 
 = 0.4 =
+
+Released on Jan 4, 2011
+
   * Support for `@Background` and `@UiThread`
   * @Value is replaced by `@StringArrayValue`, `@ColorValue` and `@StringResValue` (will be necessary to support more values)
 
 = 0.3 =
+
 Released on Dec 22, 2010
+
   * *Replaced `@UiView` with `@ViewById`*
   * *Added more constraints : private modifier not allowed*
   * Support for @Value on Strings, String arrays and colors
