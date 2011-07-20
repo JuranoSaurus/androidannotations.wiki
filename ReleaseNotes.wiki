@@ -112,7 +112,7 @@ _*Pre 2.0* releases are available on the old [http://androidannotations.googleco
   * @Value is replaced by `@StringArrayValue`, `@ColorValue` and `@StringResValue` (will be necessary to support more values)
 
 = 0.3 =
-*Dec 22, 2010*
+Released on Dec 22, 2010
   * *Replaced `@UiView` with `@ViewById`*
   * *Added more constraints : private modifier not allowed*
   * Support for @Value on Strings, String arrays and colors
