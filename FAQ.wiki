@@ -2,6 +2,8 @@
 
 = Questions =
 
+  * [#Does_AndroidAnnotations_have_any_perf_impact? Does `AndroidAnnotations` have any perf impact?]
+
   * [#Warning_/_error_related_to_AndroidManifest.xml_won%27t_disapp Warning / error related to AndroidManifest.xml, won't disappear?]
 
   * [#%22XXX_cannot_be_resolved_or_is_not_a_field%22_error_in_th "XXX cannot be resolved or is not a field" error in the generated code]
@@ -15,7 +17,7 @@
 = Answers =
 
 == Does `AndroidAnnotations` have any perf impact? ==
-
+No.
 == Warning / error related to `AndroidManifest.xml` won't disappear. ==
 
 `AndroidAnnotations` is activated when you compile your classes. If an activity is annotated with @EActivity but not registered in your `AndroidManifest.xml`, a warning is added to the activity. When you fix your `AndroidManifest.xml`, the warning won't disappear: you have to recompile the class. This can be done in eclipse either by modifying the class and saving it, or by doing a "project > clean".
