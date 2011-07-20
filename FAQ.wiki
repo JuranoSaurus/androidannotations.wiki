@@ -14,7 +14,7 @@
 
 = Answers =
 
-== Does AndroidAnnotations have any perf impact? ==
+== Does `AndroidAnnotations` have any perf impact? ==
 
 == Warning / error related to `AndroidManifest.xml` won't disappear. ==
 
