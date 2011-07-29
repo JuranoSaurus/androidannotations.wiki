@@ -29,6 +29,5 @@
     * [AddingFunctionalities New annotations]
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
-    * [GitSvn Git Svn reminder]
     * [TweetingIfttt Tweeting with ifttt.com]
   * [Press Press]
