@@ -1,6 +1,6 @@
 #summary Release Notes
 
-Releases are available on the [MavenEclipse Maven repository].
+Releases are available as [Download standalone jars] or via the [MavenEclipse Maven].
 
 _Items in *bold* are not backward compatible._
 
