@@ -33,7 +33,7 @@ Since the Maven snapshot repository is hosted on the Google Code svn, we can use
 === Trigger ===
   * *Feed* > New feed item matches 
   * Keyword: .zip
-  * Feed url: http://code.google.com/feeds/p/androidannotations/svnchanges/basic?path=/repository/snapshots
+  * Feed url: http://code.google.com/feeds/p/androidannotations/gitchanges/basic?repo=maven-snapshots
 
 === Action ===
   * *Twitter* > Post a new tweet
@@ -45,8 +45,8 @@ Since the Maven release repository is hosted on the Google Code svn, we can use 
 
 === Trigger ===
   * *Feed* > New feed item matches 
-  * Keyword: /repository/releases/com/googlecode/androidannotations/androidannotations/maven-metadata.xml
-  * Feed url: http://code.google.com/feeds/p/androidannotations/svnchanges/basic?path=/repository/releases
+  * Keyword: com/googlecode/androidannotations/androidannotations/maven-metadata.xml
+  * Feed url: http://code.google.com/feeds/p/androidannotations/gitchanges/basic?repo=maven-releases
 
 === Action ===
   * *Twitter* > Post a new tweet
