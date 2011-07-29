@@ -1,6 +1,9 @@
 #summary Release Notes
 
-test : 8974a882a63887b1935f52eff045d298742ee50c
+test : r8974a882a6
+
+r0f36d8f2b3
+0f36d8f2b3
 
 Releases are available on the [http://maven-releases.androidannotations.googlecode.com/git/com/googlecode/androidannotations/androidannotations/ Maven repository].
 
