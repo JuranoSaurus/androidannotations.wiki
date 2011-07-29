@@ -1,6 +1,6 @@
 #summary Release Notes
 
-Releases are available on the [http://androidannotations.googlecode.com/svn/repository/releases/com/googlecode/androidannotations/androidannotations/ Maven repository].
+Releases are available on the [http://maven-releases.androidannotations.googlecode.com/git/com/googlecode/androidannotations/androidannotations/ Maven repository].
 
 _Items in *bold* are not backward compatible._
 
