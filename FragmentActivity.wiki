@@ -19,3 +19,5 @@ public class MyActivity extends FragmentActivity {
     }
 }
 }}}
+
+In issue 73, there is a proposal to circumvent this kind of problem.
