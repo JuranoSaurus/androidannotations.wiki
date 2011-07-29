@@ -30,4 +30,5 @@
     * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
     * [TweetingIfttt Tweeting with ifttt.com]
+    * [Stats Stats]
   * [Press Press]
