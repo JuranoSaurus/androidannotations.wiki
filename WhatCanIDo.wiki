@@ -4,6 +4,6 @@ If you're willing to help, but need ideas, here are some suggestions:
 
   * Pick up an [http://code.google.com/p/androidannotations/issues/list issue], and give your opinion or [http://code.google.com/p/androidannotations/wiki/HowToContributeCode provide a patch].
 
-  * There are no automatic tests in `AndroidAnnotations`. This is mainly because I have not figured out how to test an annotation processor. I guess the code could be more decoupled, and using a mocking framework might help. If you feel like raising up the test coverage, please go ahead ;-) .
+  * There are not much automatic tests in `AndroidAnnotations`. This is mainly because I have not figured out how to test an annotation processor. I guess the code could be more decoupled, and using a mocking framework might help. If you feel like raising up the test coverage, please go ahead ;-) .
 
   * Improve documentation. Either the Javadoc, or the wiki. @Transactional as well as some @Events (Touch, etc) need a dedicated wiki page. I'll be glad to give you the needed right to write a wiki page if you ask me to.
