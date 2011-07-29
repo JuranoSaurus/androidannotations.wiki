@@ -1,5 +1,9 @@
 #summary Reminder for git / git svn commands.
 
+This page is now useless for AndroidAnnotations, since we do not use svn anymore. However, I'll keep it here just as a reminder ;-)
+
+
+
 This page is more of a reminder than a real doc page.
 
 = Initial import =
