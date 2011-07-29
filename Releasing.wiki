@@ -1,5 +1,7 @@
 #summary This page describes how to create a new AndroidAnnotations release.
 
+*TODO: This page needs to be updated, due to Svn to Git migration*
+
 = Introduction =
 
 This page is addressed at `AndroidAnnotations` developers. It documents the steps that should be followed when creating a new `AndroidAnnotations` release.
