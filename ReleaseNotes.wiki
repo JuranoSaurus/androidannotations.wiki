@@ -28,6 +28,7 @@ _A snapshot is available on the [http://maven-snapshots.androidannotations.googl
   * Added compiler notes when activities declared in the manifest are not found in the compile path. Done at r1139.
   * Issue 61: Inject Application with @App
   * Issue 79: Add a license checker
+  * Issue 78: Switch source repository to Git
 
 = 2.0.2 =
 
