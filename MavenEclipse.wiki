@@ -1,6 +1,6 @@
 #summary Using AndroidAnnotations with Maven and Eclipse
 
-Looking for a working example? See [http://code.google.com/p/androidannotations/source/browse/trunk/maveneclipse this project].
+Looking for a working example? See [http://code.google.com/p/androidannotations/source/browse/maveneclipse this project].
 
 = Create / import a project =
 
