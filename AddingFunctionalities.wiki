@@ -1,5 +1,7 @@
 #summary New annotations
 
+*This page is not up to date, the introduction of CodeModel to generate code removed the need to use Instruction classes.*
+
 This page describes the process to follow when adding annotations and code generation :
 
   # First, check the [HowToContributeCode How to contribute code] wiki page
