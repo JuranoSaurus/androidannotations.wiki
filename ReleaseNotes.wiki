@@ -1,5 +1,7 @@
 #summary Release Notes
 
+test : r8974a882a63887b1935f52eff045d298742ee50c
+
 Releases are available on the [http://maven-releases.androidannotations.googlecode.com/git/com/googlecode/androidannotations/androidannotations/ Maven repository].
 
 _Items in *bold* are not backward compatible._
