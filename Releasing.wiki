@@ -1,7 +1,5 @@
 #summary This page describes how to create a new AndroidAnnotations release.
 
-*TODO: This page needs to be updated, due to Svn to Git migration*
-
 = Introduction =
 
 This page is addressed at `AndroidAnnotations` developers. It documents the steps that should be followed when creating a new `AndroidAnnotations` release.
@@ -28,22 +26,21 @@ This page is addressed at `AndroidAnnotations` developers. It documents the step
 
 = Releasing =
 
-  * To create a new release, simply enter the following commands, after replacing `<release-ver>` (e.g. *2.0*) and `<next-dev-ver>` (e.g *2.1*) with the good values.
+  * To create a new release, simply enter the following commands, after replacing `<release-ver>` (e.g. *2.0*) and `<next-dev-ver>` (e.g *2.1*) with the good values. 
 {{{
-mkdir release
-cd release
-svn checkout https://androidannotations.googlecode.com/svn/trunk/AndroidAnnotations .
 mvn release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPSHOT -DreleaseVersion=<release-ver> -Dtag=androidannotations-<release-ver>
 # To cancel the release after prepare, you may use "mvn release:rollback".
 mvn release:perform
-svn mkdir https://androidannotations.googlecode.com/svn/javadoc/<release-ver> -m "Creating Javadoc folder for version <release-ver>"
-svn checkout https://androidannotations.googlecode.com/svn/javadoc/<release-ver>
-cp -r target/checkout/target/apidocs/* <release-ver>
-cd <release-ver>
-svn add . --force
-svn commit -m "Uploading Javadocs for version <release-ver>"
-cd ../..
-rm -rf release
+}}}
+
+{{{
+cd androidannotations-javadoc
+git pull
+mkdir <release-ver>
+cp -r ../AndroidAnnotations/target/checkout/target/apidocs/* <release-ver>
+git add <release-ver>
+git commit -m "Uploading Javadocs for version <release-ver>"
+git push
 }}}
 
 = After releasing =
@@ -64,7 +61,7 @@ To do so, enter the following command :
 mvn clean deploy
 }}}
 
-The snapshot should be available in the in the *snapshots* Maven [http://androidannotations.googlecode.com/svn/repository/snapshots/com/googlecode/androidannotations/androidannotations/ repository].
+The snapshot should be available in the *snapshots* Maven [http://maven-snapshots.androidannotations.googlecode.com/git/com/googlecode/androidannotations/androidannotations/ repository].
 
 = Deploying a new frozen version of `CodeModel` =
 {{{
