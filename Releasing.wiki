@@ -9,31 +9,6 @@ This page is addressed at `AndroidAnnotations` developers. It documents the step
 = Needed software and configuration =
 
   * Install [http://maven.apache.org/download.html Maven]
-  * Configure [http://subversion.apache.org Subversion] to automatically add the file mime types as svn properties (used when uploading the Javadoc). To do so, edit ~/.subversion/config and add the following properties:
-{{{
-enable-auto-props = yes
-
-### Section for configuring automatic properties.
-[auto-props]
-*.png = svn:mime-type=image/png
-*.jpg = svn:mime-type=image/jpeg
-*.gif = svn:mime-type=application/octet-stream
-*.xml = svn:eol-style=native;svn:mime-type=text/xml
-*.css = svn:eol-style=native;svn:mime-type=text/css
-*.js = svn:eol-style=native;svn:mime-type=text/javascript
-*.sql = svn:eol-style=native;svn:mime-type=text/plain
-*.txt = svn:eol-style=native;svn:mime-type=text/plain
-*.html = svn:eol-style=native;svn:mime-type=text/html
-*.properties = svn:eol-style=native;svn:mime-type=text/plain
-*.php = svn:eol-style=native;svn:mime-type=text/plain
-*.tpl = svn:eol-style=native;svn:mime-type=text/html
-*.ptpl = svn:eol-style=native;svn:mime-type=text/plain
-}}}
-
-If you are using Eclipse/Subversive, go to menu Window/Preferences/Team/SVN/Properties Configuration/Automatic Properties, remove all existing items and import [http://acra.googlecode.com/svn/wiki/files/svn-mimetypes.conf this file]. 
-
-_This procedure is merely a [http://code.google.com/p/maven-googlecode-plugin/wiki/MavenSiteDeployOnSVN copy & paste]._
-
   * Add the scm user informations to your Settings.xml
 {{{
 <?xml version="1.0" encoding="UTF-8"?>
@@ -49,13 +24,6 @@ _This procedure is merely a [http://code.google.com/p/maven-googlecode-plugin/wi
     </server>
   </servers>
 </settings>
-}}}
-
-  * Configure subversion to accept google certificate : 
-
-{{{
-nano ~/.subversion/servers
-ssl-authority-files = /path/to/AndroidAnnotations/google.pem
 }}}
 
 = Releasing =
