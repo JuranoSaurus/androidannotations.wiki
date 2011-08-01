@@ -33,6 +33,8 @@ mvn release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPSHOT -D
 mvn release:perform
 }}}
 
+= Releasing Javadoc =
+
 {{{
 cd androidannotations-javadoc
 git pull
