@@ -1,4 +1,4 @@
-This page lists old wiki pages that are not useful to AndroidAnnotations any more, but still contain interesting information.
+This page lists old wiki pages that are not useful to `AndroidAnnotations` any more, but still contain interesting information.
 
   * [Releasing_SVN Release process with SVN]
   * [GitSvn Git Svn tips]
