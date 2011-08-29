@@ -7,7 +7,7 @@ This page is addressed at `AndroidAnnotations` developers. It documents the step
 = Needed software and configuration =
 
   * Install [http://maven.apache.org/download.html Maven]
-  * Add the scm user informations to your Settings.xml
+  * Add the user informations to your Settings.xml
 {{{
 <?xml version="1.0" encoding="UTF-8"?>
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
@@ -16,9 +16,14 @@ This page is addressed at `AndroidAnnotations` developers. It documents the step
   http://maven.apache.org/xsd/settings-1.0.0.xsd">
   <servers>
     <server>
-      <id>androidannotations-googlecode</id>
-      <username>YOUR_GOOGLE_CODE_USERNAME</username>
-      <password>YOUR_GOOGLE_CODE_PASSWORD</password>
+      <id>excilys-release</id>
+      <username>USERNAME</username>
+      <password>PASSWORD</password>
+    </server>
+    <server>
+      <id>excilys-snapshot</id>
+      <username>USERNAME</username>
+      <password>PASSWORD</password>
     </server>
   </servers>
 </settings>
@@ -63,7 +68,7 @@ To do so, enter the following command :
 mvn clean deploy
 }}}
 
-The snapshot should be available in the *snapshots* Maven [http://maven-snapshots.androidannotations.googlecode.com/git/com/googlecode/androidannotations/androidannotations/ repository].
+The snapshot should be available in the *snapshots* Maven [http://repository.excilys.com/content/repositories/snapshots repository].
 
 = Deploying a new frozen version of `CodeModel` =
 The following conf is needed in settings.xml:
