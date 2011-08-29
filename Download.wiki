@@ -13,3 +13,5 @@ If you are upgrading, please read the [ReleaseNotes release notes].
 When done with downloading the JARs, [Configuring configure] your Android project.
 
 *Maven* users, please see the [MavenEclipse dedicated page].
+
+<a href="http://www.ebusinessinformation.fr"><img src="http://wiki.androidannotations.googlecode.com/git/providedbylogo.png" /></a>
