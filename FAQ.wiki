@@ -70,7 +70,7 @@ _I have followed the docs to configure Eclipse but nothing gets generated._
 
 Be careful that you have used the good jar for annotation processing: androidannotations-X.X.X.jar, not androidannotations*-api*-X.X.X.jar.
 
-See issue 89 for details.
+See issue 89 for details. If that doesn't solve your issue, please [http://code.google.com/p/androidannotations/issues/list create an issue].
 
 
 
