@@ -14,7 +14,7 @@ _When new features will be available, a snapshot will be available on the [http:
 
   * Issue 73: *View injection happens after onCreate() and before `@AfterViews` annotated methods*
   * Issue 64: *The generated classes are now final.*
-  * Issue 91: *Switched Maven repository from Google Code to Excilys.* New repository: http://repository.excilys.com/content/repositories/releases/
+  * Issue 91: *Switched Maven repository from Google Code to Excilys.* The new repository is [http://repository.excilys.com/content/repositories/releases/ here]
   * `BackgroundExecutor` is now part of the API package instead of being generated at compile time (r858).
   * Added a compile scoped dependency on Android for `AndroidAnnotations`, which allows Javadoc links as well as including some classes in the API Jar (r856 and r857).
   * Issue 46: handling of [http://developer.android.com/reference/android/app/Activity.html#onBackPressed%28%29 Activity.onBackPressed] for pre ECLAIR (2.0) Android versions.
