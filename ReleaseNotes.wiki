@@ -1,5 +1,7 @@
 #summary Release Notes
 
+<a href="http://www.ebusinessinformation.fr"><img src="http://wiki.androidannotations.googlecode.com/git/providedbylogo.png" /></a>
+
 Releases are available as [Download standalone jars] or via [MavenEclipse Maven].
 
 _Items in *bold* are not backward compatible._
