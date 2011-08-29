@@ -8,6 +8,8 @@ _Items in *bold* are not backward compatible._
 
 = Upcoming release: 2.2 =
 
+Released on Aug 29, 2011
+
 _When new features will be available, a snapshot will be available on the [http://repository.excilys.com/content/repositories/snapshots/ snapshot repository]._
 
 = Latest release: 2.1 =
