@@ -8,7 +8,10 @@ _Items in *bold* are not backward compatible._
 
 = Upcoming release: 2.2 =
 
-_When new features will be available, a snapshot will be available on the [http://repository.excilys.com/content/repositories/snapshots/ snapshot repository]._
+_When new features will be implemented, a snapshot will be available on the [http://repository.excilys.com/content/repositories/snapshots/ snapshot repository]._
+
+  * Issue 55: Rest API using Spring Android.
+  * Issue 83: @Click & friends with multiple id parameters
 
 = Latest release: 2.1 =
 
