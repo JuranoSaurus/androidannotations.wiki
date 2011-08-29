@@ -63,3 +63,15 @@ However, `RoboGuice` read those annotations at *runtime*, and inject the fields 
 To be honest, I have used and contributed a [http://code.google.com/p/roboguice/people/list little bit] to `RoboGuice`, which is why `AndroidAnnotations` usage looks similar.
 
 ↑[#Questions Back to top]
+
+== Nothing gets generated ==
+
+_I have followed the docs to configure Eclipse but nothing gets generated._
+
+Be careful that you have used the good jar for annotation processing: androidannotations-X.X.X.jar, not androidannotations*-api*-X.X.X.jar.
+
+See issue 89 for details.
+
+
+
+↑[#Questions Back to top]
