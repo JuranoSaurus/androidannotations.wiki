@@ -6,9 +6,11 @@ Releases are available as [Download standalone jars] or via [MavenEclipse Maven]
 
 _Items in *bold* are not backward compatible._
 
-= Upcoming release: 2.1 =
+= Upcoming release: 2.2 =
 
-_A snapshot is available on the [http://maven-snapshots.androidannotations.googlecode.com/git/com/googlecode/androidannotations/androidannotations/2.1-SNAPSHOT/ snapshot repository]._
+_When new features will be available, a snapshot will be available on the [http://repository.excilys.com/content/repositories/snapshots/ snapshot repository]._
+
+= 2.1 =
 
   * Issue 73: *View injection happens after onCreate() and before `@AfterViews` annotated methods*
   * Issue 64: *The generated classes are now final.*
