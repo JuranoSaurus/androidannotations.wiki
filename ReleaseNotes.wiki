@@ -11,6 +11,7 @@ _A snapshot is available on the [http://maven-snapshots.androidannotations.googl
   * Issue 90: *Switched packages from info.piwai to com.excilys.ebi*
   * Issue 45: *Renamed `@BeforeCreate` to `@BeforeViews`*.
   * Issue 64: *The generated classes are now final.*
+  * Issue 91: *Switched Maven repository to excilys.*
   * `BackgroundExecutor_` is now part of the API package instead of being generated at compile time (r858).
   * Added a compile scoped dependency on Android for `AndroidAnnotations`, which allows Javadoc links as well as including some classes in the API Jar (r856 and r857).
   * Issue 46: handling of [http://developer.android.com/reference/android/app/Activity.html#onBackPressed%28%29 Activity.onBackPressed] for pre ECLAIR (2.0) Android versions.
