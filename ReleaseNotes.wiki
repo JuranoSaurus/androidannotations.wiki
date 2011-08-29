@@ -19,7 +19,6 @@ _A snapshot is available on the [http://maven-snapshots.androidannotations.googl
   * Added NOTE messages at compile time to let the user know which files are generated. Can be viewed in Eclipse with the _Error log_ view. Done at r976.
   * Issue 64: *The generated classes are now final.*
   * Issue 55: Partial implementation of a Rest API using Spring Android. **Not officially supported** yet.
-  * Issue 65: Add documentation for the `SharedPref` API
   * Issue 74: `InputMethodManager` service can not be injected
   * Issue 69: `SensorManager` service can not be injected
   * Issue 75: Using @Extra without value adds an additional unexpected compile error
