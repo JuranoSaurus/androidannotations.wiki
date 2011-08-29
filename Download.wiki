@@ -1,12 +1,7 @@
 #summary Downloading AndroidAnnotations
 #labels Featured
 
-You need the following JARs :
-
-  * *androidannotations-X.X.X.jar* : the *annotation processor* JAR, that will generate the Android boilerplate code based on annotations in your code.
-  * *androidannotations-X.X.X-api.jar* : The slim (< 20k) *API* JAR that only contains the annotations you will use in your code, as well as some helpers for the generated code. 
-
- = [http://repository.excilys.com/content/repositories/releases/com/googlecode/androidannotations/androidannotations/2.1/ Download AndroidAnnotations 2.1] =
+ = [http://repository.excilys.com/content/repositories/releases/com/googlecode/androidannotations/androidannotations/2.1/androidannotations-2.1.zip Download AndroidAnnotations 2.1] =
 
 If you are upgrading, please read the [ReleaseNotes release notes].
 
