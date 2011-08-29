@@ -8,7 +8,6 @@ _Items in *bold* are not backward compatible._
 
 _A snapshot is available on the [http://maven-snapshots.androidannotations.googlecode.com/git/com/googlecode/androidannotations/androidannotations/2.1-SNAPSHOT/ snapshot repository]._
 
-  * Issue 90: *Switched packages from info.piwai to com.excilys.ebi*
   * Issue 73: *View injection happens after onCreate() and before `@AfterViews` annotated methods*
   * Issue 64: *The generated classes are now final.*
   * Issue 91: *Switched Maven repository to excilys.*
