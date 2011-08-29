@@ -33,7 +33,7 @@ This page is addressed at `AndroidAnnotations` developers. It documents the step
 
   * To create a new release, simply enter the following commands, after replacing `<release-ver>` (e.g. *2.0*) and `<next-dev-ver>` (e.g *2.1*) with the good values. 
 {{{
-mvn release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPSHOT -DreleaseVersion=<release-ver> -Dtag=androidannotations-<release-ver>
+mvn clean release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPSHOT -DreleaseVersion=<release-ver> -Dtag=androidannotations-<release-ver>
 # To cancel the release after prepare, you may use "mvn release:rollback".
 mvn release:perform
 }}}
