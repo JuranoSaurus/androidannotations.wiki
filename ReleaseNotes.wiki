@@ -30,6 +30,7 @@ _A snapshot is available on the [http://maven-snapshots.androidannotations.googl
   * Issue 61: Inject Application with @App
   * Issue 79: Add a license checker
   * Issue 78: Switch source repository to Git
+  * Issue 88: `@AnimationRes` can now be used to inject Animation fields
 
 = 2.0.2 =
 
