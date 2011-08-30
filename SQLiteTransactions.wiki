@@ -1,0 +1,5 @@
+#summary SQLite Transactions
+
+= @Transactional =
+
+The *@Transactional* annotation indicates that an activity method is *transactional*, and therefore that a transaction will be *started before* the method is executed, and *committed afterwards*. If the method throws a *`RuntimeException`*, the transaction will be *rollbacked*.
