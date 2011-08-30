@@ -25,7 +25,7 @@ public class MyActivity extends Activity {
 
 =`@ViewById`=
 
-The `@ViewById` annotation indicates that an activity field should be injected with the corresponding View component from the layout. It is the same as calling the [http://developer.android.com/reference/android/app/Activity.html#findViewById%28int%29 findViewById()] method. The view id can be set in the annotation parameter, ie `@ViewById(R.id.myTextView)`. If the view id is not set, the name of the field will be used. The field must not be private.
+The `@ViewById` annotation indicates that an activity *field* should be injected with the corresponding View component from the layout. It is the same as calling the [http://developer.android.com/reference/android/app/Activity.html#findViewById%28int%29 findViewById()] method. The view id can be set in the annotation parameter, ie `@ViewById(R.id.myTextView)`. If the view id is not set, the name of the field will be used. The field must not be private.
 
 Usage example:
 {{{
@@ -47,4 +47,57 @@ public void onCreate(Bundle savedInstanceState) {
     myEditText = (EditText) findViewById(R.id.myEditText);
     textView = (TextView) findViewById(R.id.myTextView);
 }
+}}}
+
+=@AfterViews=
+
+The `@AfterViews` annotation indicates that a *method* should be called after view injection has happened. *When _onCreate()_ is called, `@ViewById` fields are not set yet.* Therefore, you can use `@AfterViews` on methods to write code that depends on views.
+
+Usage example:
+{{{
+@EActivity(R.layout.main)
+public class MyActivity extends Activity {
+
+    @ViewById
+    TextView myTextView;
+
+    @AfterViews
+    void updateTextWithDate() {
+        myTextView.setText("Date: " + new Date());
+    }
+
+[...]
+}}}
+Equivalent boilerplate code:
+{{{
+public class MyActivity extends Activity {
+
+    TextView myTextView;
+
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.main);
+        myTextView = (TextView) findViewById(R.id.myTextView);
+        myTextView.setText("Date: " + new Date());
+    }
+[...]
+}}}
+
+You can annotate *multiple methods* with `@AfterViews`. Don't forget that you should use any view field in *onCreate()*: 
+{{{
+@EActivity(R.layout.main)
+public class MyActivity extends Activity {
+
+    @ViewById
+    TextView myTextView;
+
+    
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        // DON'T DO THIS !! It will throw a NullPointerException, myTextView is not set yet.
+        // myTextView.setText("Date: " + new Date());
+    }
+[...]
 }}}
