@@ -14,6 +14,7 @@
     * [SharedPreferencesHelpers SharedPreferences helpers]
     * [WorkingWithThreads Working with threads]
     * [AndroidBackwardCompatibility Android backward compat]
+    * [Troubleshooting]
     * [RoboGuiceIntegration Integration with RoboGuice]
     * [MavenEclipse Maven + Eclipse]
     * [FragmentActivity Using the Fragments API]
