@@ -52,6 +52,7 @@ public void onCreate(Bundle savedInstanceState) {
 =`@AfterViews`=
 
 The `@AfterViews` annotation indicates that a *method* should be called after view injection has happened.
+
 *When _onCreate()_ is called, `@ViewById` fields are not set yet.* Therefore, you can use `@AfterViews` on methods to write code that depends on views.
 
 Usage example:
@@ -66,7 +67,6 @@ public class MyActivity extends Activity {
     void updateTextWithDate() {
         myTextView.setText("Date: " + new Date());
     }
-
 [...]
 }}}
 Equivalent boilerplate code:
@@ -93,12 +93,41 @@ public class MyActivity extends Activity {
     @ViewById
     TextView myTextView;
 
-    
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         // DON'T DO THIS !! It will throw a NullPointerException, myTextView is not set yet.
         // myTextView.setText("Date: " + new Date());
+    }
+[...]
+}}}
+
+=`@BeforeCreate`=
+
+Any method annotated with `@BeforeCreate` will be called before your *onCreate()* method is called. The method may have a Bundle param (which will be the *onCreate* savedInstanceState param).
+
+This can be useful to separate code logics, or if you don't like the the look of the *super.onCreate()* code, or if you don't need the savedInstanceState param.
+
+Usage example:
+{{{
+@EActivity
+public class MyActivity extends Activity {
+
+    @BeforeCreate
+    void init() {
+        // do some init code
+    }
+
+[...]
+}}}
+Equivalent boilerplate code:
+{{{
+public class MyActivity extends Activity {
+
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        // do some init code
+        super.onCreate(savedInstanceState);
     }
 [...]
 }}}
