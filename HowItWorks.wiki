@@ -7,7 +7,7 @@ What source code ? For each @EActivity annotated activity, a subclass of this ac
 For instance, the following class:
 {{{
 package com.some.company;
-@EActivity(R.id.main)
+@EActivity
 public class MyActivity extends Activity {
 [...]
 }}}
