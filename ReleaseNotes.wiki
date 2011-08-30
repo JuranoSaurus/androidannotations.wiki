@@ -14,6 +14,7 @@ _When new features will be implemented, a snapshot will be available on the [htt
   * Issue 94: *Deploy `AndroidAnnotations` to Maven Central*
   * Issue 55: Rest API using Spring Android.
   * Issue 83: @Click & friends with multiple id parameters
+  * Issue 95: @HtmlRes annotation to inject spanned html strings
 
 = Latest release: 2.1 =
 
