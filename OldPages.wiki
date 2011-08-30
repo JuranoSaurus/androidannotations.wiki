@@ -4,4 +4,4 @@ This page lists old wiki pages that are not useful to `AndroidAnnotations` any m
   * [Releasing_SVN Release process with SVN]  (switched to Git)
   * [GitSvn Git Svn tips] (switched to Git) (switched to Git)
   * [HelloWorldEclipse HelloWorld in Eclipse] (now using the functional-test-1-5 project)
-  * [AddingFunctionalities New annotations] (switching from String instructions to using CodeModel)
+  * [AddingFunctionalities New annotations] (switching from String instructions to using `CodeModel`)
