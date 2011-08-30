@@ -49,9 +49,10 @@ public void onCreate(Bundle savedInstanceState) {
 }
 }}}
 
-=@AfterViews=
+=`@AfterViews`=
 
-The `@AfterViews` annotation indicates that a *method* should be called after view injection has happened. *When _onCreate()_ is called, `@ViewById` fields are not set yet.* Therefore, you can use `@AfterViews` on methods to write code that depends on views.
+The `@AfterViews` annotation indicates that a *method* should be called after view injection has happened.
+*When _onCreate()_ is called, `@ViewById` fields are not set yet.* Therefore, you can use `@AfterViews` on methods to write code that depends on views.
 
 Usage example:
 {{{
