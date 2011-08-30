@@ -25,7 +25,6 @@
     * [Contributing Introduction]
     * [HowToContributeCode How to contribute code]
     * [WhatCanIDo What can I do?]
-    * [AddingFunctionalities New annotations]
     * [Releasing Releasing]
     * [TweetingIfttt Tweeting with ifttt.com]
     * [Stats Stats]
