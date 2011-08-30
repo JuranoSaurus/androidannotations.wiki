@@ -15,7 +15,6 @@
     * [RoboGuiceIntegration Integration with RoboGuice]
     * [MavenEclipse Maven + Eclipse]
     * [FragmentActivity Using the Fragments API]
-    * [http://javadoc.androidannotations.googlecode.com/git/2.0/index.html Javadoc]
   * Examples
     * [http://code.google.com/p/androidannotations/source/browse/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/MyActivity.java MyActivity]
     * [http://code.google.com/p/androidannotations/source/browse/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/ActivityWithExtra.java ActivityWithExtra]
