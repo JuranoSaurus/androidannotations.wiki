@@ -2,7 +2,13 @@
 
 =@Click=
 
-The @Click annotation indicates that an activity method should be called when the corresponding view is clicked. The view id can be set in the annotation parameter, ie @Click(R.id.myButton). It the view id is not set, the name of the method will be used. The method may have zero or one parameter, and this parameter can only be a View. The method must not be private. Two different methods cannot handle the same view.
+The *@Click* annotation indicates that an activity *method* must be called when the corresponding *view* is *clicked*. 
+
+The view id can be set in the annotation parameter, ie *@Click(R.id.myButton)*. 
+
+If the view id is *not set*, the *name of the method* will be used.
+
+The method may have zero or one parameter, and this parameter can only be a View (the view that was clicked). The method must not be private. Two different methods cannot handle the same view.
 
 Usage example:
 {{{
@@ -64,7 +70,7 @@ void yetAnotherButton(View clickedView) {
 
 `AndroidAnnotations` supports other kind of events, and it works exactly as with @Click.
 
-Currently, `AndroidAnnotations` support the following [http://developer.android.com/guide/topics/ui/ui-events.html#EventListeners events] on views: 
+Currently, `AndroidAnnotations` supports the following [http://developer.android.com/guide/topics/ui/ui-events.html#EventListeners events] on views: 
 
  * [http://developer.android.com/reference/android/view/View.OnClickListener.html clicks] with @Click
  * [http://developer.android.com/reference/android/view/View.OnLongClickListener.html long clicks] with `@LongClick`
