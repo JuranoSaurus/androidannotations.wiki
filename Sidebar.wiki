@@ -13,7 +13,7 @@
     * [SystemServices System Services]
     * [SharedPreferencesHelpers SharedPreferences helpers]
     * [WorkingWithThreads Working with threads]
-    * [@Transactional]
+    * [SQLiteTransactions SQLite Transactions]
     * [AndroidBackwardCompatibility Android backward compat]
     * [Troubleshooting]
     * [RoboGuiceIntegration Integration with RoboGuice]
