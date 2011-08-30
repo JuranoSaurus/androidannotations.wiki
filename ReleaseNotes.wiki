@@ -10,7 +10,7 @@ _Items in *bold* are not backward compatible._
 
 _When new features will be implemented, a snapshot will be available on the [http://repository.excilys.com/content/repositories/snapshots/ snapshot repository]._
 
-  * Issue 93: *View injection & @AfterViews should be executed every time setContentView is called*
+  * Issue 93: *View injection & `@AfterViews` should be executed every time setContentView is called*
   * Issue 55: Rest API using Spring Android.
   * Issue 83: @Click & friends with multiple id parameters
 
