@@ -2,7 +2,7 @@
 
 `AndroidAnnotations` fully integrates with [http://code.google.com/p/roboguice/ RoboGuice] 1.1.1.
 
-_If you have any problems integrating `AndroidAnnotations` with versions of `RoboGuice` superior to 1.1.1, please [http://code.google.com/p/androidannotations/issues/list let us know] so that we can fix the issue._
+_If you have any problems integrating `AndroidAnnotations` with versions of `RoboGuice` superior to 1.1.1, please [http://code.google.com/p/androidannotations/issues/list let us know] so that we can fix any issue._
 
 <a href="http://code.google.com/p/androidannotations/wiki/GettingStarted"><img src="http://androidannotations.googlecode.com/svn/trunk/logo.png" /></a>
 <a href="http://code.google.com/p/roboguice/"><img height="100" width="100" src="http://roboguice.googlecode.com/files/roboguice.png" /></a>
