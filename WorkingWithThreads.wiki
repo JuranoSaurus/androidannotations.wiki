@@ -1,7 +1,9 @@
 #summary Working with threads
 
 =@Background=
-The @Background annotation indicates that an activity method should be run in a thread other than the [http://developer.android.com/guide/topics/fundamentals.html#threads ui thread]. The method must not be private and must not declare throwing any exception.
+The *@Background* annotation indicates that an activity *method* should be run in *a thread* other than the [http://developer.android.com/guide/topics/fundamentals.html#threads ui thread].
+
+The method must not be private and must not declare throwing any exception.
 
 Usage example:
 {{{
