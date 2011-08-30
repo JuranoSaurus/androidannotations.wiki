@@ -120,7 +120,7 @@ public class MyActivity extends Activity {
 
 =`@BeforeCreate`=
 
-Any method annotated with `@BeforeCreate` will be called before your *onCreate()* method is called. The method may have a Bundle param (which will be the *onCreate* savedInstanceState param).
+Any method annotated with `@BeforeCreate` will be called before your *onCreate()* method is called. The method may have a Bundle parameter (which will be the *onCreate* savedInstanceState parameter).
 
 This can be useful to separate code logics, or if you don't like the the look of the *super.onCreate()* code, or if you don't need the savedInstanceState param.
 
