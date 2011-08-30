@@ -59,7 +59,35 @@ public void onCreate(Bundle savedInstanceState) {
 }
 }}}
 
-= `@XXXRes` =
+=`@AnimationRes`=
+
+`@AnimationRes` can be used to inject XmlResourceParser fields (not very useful) or Animation fields (much more interesting).
+
+Usage example:
+{{{
+@AnimationRes(R.anim.fadein)
+XmlResourceParser xmlResAnim;
+    
+@AnimationRes
+Animation fadein;
+}}}
+Equivalent boilerplate code:
+{{{
+XmlResourceParser xmlResAnim;
+    
+Animation fadein;
+
+@Override
+public void onCreate(Bundle savedInstanceState) {
+    [...]
+    fadein = AnimationUtils.loadAnimation(this, R.anim.fadein);
+    Resources resources = getResources();
+    xmlResAnim = resources.getAnimation(R.anim.fadein);
+}
+}}}
+
+
+= Other `@XXXRes` =
 
 Here is the list of all supported resource annotations:
 
