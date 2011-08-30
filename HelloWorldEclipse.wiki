@@ -1,5 +1,7 @@
 #summary How to play with the HelloWorld Eclipse project
 
+*We now use the functional-test-1-5* project to test functional changes. It uses Robolectric, which enables functional tests without having to start an emulator.
+
 = Instructions =
 
 `HelloWorldEclipse` is mainly used as a test project to develop new features on `AndroidAnnotations`. Therefore, it should not be imported as a standalone project.
