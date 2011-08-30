@@ -11,6 +11,7 @@
     * [Resources Resources]
     * [Extras Extras]
     * [SystemServices System Services]
+    * [SharedPreferencesHelpers SharedPreferences helpers]
     * [WorkingWithThreads Working with threads]
     * [AndroidBackwardCompatibility Android backward compat]
     * [RoboGuiceIntegration Integration with RoboGuice]
