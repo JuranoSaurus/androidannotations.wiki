@@ -4,7 +4,7 @@
 
 The @EActivity annotation indicates that an activity is part of `AndroidAnnotations`. Its value parameter must be a valid layout id, that will be used as the [http://developer.android.com/reference/android/app/Activity.html#setContentView%28int%29 content view] for the activity. The activity *must not* be final, and *can* be abstract.
 
-You can leave the value parameter empty, which means that no content view will be set. You will probably want to set the content view yourself in the onCreate() method, before injection is done.
+You can leave the value parameter empty, which means that no content view will be set. You will probably want to set the content view yourself in the onCreate() method, before the binding is done.
 
 Usage example:
 {{{
@@ -41,7 +41,7 @@ public class MyListActivity extends ListActivity {
 
 =`@ViewById`=
 
-The `@ViewById` annotation indicates that an activity *field* should be injected with the corresponding View component from the layout. It is the same as calling the [http://developer.android.com/reference/android/app/Activity.html#findViewById%28int%29 findViewById()] method. The view id can be set in the annotation parameter, ie `@ViewById(R.id.myTextView)`. If the view id is not set, the name of the field will be used. The field must not be private.
+The `@ViewById` annotation indicates that an activity *field* should be bound with the corresponding View component from the layout. It is the same as calling the [http://developer.android.com/reference/android/app/Activity.html#findViewById%28int%29 findViewById()] method. The view id can be set in the annotation parameter, ie `@ViewById(R.id.myTextView)`. If the view id is not set, the name of the field will be used. The field must not be private.
 
 Usage example:
 {{{
@@ -67,7 +67,7 @@ public void onCreate(Bundle savedInstanceState) {
 
 =`@AfterViews`=
 
-The `@AfterViews` annotation indicates that a *method* should be called after view injection has happened.
+The `@AfterViews` annotation indicates that a *method* should be called after the views binding has happened.
 
 *When _onCreate()_ is called, `@ViewById` fields are not set yet.* Therefore, you can use `@AfterViews` on methods to write code that depends on views.
 
