@@ -1,0 +1,3 @@
+#summary SharedPreferences Helpers
+
+No doc yet, but issue 47 should give you enough information to get started.
