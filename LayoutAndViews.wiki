@@ -2,7 +2,7 @@
 
 =@EActivity=
 
-The @EActivity annotation indicates that an activity is part of `AndroidAnnotations`. Its value parameter must be a valid layout id, that will be used as the [http://developer.android.com/reference/android/app/Activity.html#setContentView%28int%29 content view] for the activity. The activity *must not* be final, but _can be_ abstract.
+The @EActivity annotation indicates that an activity is part of `AndroidAnnotations`. Its value parameter must be a valid layout id, that will be used as the [http://developer.android.com/reference/android/app/Activity.html#setContentView%28int%29 content view] for the activity. The activity _must not_ be final, but _can_ be abstract.
 
 You can leave the value parameter empty, which means that no content view will be set. You will probably want to set the content view yourself in the onCreate() method, before injection is done.
 
