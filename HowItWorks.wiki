@@ -16,7 +16,7 @@ Will generate the following subclass, in the same package but in another source 
 
 {{{
 package com.some.company;
-public class MyActivity_ extends MyActivity {
+public final class MyActivity_ extends MyActivity {
 [...]
 }}}
 
