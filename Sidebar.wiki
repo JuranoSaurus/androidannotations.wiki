@@ -26,7 +26,6 @@
     * [HowToContributeCode How to contribute code]
     * [WhatCanIDo What can I do?]
     * [AddingFunctionalities New annotations]
-    * [HelloWorldEclipse HelloWorld in Eclipse]
     * [Releasing Releasing]
     * [TweetingIfttt Tweeting with ifttt.com]
     * [Stats Stats]
