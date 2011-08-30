@@ -12,6 +12,8 @@
 
 = Technical Questions =
 
+`AndroidAnnotations` not working? See the [Troubleshooting] guide.
+
   * [#Warning_/_error_related_to_AndroidManifest.xml_won%27t_disapp Warning / error related to AndroidManifest.xml, won't disappear?]
 
   * [#%22XXX_cannot_be_resolved_or_is_not_a_field%22_error_in_th "XXX cannot be resolved or is not a field" error in the generated code]
