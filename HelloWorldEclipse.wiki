@@ -1,6 +1,6 @@
 #summary How to play with the HelloWorld Eclipse project
 
-*We now use the functional-test-1-5* project to test functional changes. It uses Robolectric, which enables functional tests without having to start an emulator.
+  * We now use the *functional-test-1-5* project to test functional changes. It uses Robolectric, which enables functional tests without having to start an emulator.
 
 = Instructions =
 
