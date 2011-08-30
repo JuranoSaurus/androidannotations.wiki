@@ -6,6 +6,8 @@ The *@Transactional* annotation indicates that an activity method is *transactio
 
 If the method throws a *`RuntimeException`*, the transaction will be *rollbacked*.
 
+The method must have *at least* one parameter, which must be a SQLiteDatabase.
+
 The method must not be private and must not declare throwing any exception. 
 
 Usage example:
