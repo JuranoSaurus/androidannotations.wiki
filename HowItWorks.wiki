@@ -41,3 +41,5 @@ startActivity(this, MyListActivity_.class);
 
 == Is there any performance impact? ==
 The short answer is *no*. More on this subject in the [FAQ#Does_AndroidAnnotations_have_any_perf_impact? FAQ].
+
+Now that you get the basics, see how to bind the [LayoutAndViews layout & views].
