@@ -85,7 +85,7 @@ public class MyActivity extends Activity {
 [...]
 }}}
 
-You can annotate *multiple methods* with `@AfterViews`. Don't forget that you should use any view field in *onCreate()*: 
+You can annotate *multiple methods* with `@AfterViews`. Don't forget that you should *not* use any view field in *onCreate()*: 
 {{{
 @EActivity(R.layout.main)
 public class MyActivity extends Activity {
