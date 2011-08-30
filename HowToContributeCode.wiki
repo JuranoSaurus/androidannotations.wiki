@@ -14,7 +14,9 @@ You should provide contributions by pushing changes on a clone of the git reposi
 
 == Checklist for contributed code ==
 
-  * All files should have an [http://www.apache.org/licenses/LICENSE-2.0 apache 2 license] header. To do so, simply run "mvn license:format" in the AndroidAnnotations parent project. If you want to do so manually, here is an example:
+  * All files should have an [http://www.apache.org/licenses/LICENSE-2.0 apache 2 license] header. To do so, simply run *mvn license:format* in the `AndroidAnnotations` parent project. 
+
+If you want to do so manually, here is an example:
 {{{
 /*
  * Copyright (C) 2010-2011 Pierre-Yves Ricau (py.ricau at gmail.com)
