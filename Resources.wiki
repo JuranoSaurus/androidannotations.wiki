@@ -61,7 +61,7 @@ public void onCreate(Bundle savedInstanceState) {
 
 =`@AnimationRes`=
 
-`@AnimationRes` can be used to inject XmlResourceParser fields (not very useful) or Animation fields (much more interesting).
+`@AnimationRes` can be used to inject *`XmlResourceParser`* fields (not very useful) or *Animation* fields (much more interesting).
 
 Usage example:
 {{{
