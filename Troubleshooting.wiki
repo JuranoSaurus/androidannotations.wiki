@@ -1,0 +1,5 @@
+#summary How to kill the bugs
+
+If you have troubles with `AndroidAnnotations`, here is a short guide to kill the bugs:
+
+* 
