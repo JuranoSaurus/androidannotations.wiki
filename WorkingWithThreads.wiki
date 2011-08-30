@@ -38,7 +38,7 @@ void someBackgroundWork(String aParam, long anotherParam) {
 _In fact, @Background is not strictly equivalent to the previous code : we use a shared cached [http://download.oracle.com/javase/1.5.0/docs/api/java/util/concurrent/Executors.html#newCachedThreadPool%28%29 thread pool executor] to prevent creating too much threads._
 
 =`@UiThread`=
-The `@UiThread` annotation indicates that an activity method will run in the [http://developer.android.com/guide/topics/fundamentals.html#threads ui thread].
+The *`@UiThread`* annotation indicates that an activity *method* will run in the [http://developer.android.com/guide/topics/fundamentals.html#threads ui thread].
 
 The method must not be private and must not declare throwing any exception.
 
@@ -74,7 +74,9 @@ void doInUiThread(String aParam, long anotherParam) {
 }}}
 
 =`@UiThreadDelayed`=
-The `@UiThreadDelayed` annotation indicates that an activity method should be run in the [http://developer.android.com/guide/topics/fundamentals.html#threads ui thread], after the specified amount of time elapses. The method must not be private and must not declare throwing any exception.
+The *`@UiThreadDelayed`* annotation indicates that an activity *method* will run in the [http://developer.android.com/guide/topics/fundamentals.html#threads ui thread], *after* the specified amount of time elapses.
+
+The method must not be private and must not declare throwing any exception.
 
 Usage example:
 {{{
