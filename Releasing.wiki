@@ -38,7 +38,7 @@ mvn clean release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPS
 mvn release:perform
 }}}
 
-_Note: *mvn release:perform* does not currently work, one must go to target/checkout/AndroidAnnotations and run *mvn deploy* after the failing perform. The problem is that the parent pom.xml is not at the root of the Git repository._
+_Note: *mvn release:perform* does not currently work, one must go to target/checkout/`AndroidAnnotations` and run *mvn deploy* after the failing perform. The problem is that the parent pom.xml is not at the root of the Git repository._
 
 = Releasing Javadoc =
 
