@@ -9,4 +9,4 @@ public class DetailsActivity extends FragmentActivity {
 }
 }}}
 
-However, please notice that there is currently no specific support for Fragments. If you need Fragment support, please leave a comment on Issue 50.
+However, please notice that there is currently no specific support for Fragments. If you need specific features for Fragments, please leave a comment on Issue 50.
