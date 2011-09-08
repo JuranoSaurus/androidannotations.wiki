@@ -15,9 +15,16 @@ _When new features will be implemented, a snapshot will be available on the [htt
   * Issue 55: Rest API using Spring Android.
   * Issue 83: @Click & friends with multiple id parameters
   * Issue 95: `@HtmlRes` annotation to inject spanned html strings
+
+= Latest release: 2.1.1 =
+
+Released on Aug 29, 2011
+
+_Bugfix release_
+
   * Issue 100: `@RoboGuice` doesn't work with `MapActivity`
 
-= Latest release: 2.1 =
+= 2.1 =
 
 Released on Aug 29, 2011
 
