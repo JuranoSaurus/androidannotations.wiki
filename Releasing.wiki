@@ -38,8 +38,6 @@ mvn clean release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPS
 mvn release:perform
 }}}
 
-_Note: *mvn release:perform* does not currently work, one must go to target/checkout/`AndroidAnnotations` and run *mvn deploy* after the failing perform. The problem is that the parent pom.xml is not at the root of the Git repository._
-
 = After releasing =
 
   * Update the HelloWorldEclipse project with the new `AndroidAnnotation` snapshot version number : In project properties, fix build path and annotation processing factory path.
@@ -76,7 +74,6 @@ mvn deploy:deploy-file -Dfile=/home/pyricau/.m2/repository/com/sun/codemodel/cod
 
 
 = Releasing a bugfix version =
-
 
   * Make the required changes
   * Run `mvn license:check` to check the license headers
