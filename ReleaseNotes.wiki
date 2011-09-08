@@ -23,6 +23,7 @@ Released on Aug 29, 2011
 _Bugfix release_
 
   * Issue 100: `@RoboGuice` doesn't work with `MapActivity`
+  * Issue 97: AndroidAnnotations releases failed at perform goal.
 
 = 2.1 =
 
