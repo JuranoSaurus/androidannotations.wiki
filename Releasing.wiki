@@ -96,5 +96,11 @@ git add .
 git commit -m "Updating hotfix version"
 }}}
   * Push the branch
+{{{
 git push origin hotfix-2.1
-
+}}}
+  * Create a new hotfix release 
+{{{
+mvn clean release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPSHOT -DreleaseVersion=<release-ver> -Dtag=androidannotations-<release-ver>
+mvn release:perform
+}}}
