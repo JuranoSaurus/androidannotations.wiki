@@ -172,8 +172,8 @@ public class MyActivity extends Activity {
     publishProgress(0);
     // Do some stuff
     publishProgress(10);
-   // Do some stuff
-   publishProgress(100);
+    // Do some stuff
+    publishProgress(100);
   }
 
   @UiThread
