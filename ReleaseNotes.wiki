@@ -8,7 +8,7 @@ _Items in *bold* are not backward compatible._
 
 = Upcoming release: 2.2 =
 
-_When new features will be implemented, a snapshot will be available on the [http://repository.excilys.com/content/repositories/snapshots/ snapshot repository]._
+_A snapshot is available on the [http://repository.excilys.com/content/repositories/snapshots/ snapshot repository]._
 
   * Issue 93: *View binding & `@AfterViews` should be executed every time setContentView is called*
   * Issue 94: *Deploy `AndroidAnnotations` to Maven Central*
