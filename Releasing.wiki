@@ -82,6 +82,8 @@ mvn deploy:deploy-file -Dfile=/home/pyricau/.m2/repository/com/sun/codemodel/cod
 {{{
 git checkout -b hotfix-2.1 androidannotations-2.1
 }}}
+_If the branch already exists, you can use `git checkout -b hotfix-2.1 origin/hotfix-2.1`_
+
   * Cherry pick the bugfixes
 {{{
 git cherry-pick aa6f907ce61c08a0130f656e2400091bde1e6c6a
