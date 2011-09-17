@@ -15,9 +15,16 @@ _When new features will be implemented, a snapshot will be available on the [htt
   * Issue 55: Rest API using Spring Android.
   * Issue 83: @Click & friends with multiple id parameters
   * Issue 95: `@HtmlRes` annotation to inject spanned html strings
+
+= Latest release: 2.1.2 =
+
+Released on Sep 17, 2011
+
+_Bugfix release_
+
   * Issue 103: @UiThread & @Background didn't work with generic parameters
 
-= Latest release: 2.1.1 =
+= 2.1.1 =
 
 Released on Aug 29, 2011
 
@@ -54,11 +61,15 @@ Released on Aug 29, 2011
 
 = 2.0.2 =
 
+_Bugfix release_
+
 Released on Apr 13, 2011
 
   * Issue 48: Unexpected warnings for registered activities that have a different package than the application package.
 
 = 2.0.1 =
+
+_Bugfix release_
 
 Released on Apr 9, 2011
 
