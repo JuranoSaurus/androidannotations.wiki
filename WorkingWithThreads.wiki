@@ -144,7 +144,7 @@ public class MyActivity extends Activity {
 
   @UiThread
   void joinWork(Counter c) {
-    if (++i < 2) {
+    if (++c.i < 2) {
       return;
     }
 
