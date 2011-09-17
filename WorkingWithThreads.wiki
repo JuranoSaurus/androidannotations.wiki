@@ -114,7 +114,9 @@ void doInUiThreadDelayed(String aParam, long anotherParam) {
 
 = Fork / Join for the poor Android dev =
 
-Let's say you want to split a background operation into two separate operations than run concurrently, and then do something on the UI thread when both are done. Here is a simple way to implement this, thanks to @Background and @UiThread.
+Let's say you want to split a background operation into two separate operations than run concurrently, and then do something on the UI thread when both are done.
+
+Here is a simple way to implement this, thanks to @Background and @UiThread.
 
 {{{
 @EActivity
