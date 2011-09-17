@@ -15,6 +15,7 @@ _When new features will be implemented, a snapshot will be available on the [htt
   * Issue 55: Rest API using Spring Android.
   * Issue 83: @Click & friends with multiple id parameters
   * Issue 95: `@HtmlRes` annotation to inject spanned html strings
+  * Issue 103: @UiThread & @Background didn't work with generic parameters
 
 = Latest release: 2.1.1 =
 
