@@ -1,5 +1,7 @@
 #summary Working with threads
 
+*Get rid of ASyncTasks!!*
+
 =@Background=
 The *@Background* annotation indicates that an activity *method* will run in *a thread* other than the [http://developer.android.com/guide/topics/fundamentals.html#threads ui thread].
 
