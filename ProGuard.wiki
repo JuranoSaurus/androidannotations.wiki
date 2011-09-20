@@ -1,3 +1,16 @@
 #summary Configuring ProGuard for AndroidAnnotations
 
-Nothing yet.
+`AndroidAnnotations` works with ProGuard !
+You don't have any special adjustment to make compare to other projects.
+
+For those who do not already know how to enable ProGuard, here is a little tutorial.
+
+== Enabling ProGuard ==
+
+{{{
+proguard.config=proguard.cfg
+}}}
+
+== More informations ==
+<url>http://developer.android.com/guide/developing/tools/proguard.html</url>
+<url>http://proguard.sourceforge.net/</url>
