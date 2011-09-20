@@ -13,4 +13,5 @@ proguard.config=proguard.cfg
 
 == More informations ==
 http://developer.android.com/guide/developing/tools/proguard.html
+
 http://proguard.sourceforge.net
