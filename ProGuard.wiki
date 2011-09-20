@@ -12,5 +12,5 @@ proguard.config=proguard.cfg
 }}}
 
 == More informations ==
-<url>http://developer.android.com/guide/developing/tools/proguard.html</url>
-<url>http://proguard.sourceforge.net/</url>
+http://developer.android.com/guide/developing/tools/proguard.html
+http://proguard.sourceforge.net
