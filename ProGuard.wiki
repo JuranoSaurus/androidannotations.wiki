@@ -1,11 +1,13 @@
 #summary Configuring ProGuard for AndroidAnnotations
+#labels ProGuard,Configuration
 
-`AndroidAnnotations` works with ProGuard !
-You don't have any special adjustment to make compare to other projects.
+`AndroidAnnotations` works with ProGuard, and what is great is that you don't have any special adjustment to make !
 
 For those who do not already know how to enable ProGuard, here is a little tutorial.
 
 == Enabling ProGuard ==
+
+To enable ProGuard, you just have to set the following line in the `default.properties`.
 
 {{{
 proguard.config=proguard.cfg
