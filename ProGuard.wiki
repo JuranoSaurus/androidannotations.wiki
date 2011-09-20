@@ -1,5 +1,4 @@
 #summary Configuring ProGuard for AndroidAnnotations
-#labels ProGuard,Configuration
 
 
 == This page is under construction !! ==
@@ -63,6 +62,8 @@ When you create an new Android project, the file `proguard.cfg` should be automa
 }}}
 
 == More informations ==
+Sometimes, because of the using of some libraries or of some special classes, you need to configure a bit more the behaviour of ProGuard. You will find below some useful links :
+
 http://developer.android.com/guide/developing/tools/proguard.html
 
 http://proguard.sourceforge.net
