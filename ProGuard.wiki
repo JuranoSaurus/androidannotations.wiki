@@ -1,10 +1,5 @@
 #summary Configuring ProGuard for AndroidAnnotations
 
-
-== This page is under construction !! ==
-
-
-
 `AndroidAnnotations` works with ProGuard, and what is great is that you don't have any special adjustment to make !
 
 For those who do not already know how to enable ProGuard, here is a little tutorial.
