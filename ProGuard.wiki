@@ -20,6 +20,8 @@ proguard.config=proguard.cfg
 
 == proguard.cfg ==
 
+When you create an new Android project, the file `proguard.cfg` should be automatically generated, but sometimes it's not. You will find here the default content of this file. This content is usable with ProGuard.
+
 {{{
 -optimizationpasses 5
 -dontusemixedcaseclassnames
