@@ -10,4 +10,4 @@
   * Alfred Manser [http://www.simpligility.com/2011/07/android-open-source-development-tools-at-oscon-2011/ has talked] about `AndroidAnnotations` at the Open Source Android convention ([http://www.simpligility.com/wp-content/uploads/2011/07/oscon2011-android-os-tools_short.pdf slides], page 15)
   * A French [http://www.androhit.mobi/developpement/10292_androidannotations-loutil-dedie-aux-developpeurs-faineants quick note] about `AndroidAnnotations`.
   * Quick [http://ttlnews.blogspot.com/2011/08/using-dependency-injection-and.html reference] to AndroidAnnotations and RoboGuice.
-  * Quick [http://mdbsoftwares.blogspot.com/2011/07/android-annotations.html reference] to `AndroidAnnotations`.
+  * [http://mdbsoftwares.blogspot.com/2011/07/android-annotations.html Article] describing `AndroidAnnotations`.
