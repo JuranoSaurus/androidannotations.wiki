@@ -11,3 +11,4 @@
   * A French [http://www.androhit.mobi/developpement/10292_androidannotations-loutil-dedie-aux-developpeurs-faineants quick note] about `AndroidAnnotations`.
   * Quick [http://ttlnews.blogspot.com/2011/08/using-dependency-injection-and.html reference] to AndroidAnnotations and RoboGuice.
   * [http://mdbsoftwares.blogspot.com/2011/07/android-annotations.html Article] describing `AndroidAnnotations`.
+  * The author of ActiveAndroid [http://tracker.activeandroid.com/boards/2/topics/307 suggest] to someone that he should use AndroidAnnotations.
