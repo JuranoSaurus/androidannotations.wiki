@@ -1,7 +1,7 @@
   * [ReleaseNotes Release Notes]
   * [FAQ FAQ]
   * [GettingStarted Get Started]
-    * [Download Download] the jar
+    * [Download Download] the jars
     * [Configuring Configure] your project
     * [FirstActivity Annotate] your first activity
   * Documentation
