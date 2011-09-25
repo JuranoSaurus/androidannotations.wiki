@@ -10,3 +10,4 @@
   * A [http://www.jug-montpellier.org/attachment/4/Pr-sentationAndroid-JUGMontpellier-2011.pdf French presentation] at a JUG, with a few slides on `AndroidAnnotations` (slides 69-72)
   * Alfred Manser [http://www.simpligility.com/2011/07/android-open-source-development-tools-at-oscon-2011/ has talked] about `AndroidAnnotations` at the Open Source Android convention ([http://www.simpligility.com/wp-content/uploads/2011/07/oscon2011-android-os-tools_short.pdf slides], page 15)
   * A French [http://www.androhit.mobi/developpement/10292_androidannotations-loutil-dedie-aux-developpeurs-faineants quick note] about `AndroidAnnotations`.
+ * Quick [http://ttlnews.blogspot.com/2011/08/using-dependency-injection-and.html reference] to AndroidAnnotations and RoboGuice.
