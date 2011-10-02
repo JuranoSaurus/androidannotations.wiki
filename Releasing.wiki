@@ -78,32 +78,32 @@ mvn deploy:deploy-file -Dfile=/home/pyricau/.m2/repository/com/sun/codemodel/cod
 
 
 = Releasing a bugfix version =
-
+  * Create a hotfix branch from master
+{{{
+git flow hotfix start <previous-release>
+}}}
   * Make the required changes
   * Run `mvn license:check` to check the license headers
-  * Commit the needed changes on master, and write down the hashes of the related commits
-  * Create a hotfix branch from the release tag
-{{{
-git checkout -b hotfix-2.1 androidannotations-2.1
-}}}
-_If the branch already exists, you can use `git checkout -b hotfix-2.1 origin/hotfix-2.1`_
-
-  * Cherry pick the bugfixes
-{{{
-git cherry-pick aa6f907ce61c08a0130f656e2400091bde1e6c6a
-}}}
-  * Update the version number
+  * Commit the needed changes
+  * If you want to deploy a hotfix snapshot, update the version number to be a hotfix snapshot version number
 {{{
 mvn versions:set -DnewVersion=2.1.1-SNAPSHOT -DgenerateBackupPoms=false
-git add .
-git commit -m "Updating hotfix version"
-}}}
-  * Push the branch
-{{{
-git push origin hotfix-2.1
 }}}
   * Create a new hotfix release 
 {{{
-mvn clean release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPSHOT -DreleaseVersion=<release-ver> -Dtag=androidannotations-<release-ver>
+mvn clean release:prepare --batch-mode -DdevelopmentVersion=<develop-version>-SNAPSHOT -DreleaseVersion=<hotfix-ver> -Dtag=androidannotations-<hotfix-ver>
 mvn release:perform
+}}}
+  * Merge hotfix back on master
+{{{
+git flow hotfix finish <previous-release>
+}}}
+  * Merge the changes back on develop
+{{{
+git checkout develop
+git merge--no-ff hotfix/<hotfix-ver>
+}}}
+  * Push the whole thing
+{{{
+git push && git push --tags 
 }}}
