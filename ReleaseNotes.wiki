@@ -16,6 +16,7 @@ _A snapshot is available on the [http://repository.excilys.com/content/repositor
   * Issue 83: @Click & friends with multiple id parameters
   * Issue 95: `@HtmlRes` annotation to inject spanned html strings
   * Issue 107: abstract annotated activities generate abstract activities instead of final activities
+  * Issue 111: Convention over configuration can now do "camel case => snake case" conversion.
 
 = Latest release: 2.1.2 =
 
