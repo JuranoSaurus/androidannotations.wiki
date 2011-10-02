@@ -9,8 +9,10 @@ You should provide contributions by pushing changes on a clone of the git reposi
 == Steps ==
 
   * Go [http://code.google.com/p/androidannotations/source/clones here] and click on *Create a clone*
-  * Create a local clone of your remote clone of `AndroidAnnotations`, commit some code, and push it on your remote clone.
-  * Create a [http://code.google.com/p/androidannotations/issues/entry new issue] or contribute to an [http://code.google.com/p/androidannotations/issues/list existing one], letting us know the commit hashes or the branch that should be integrated back in `AndroidAnnotations`.
+  * Create a local clone of your remote clone of `AndroidAnnotations`, create a branch based on develop branch, commit some code on this branch, and push it on your remote clone.
+  * Create a [http://code.google.com/p/androidannotations/issues/entry new issue] or contribute to an [http://code.google.com/p/androidannotations/issues/list existing one], letting us know the branch that should be integrated back in `AndroidAnnotations`. This is the equivalent of a GitHub Pull Request.
+  * You can use [http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/ Git-flow] for these things.
+
 
 == Checklist for contributed code ==
 
