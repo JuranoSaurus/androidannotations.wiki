@@ -18,6 +18,7 @@ _A snapshot is available on the [http://repository.excilys.com/content/repositor
   * Issue 107: abstract annotated activities generate abstract activities instead of final activities
   * Issue 111: Convention over configuration can now do "camel case => snake case" conversion.
   * Issue 109: Support for injection of Clipboard Manager with @SystemService
+  * Issue 112: Adding Null checkers for view injection & binding
 
 = Latest release: 2.1.2 =
 
