@@ -1,6 +1,6 @@
 #summary They speak about AndroidAnnotations
 
-  * **Matthias Kaeppler** from **Qype** [http://uk.droidcon.com/programme/day-2#kaeppler-development talked about AndroidAnnotations] at DroidCon London 2011.
+  * *Matthias Kaeppler* from *Qype* [http://uk.droidcon.com/programme/day-2#kaeppler-development talked about AndroidAnnotations] at DroidCon London 2011.
   * [http://blog.springsource.com/2011/08/26/clean-code-with-android/ Clean Code in Android Applications] on `SpringSource` blog
   * [http://stackoverflow.com/questions/4078479/what-android-3rd-party-libraries-are-there/4078596#4078596 What Android 3rd-party libraries are there?]  on `StackOverflow`
   * A Russian [http://habrahabr.ru/blogs/android_development/123966 blog article], introducing `AndroidAnnotations`.
