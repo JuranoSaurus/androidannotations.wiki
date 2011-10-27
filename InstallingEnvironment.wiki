@@ -4,7 +4,7 @@
 
 Developing an AnnotationProcessor is not something very common, but hopefully we went through many different bugs and solved them. We now have a quite stable and clean dev environment, so you should be able to contribute to AndroidAnnotations by following simple steps.
 
-= Installing the environment +
+= Installing the environment =
 
   * Install [http://maven.apache.org/download.html Maven]
   * Install [http://www.eclipse.org/indigo/ Eclipse Indigo]
