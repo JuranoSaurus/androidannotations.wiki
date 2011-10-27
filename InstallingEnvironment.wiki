@@ -6,8 +6,16 @@ Developing an AnnotationProcessor is not something very common, but hopefully we
 
 = Installing the environment =
 
+  * Install [http://git-scm.com/ Git]
   * Install [http://maven.apache.org/download.html Maven]
   * Install [http://www.eclipse.org/indigo/ Eclipse Indigo]
   * Install the [http://developer.android.com/sdk/installing.html latest version] of the *Android SDK* and the *Android Eclipse Plugin* (ADT)
   * In Eclipse, go to Help > Install New Software, in Work with select *Indigo*, and tick *Collaboration >     m2e - Maven Integration for Eclipse*, click *Next*, accept and *Finish*. Restart Eclipse.
  * In Eclipse, go to Help > Eclipse Marketplace, search for _m2e-android_ and install *Android Configurator for M2E*
+
+= Getting the sources =
+
+  * Go [http://code.google.com/p/androidannotations/source/clones here] and click on *Create a clone*
+  * Follow the instructions on your clone page to checkout a local clone of the AndroidAnnotations project.
+ 
+If you already have the rights to commit on AndroidAnnotations, you don't need to create a clone, you can use the [http://code.google.com/p/androidannotations/source/checkout main repository].
