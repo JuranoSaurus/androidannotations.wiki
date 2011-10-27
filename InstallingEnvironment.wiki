@@ -32,3 +32,5 @@ git checkout develop
   * Go to *Run > Run Configurations...* and double click on *Eclipse Application*, and click Run. Note : I encountered a problem with running Eclipse on a 32bits JVM [http://ysasaki600.wordpress.com/2009/09/19/week2-tutorial-for-eclipse-wtp/ with a 64bits Mac], which was simply solved by adding *-D32* to the VM arguments of the run configuration.
   * This new eclipse is launched on a new workspace.
   * Go to File > Import > Maven >Existing Maven Projects, open the *AndroidAnnotations* folder and import the *functional-test-1-5* (functional-test-1-5/pom.xml) and the *rest-api-test-1-5* projects (rest-api-test-1-5/pom.xml).
+  * The generated classes are not there yet, so do a Project > Clean to let AndroidAnnotations generate them.
+  * If you still have compilation errors on a project, claiming that the generated classes are missing, open the project  properties > Java compiler > Annotation Processing  and change the name of the Generated source directory. Click Apply, then change it back to *.apt_generated* and apply again. You should be good to go, if not, then let us know ;-) .
