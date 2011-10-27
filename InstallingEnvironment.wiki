@@ -26,7 +26,8 @@ git checkout develop
 = Importing in Eclipse =
 
   * Go to File > Import > General > Existing Projects into Workspace, and import the *androidannotations-dependencies* project.
- * Go to File > Import > Maven >Existing Maven Projects, open the *AndroidAnnotations* folder and import the androidannotations-parent (/pom.xml) and the androidannotations projects (androidannotations/pom.xml). Do not import the other projects (functional-test-1-5 rest-api-test-1-5).
+ * Go to File > Import > Maven >Existing Maven Projects, open the *AndroidAnnotations* folder and import all the projects (all the pom.xml filles).
+ * Please note that you won't need the functional-test-1-5 and the rest-api-test-1-5 projects in this eclipse workspace, so you can remove them immediately after importing. However, we need to import them to benefit from the automatic discovery and installation of m2e plugin (namely, the connectors for the maven-android-plugin and the maven-jar-plugin).
 
   * Go to *Run > Run Configurations...* and double click on *Eclipse Application*, and click Run. Note : I encountered a problem with running Eclipse on a 32bits JVM [http://ysasaki600.wordpress.com/2009/09/19/week2-tutorial-for-eclipse-wtp/ with a 64bits Mac], which was simply solved by adding *-D32* to the VM arguments of the run configuration.
   * This new eclipse is launched on a new workspace.
