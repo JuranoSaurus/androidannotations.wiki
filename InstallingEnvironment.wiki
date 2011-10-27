@@ -1,0 +1,13 @@
+#summary Installing the environment
+
+= Introduction =
+
+Developing an AnnotationProcessor is not something very common, but hopefully we went through many different bugs and solved them. We now have a quite stable and clean dev environment, so you should be able to contribute to AndroidAnnotations by following simple steps.
+
+
+* Install [http://www.eclipse.org/indigo/ Eclipse Indigo]
+* Install the [http://developer.android.com/sdk/installing.html latest version] of the *Android SDK* and the *Android Eclipse Plugin* (ADT)
+
+* Install Maven
+
+http://rgladwell.github.com/m2e-android/
