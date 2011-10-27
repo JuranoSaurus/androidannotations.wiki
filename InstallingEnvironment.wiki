@@ -28,5 +28,5 @@ git checkout develop
   * Go to File > Import > General > Existing Projects into Workspace, and import the *androidannotations-dependencies* project.
  * Go to File > Import > Maven >Existing Maven Projects, open the *AndroidAnnotations* folder and import the *androidannotations-parent* (/pom.xml) and the *androidannotations* projects (androidannotations/pom.xml). *Do not import the other projects* (functional-test-1-5 rest-api-test-1-5).
 
-  * Go to *Run > Run Configurations...* and double click on *Eclipse Application*, and click Run. Note : I encountered a problem with running Eclipse on a 32bits JVM with a 64bits Mac, which was simply solved by adding *-d32* to the arguments of the run configuration.
+  * Go to *Run > Run Configurations...* and double click on *Eclipse Application*, and click Run. Note : I encountered a problem with running Eclipse on a 32bits JVM with a 64bits Mac, which was simply solved by adding *-d32* to the VM arguments of the run configuration.
   * 
