@@ -34,3 +34,8 @@ git checkout develop
   * Go to File > Import > Maven >Existing Maven Projects, open the *AndroidAnnotations* folder and import the *functional-test-1-5* (functional-test-1-5/pom.xml) and the *rest-api-test-1-5* projects (rest-api-test-1-5/pom.xml).
   * The generated classes are not there yet, so do a Project > Clean to let AndroidAnnotations generate them.
   * If you still have compilation errors on a project, claiming that the generated classes are missing, open the project  properties > Java compiler > Annotation Processing  and change the name of the Generated source directory. Click Apply, then change it back to *.apt_generated* and apply again. You should be good to go, if not, then let us know ;-) .
+
+= Running the functional tests =
+
+* Select the *functional-test-1-5* then click on Run > Run Configurations... and double click on JUnit. Change the test runner to JUnit4. In the bottom part, select the Eclipse JUnit Runner.
+* Go to Classpath and click Advanced on the right. Select Add Folders, and select functional-test-1-5 > target > android-classes.
