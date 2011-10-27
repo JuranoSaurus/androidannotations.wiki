@@ -17,5 +17,13 @@ Developing an AnnotationProcessor is not something very common, but hopefully we
 
   * Go [http://code.google.com/p/androidannotations/source/clones here] and click on *Create a clone*
   * Follow the instructions on your clone page to checkout a local clone of the AndroidAnnotations project.
- 
-If you already have the rights to commit on AndroidAnnotations, you don't need to create a clone, you can use the [http://code.google.com/p/androidannotations/source/checkout main repository].
+  * If you already have the rights to commit on AndroidAnnotations, you don't need to create a clone, you can use the [http://code.google.com/p/androidannotations/source/checkout main repository].
+  * Checkout the develop branch
+ {{{
+git checkout develop
+}}}
+
+= Importing in Eclipse =
+
+  * Go to File > Import > General > Existing Projects into Workspace, and import the *androidannotations-dependencies* project.
+ * Go to File > Import > Maven >Existing Maven Projects, open the *AndroidAnnotations* folder and import the *androidannotations-parent* (/pom.xml) and the *androidannotations* projects (androidannotations/pom.xml). *Do not import the other projects* (functional-test-1-5 rest-api-test-1-5).
