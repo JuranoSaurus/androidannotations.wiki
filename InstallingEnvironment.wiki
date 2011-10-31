@@ -39,3 +39,9 @@ git checkout develop
 
 * Select the *functional-test-1-5* then click on Run > Run Configurations... and double click on JUnit. Change the test runner to JUnit4. In the bottom part, select the Eclipse JUnit Runner.
 * Go to Classpath and click Advanced on the right. Select Add Folders, and select functional-test-1-5 > target > android-classes. Also add the folder functional-test-1-5 > bin > classes
+
+
+TODO :
+
+  * Add src/main/eclipse to sources, and add eclipse core runtime plugin dependency to build path
+  * Restart 2nd Eclipse to see changes
