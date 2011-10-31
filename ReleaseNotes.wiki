@@ -22,6 +22,7 @@ _A snapshot is available on the [http://repository.excilys.com/content/repositor
   * Issue 112: Adding Null checkers for view injection & binding
   * Issue 41: Setting the dev project as an eclipse plugin, to ease development (hotreplace & debug)
   * Issue 113 & issue 63: @EViewGroup (equivalent of @EActivity for ViewGroups)
+  * Issue 118 : Pref are sometimes not generated / injected
 
 = Latest release: 2.1.2 =
 
