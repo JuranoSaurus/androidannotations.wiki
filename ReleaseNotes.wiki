@@ -13,8 +13,8 @@ _A snapshot is available on the [http://repository.excilys.com/content/repositor
   * Issue 93: *View binding & `@AfterViews` should be executed every time setContentView is called*
   * Issue 94: *Deploy `AndroidAnnotations` to Maven Central*
   * Issue 102: *Rename pref.field().get(default) to getOr(default)*
+  * Issue 83: *@Click & friends with multiple id parameters*
   * Issue 55: Rest API using Spring Android.
-  * Issue 83: @Click & friends with multiple id parameters
   * Issue 95: `@HtmlRes` & @FromHtml annotations to inject spanned html strings
   * Issue 107: abstract annotated activities generate abstract activities instead of final activities
   * Issue 111: Convention over configuration can now do "camel case => snake case" conversion.
