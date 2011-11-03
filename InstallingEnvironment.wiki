@@ -29,6 +29,8 @@ git checkout develop
  * Go to File > Import > Maven >Existing Maven Projects, open the *AndroidAnnotations* folder and import all the projects (all the pom.xml filles).
  * Please note that you won't need the functional-test-1-5 and the rest-api-test-1-5 projects in this eclipse workspace, so you can remove them immediately after importing. However, we need to import them to benefit from the automatic discovery and installation of m2e plugin (namely, the connectors for the maven-android-plugin and the maven-jar-plugin).
 
+  * In project androidannotations, open Add src/main, right click on *eclipse* and select *Build Path* > *Use as source folder*. Then open the build path configuration and add the eclipse core runtime plugin dependency to the build path.
+
   * Go to *Run > Run Configurations...* and double click on *Eclipse Application*, and click Run. Note : I encountered a problem with running Eclipse on a 32bits JVM [http://ysasaki600.wordpress.com/2009/09/19/week2-tutorial-for-eclipse-wtp/ with a 64bits Mac], which was simply solved by adding *-D32* to the VM arguments of the run configuration.
   * This new eclipse is launched on a new workspace.
   * Go to File > Import > Maven >Existing Maven Projects, open the *AndroidAnnotations* folder and import the *functional-test-1-5* (functional-test-1-5/pom.xml) and the *rest-api-test-1-5* projects (rest-api-test-1-5/pom.xml).
@@ -40,8 +42,8 @@ git checkout develop
 * Select the *functional-test-1-5* then click on Run > Run Configurations... and double click on JUnit. Change the test runner to JUnit4. In the bottom part, select the Eclipse JUnit Runner.
 * Go to Classpath and click Advanced on the right. Select Add Folders, and select functional-test-1-5 > target > android-classes. Also add the folder functional-test-1-5 > bin > classes
 
+Notes :
 
-TODO :
-
-  * Add src/main/eclipse to sources, and add eclipse core runtime plugin dependency to build path
-  * Restart 2nd Eclipse to see changes
+  * To start the tests, just run the previously created Run Configuration
+  * You can start the "Eclipse application" in debug mode, and put breakpoints in your code. You will also benefit from hot replace of code (only inside methods)
+  * To see your changes in the code, you have to restart the 2nd eclipse. We didn't find any better solution, but tell us if you do!
