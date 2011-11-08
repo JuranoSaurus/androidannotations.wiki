@@ -20,6 +20,8 @@
 
   * [#Nothing_gets_generated Nothing gets generated]
 
+  * [#Can_I_use_Netbeans? Can I use Netbeans?]
+
 = General Answers =
 
 == Does `AndroidAnnotations` have any perf impact? ==
