@@ -64,6 +64,8 @@ Merge the branch on your local develop
 git merge origin/xxxbranch
 }}}
 
+=== Check and push ===
+
 Check and test the code changes, verify that AndroidAnnotations still builds :
 
 {{{
@@ -97,4 +99,3 @@ Remove the remote branch
 {{{
 git push origin :xxxbranch
 }}}
-
