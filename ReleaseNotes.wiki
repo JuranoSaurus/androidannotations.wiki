@@ -14,6 +14,7 @@ _A snapshot is available on the [https://oss.sonatype.org/content/repositories/s
   * Issue 94: *Deploy `AndroidAnnotations` to Maven Central*
   * Issue 102: *Rename pref.field().get(default) to getOr(default)*
   * Issue 83: *@Click & friends with multiple id parameters*
+  * Issue 125: *Dropped support for Eclipse 3.4.X*
   * Issue 55: Rest API using Spring Android.
   * Issue 95: `@HtmlRes` & @FromHtml annotations to inject spanned html strings
   * Issue 107: abstract annotated activities generate abstract activities instead of final activities
