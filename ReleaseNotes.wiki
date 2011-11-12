@@ -18,7 +18,7 @@ _A snapshot is available on the [https://oss.sonatype.org/content/repositories/s
   * Issue 95: `@HtmlRes` & @FromHtml annotations to inject spanned html strings
   * Issue 107: abstract annotated activities generate abstract activities instead of final activities
   * Issue 111: Convention over configuration can now do "camel case => snake case" conversion.
-  * Issue 109: Support for injection of Clipboard Manager with @SystemService
+  * Issue 109: Support for injection of ClipboardManager with @SystemService
   * Issue 112: Adding Null checkers for view injection & binding
   * Issue 41: Setting the dev project as an eclipse plugin, to ease development (hotreplace & debug)
   * Issue 117 & Issue 116 : More doc on how to develop AndroidAnnotations, and being able to run functional tests from eclipse
