@@ -26,7 +26,7 @@ _A snapshot is available on the [https://oss.sonatype.org/content/repositories/s
   * Issue 113 & issue 63: @EViewGroup (equivalent of @EActivity for ViewGroups)
   * Issue 118 : Pref are sometimes not generated / injected
   * Issue 123 : long not supported in prefs
-  * Issue 126 : Support for TelephonyManager in @SystemService
+  * Issue 126 & 128 : Support for 10 new kind of Android Managers in @SystemService
 
 = Latest release: 2.1.2 =
 
