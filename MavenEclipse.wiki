@@ -20,7 +20,7 @@ You will need the following repository in your Maven project:
 	</repository>
 </repositories>
 }}}
-_If you want to use snapshots, you should configure your project with the snapshot repository instead:_ http://repository.excilys.com/content/repositories/snapshots/
+_If you want to use snapshots, you should configure your project with the snapshot repository instead:_ https://oss.sonatype.org/content/repositories/snapshots
 
 As well as the following dependencies:
 

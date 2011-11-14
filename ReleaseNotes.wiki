@@ -8,20 +8,24 @@ _Items in *bold* are not backward compatible._
 
 = Upcoming release: 2.2 =
 
-_A snapshot is available on the [http://repository.excilys.com/content/repositories/snapshots/ snapshot repository]._
+_A snapshot is available on the [https://oss.sonatype.org/content/repositories/snapshots snapshot repository]._
 
-  * Issue 93: *View binding & `@AfterViews` should be executed every time setContentView is called*
+  * Issue 93: *View binding & `@AfterViews` are executed every time setContentView is called*
   * Issue 94: *Deploy `AndroidAnnotations` to Maven Central*
   * Issue 102: *Rename pref.field().get(default) to getOr(default)*
+  * Issue 83: *@Click & friends with multiple id parameters*
+  * Issue 125: *Dropped support for Eclipse 3.4.X*
   * Issue 55: Rest API using Spring Android.
-  * Issue 83: @Click & friends with multiple id parameters
   * Issue 95: `@HtmlRes` & @FromHtml annotations to inject spanned html strings
   * Issue 107: abstract annotated activities generate abstract activities instead of final activities
   * Issue 111: Convention over configuration can now do "camel case => snake case" conversion.
-  * Issue 109: Support for injection of Clipboard Manager with @SystemService
   * Issue 112: Adding Null checkers for view injection & binding
   * Issue 41: Setting the dev project as an eclipse plugin, to ease development (hotreplace & debug)
+  * Issue 117 & Issue 116 : More doc on how to develop AndroidAnnotations, and being able to run functional tests from eclipse
   * Issue 113 & issue 63: @EViewGroup (equivalent of @EActivity for ViewGroups)
+  * Issue 118 : Pref are sometimes not generated / injected
+  * Issue 123 : long not supported in prefs
+  * Issue 109, Issue 126 & Issue 128 : Support for *11* new types of Android Managers injection with @SystemService
 
 = Latest release: 2.1.2 =
 

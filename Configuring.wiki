@@ -2,7 +2,9 @@
 
 Once you have [Download downloaded] `AndroidAnnotations`, you may add it to your projects.
 
-_If you use Maven in your Android project, please follow the [MavenEclipse Maven + Eclipse] instructions instead._
+_ Annotation processing is not well implemented on Eclipse *3.4.X*. Please use at least Eclipse *3.5*._
+
+_If you use *Maven* in your Android projects, please follow the [MavenEclipse Maven + Eclipse] instructions instead._
 
 = Configuring Eclipse =
 
