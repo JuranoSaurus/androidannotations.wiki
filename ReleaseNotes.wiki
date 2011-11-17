@@ -26,6 +26,7 @@ _A snapshot is available on the [https://oss.sonatype.org/content/repositories/s
   * Issue 118 : Pref are sometimes not generated / injected
   * Issue 123 : long not supported in prefs
   * Issue 109, Issue 126 & Issue 128 : Support for *11* new types of Android Managers injection with @SystemService
+  * Issue 104 : Support for @OptionsMenu and @OptionsItems
 
 = Latest release: 2.1.2 =
 
