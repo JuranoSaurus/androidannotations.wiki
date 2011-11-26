@@ -34,11 +34,11 @@ This page is addressed at `AndroidAnnotations` developers. It documents the step
   * To create a new release, simply enter the following commands, after replacing `<release-ver>` (e.g. *2.0*) and `<next-dev-ver>` (e.g *2.1*) with the good values. 
 {{{
 git flow release start <release-ver>
-mvn clean release:prepare --batch-mode -DdevelopmentVersion=<next-dev-ver>-SNAPSHOT -DreleaseVersion=<release-ver> -Dtag=androidannotations-<release-ver>
-# To cancel the release after prepare, you may use "mvn release:rollback".
+mvn clean release:prepare
 mvn release:perform
 git flow release finish <release-ver>
-git push && git push --tags 
+git tag -d <release-ver>
+git push --all
 }}}
 _We use [https://github.com/nvie/gitflow git-flow] when making releases, see [http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/ here] and [http://maven.40175.n5.nabble.com/gitflow-releases-with-maven-td4630842.html here] for details._
 
