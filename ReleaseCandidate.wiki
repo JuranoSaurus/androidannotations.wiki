@@ -128,7 +128,7 @@ The content of customViewGroup.xml could be this :
 </merge>
 }}}
 
-And you could then start using *CustomViewGroup_* in your other xml layout files.
+And you could then start using *CustomViewGroup`_`* in your other xml layout files.
 
 See Issue 113  &  issue 63.
 
