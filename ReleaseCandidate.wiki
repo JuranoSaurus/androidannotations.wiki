@@ -1,0 +1,45 @@
+#summary AndroidAnnotations 2.2 Release Candidate
+
+AndroidAnnotations 2.2 RC2 has been released to Maven Central. Please *test it*, and report *any bug*.
+
+= Main Changes since release 2.1 =
+
+ Issue 93 : View binding & @AfterViews are executed every time setContentView is called
+ Issue 94 : Deploy AndroidAnnotations to Maven Central
+ Issue 55 : Rest API using Spring Android.
+ Issue 95 : @HtmlRes & @FromHtml? annotations to inject spanned html strings
+ Issue 83 : @Click & friends with multiple id parameters
+ Issue 107 : abstract annotated activities generate abstract activities instead of final activities
+ Issue 111 : Convention over configuration can now do "camel case => snake case" conversion.
+ Issue 113  &  issue 63 : @EViewGroup (equivalent of @EActivity for ViewGroups?)
+ Issue 104 : Support for @OptionsMenu? and @OptionsItems?
+ Issue 127 : @NoTitle? and @Fullscreen on activities
+ Issue 87 : @Trace to trace methods and durations
+
+To a more complete list of changes, see the [ReleaseNotes release notes]
+
+= Know Issues =
+
+==Exception in @Rest when using @Get without value==
+
+If you use @Get and forget to set the value, AndroidAnnotations crashes instead of just having the clean compile error.
+
+See Issue 134.
+
+==Disable warning on @EActivity when the activity is abstract==
+
+AndroidAnnotations adds a warning to your activity when it's not registered in the AndroidManifest.xml, even if this activity is abstraact
+
+See Issue 137.
+
+==Provide setRestTemplate() implementation in @Rest==
+
+@Rest and @RestService is not really convenient to use when you need to provide a custom RestTemplate. This shouldn't be hard to implement thought..
+
+See Issue 135.
+
+==	Error: @EActivity can only be used on an element that extends android.app.Activity ==
+
+If you use an abstract enhanced activity and do a clean build, it fails and leaves the project in quite a bad state.
+
+See issue 133.
