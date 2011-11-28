@@ -1,11 +1,35 @@
 #summary AndroidAnnotations 2.2 Release Candidate
 
-AndroidAnnotations 2.2 RC2 has been released to Maven Central. Please *test it*, and report *any bug*.
+*AndroidAnnotations 2.2 RC2* has been released to Maven Central. Please *test it*, and report *any bug*.
 
-= Main Changes since release 2.1 =
+ = [http://repository.excilys.com/content/repositories/releases/com/googlecode/androidannotations/androidannotations/2.2-RC2/androidannotations-2.2-RC2.zip Download AndroidAnnotations 2.2-RC2] =
+
+= Main Changes since release 2.1.2 =
+
+== AndroidAnnotations is on Maven Central ==
+
+If you used Maven, you don't need to use our custom repository any more, because we now deploy our releases on Maven Central. So you only need this:
+
+{{{
+<dependencies>
+        <!-- [...] -->
+	<dependency>
+		<groupId>com.googlecode.androidannotations</groupId>
+		<artifactId>androidannotations</artifactId>
+		<version>2.2-RC2</version>
+		<scope>provided</scope>
+	</dependency>
+	<dependency>
+		<groupId>com.googlecode.androidannotations</groupId>
+		<artifactId>androidannotations</artifactId>
+		<classifier>api</classifier>
+		<version>2.2-RC2</version>
+	</dependency>
+</dependencies>
+}}}
+
 
  Issue 93 : View binding & @AfterViews are executed every time setContentView is called
- Issue 94 : Deploy AndroidAnnotations to Maven Central
  Issue 55 : Rest API using Spring Android.
  Issue 95 : @HtmlRes & @FromHtml? annotations to inject spanned html strings
  Issue 83 : @Click & friends with multiple id parameters
@@ -16,7 +40,7 @@ AndroidAnnotations 2.2 RC2 has been released to Maven Central. Please *test it*,
  Issue 127 : @NoTitle? and @Fullscreen on activities
  Issue 87 : @Trace to trace methods and durations
 
-To a more complete list of changes, see the [ReleaseNotes release notes]
+For a more complete list of changes, see the [ReleaseNotes release notes]
 
 = Know Issues =
 
