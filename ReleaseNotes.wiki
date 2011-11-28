@@ -12,7 +12,7 @@ _A snapshot will be available on the [https://oss.sonatype.org/content/repositor
 
 = Upcoming release: 2.2 =
 
-*A release candidate is available, [ReleaseCandidate androidannotations2.2-RC2].*
+*A release candidate is available, [ReleaseCandidate androidannotations-2.2-RC2].*
 
   * Issue 93: *View binding & `@AfterViews` are executed every time setContentView is called*
   * Issue 94: *Deploy `AndroidAnnotations` to Maven Central*
