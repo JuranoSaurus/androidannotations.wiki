@@ -30,7 +30,7 @@ If you used Maven, you don't need to use our custom repository any more, because
 
 See Issue 94.
 
-=+ Rest API available ==
+== Rest API available ==
 
 You can now easily create Rest client in your AndroidAnnotations projects!
 
