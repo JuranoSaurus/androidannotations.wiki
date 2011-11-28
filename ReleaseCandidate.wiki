@@ -134,14 +134,14 @@ See Issue 113  &  issue 63.
 
 == Other changes ==
 
- Issue 93 : View binding & @AfterViews are executed every time setContentView is called
- Issue 95 : @HtmlRes & @FromHtml? annotations to inject spanned html strings
- Issue 83 : @Click & friends with multiple id parameters
- Issue 107 : abstract annotated activities generate abstract activities instead of final activities
- Issue 111 : Convention over configuration can now do "camel case => snake case" conversion.
- Issue 104 : Support for @OptionsMenu? and @OptionsItems?
- Issue 127 : @NoTitle? and @Fullscreen on activities
- Issue 87 : @Trace to trace methods and durations
+   * Issue 93 : View binding & @AfterViews are executed every time setContentView is called
+   *  Issue 95 : @HtmlRes & @FromHtml? annotations to inject spanned html strings
+   * Issue 83 : @Click & friends with multiple id parameters
+   * Issue 107 : abstract annotated activities generate abstract activities instead of final activities
+   * Issue 111 : Convention over configuration can now do "camel case => snake case" conversion.
+   * Issue 104 : Support for @OptionsMenu? and @OptionsItems?
+   * Issue 127 : @NoTitle? and @Fullscreen on activities
+   * Issue 87 : @Trace to trace methods and durations
 
 For a more complete list of changes, see the [ReleaseNotes release notes]
 
