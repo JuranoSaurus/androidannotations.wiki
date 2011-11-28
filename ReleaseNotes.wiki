@@ -6,9 +6,13 @@ Releases are available as [Download standalone jars] or via [MavenEclipse Maven]
 
 _Items in *bold* are not backward compatible._
 
+= Next release: 2.3 =
+
+_A snapshot will be available on the [https://oss.sonatype.org/content/repositories/snapshots snapshot repository]._
+
 = Upcoming release: 2.2 =
 
-_A snapshot is available on the [https://oss.sonatype.org/content/repositories/snapshots snapshot repository]._
+*A release candidate is available, [ReleaseCandidate androidannotations2.2-RC2].*
 
   * Issue 93: *View binding & `@AfterViews` are executed every time setContentView is called*
   * Issue 94: *Deploy `AndroidAnnotations` to Maven Central*
