@@ -30,7 +30,7 @@ If you used Maven, you don't need to use our custom repository any more, because
 
 See Issue 94.
 
-= Rest API available =
+=+ Rest API available ==
 
 You can now easily create Rest client in your AndroidAnnotations projects!
 
@@ -130,12 +130,15 @@ The content of customViewGroup.xml could be this :
 
 And you could then start using *CustomViewGroup_* in your other xml layout files.
 
+See Issue 113  &  issue 63.
+
+== Other changes ==
+
  Issue 93 : View binding & @AfterViews are executed every time setContentView is called
  Issue 95 : @HtmlRes & @FromHtml? annotations to inject spanned html strings
  Issue 83 : @Click & friends with multiple id parameters
  Issue 107 : abstract annotated activities generate abstract activities instead of final activities
  Issue 111 : Convention over configuration can now do "camel case => snake case" conversion.
- Issue 113  &  issue 63 : @EViewGroup (equivalent of @EActivity for ViewGroups?)
  Issue 104 : Support for @OptionsMenu? and @OptionsItems?
  Issue 127 : @NoTitle? and @Fullscreen on activities
  Issue 87 : @Trace to trace methods and durations
