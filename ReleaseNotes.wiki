@@ -35,7 +35,7 @@ _A snapshot will be available on the [https://oss.sonatype.org/content/repositor
   * Issue 87: @Trace to trace methods and durations
   * Issue 134: Exception in @Rest when using @Get without value
   * Issue 137: Disable warning on @EActivity when the activity is abstract
-  * Issue 136:	New tests for @ItemClick Annotation
+  * Issue 136: New tests for @ItemClick Annotation
 
 = Latest release: 2.1.2 =
 
