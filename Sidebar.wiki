@@ -27,7 +27,6 @@
     * [Troubleshooting]
     * [RoboGuiceIntegration Integration with RoboGuice]
     * [FragmentActivity Using the Fragments API]
-
   * Examples
     * [http://code.google.com/p/androidannotations/source/browse/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/MyActivity.java MyActivity]
     * [http://code.google.com/p/androidannotations/source/browse/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/ActivityWithExtra.java ActivityWithExtra]
