@@ -1,0 +1,7 @@
+#summary Building AndroidAnnotations projects with Gradle
+
+Some people managed to build Android projects that use AndroidAnnotations with Gradle.
+
+Here is a [http://stackoverflow.com/questions/7343561/adapt-androidannotations-maven-settings-to-gradle Stack Overflow question] that gives some insights.
+
+We welcome any help to fill this documentation!
