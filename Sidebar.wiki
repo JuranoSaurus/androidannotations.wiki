@@ -5,12 +5,16 @@
     * [Configuring Configure] your project
     * [FirstActivity Annotate] your first activity
   * Documentation
+    * [HowItWorks How it works]
     * Build Tools
       * [ProGuard Using ProGuard]
       * [MavenEclipse Maven + Eclipse]
       * [Ant Ant]
       * [Gradle Gradle]
-    * [HowItWorks How it works]
+    * IDE
+      * [Configuring Eclipse]
+      * [IntelliJIDEA IntelliJ IDEA]
+      * [Netbeans Netbeans]
     * [LayoutAndViews Layout and Views]
     * [HandlingEvents Handling events]
     * [Resources Resources]
