@@ -20,6 +20,8 @@
 
   * [#Nothing_gets_generated Nothing gets generated]
 
+  * [#Can_I_use_in_a_Scala_Android_Project? Can I use AndroidAnnotations in a Scala Android Project?]
+
 = General Answers =
 
 == Does `AndroidAnnotations` have any perf impact? ==
