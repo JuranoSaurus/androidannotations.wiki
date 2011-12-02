@@ -81,3 +81,9 @@ Be careful that you have used the good jar for annotation processing: androidann
 See issue 89 for details. If that doesn't solve your issue, please [http://code.google.com/p/androidannotations/issues/list create an issue].
 
 ↑[#Questions Back to top]
+
+== Can I use AndroidAnnotations in a Scala Android Project?==
+
+AndroidAnnotations is a Java annotation processor, and Scala does not seem  doesn't seem to support the Java annotation processing tool. However, AndroidAnnotations may still be used in the Java source code in a Scala mixed-source project. See this [http://stackoverflow.com/questions/7454018/using-androidannotations-with-scala-and-gradle Stack Overflow question] for more details.
+
+↑[#Questions Back to top]
