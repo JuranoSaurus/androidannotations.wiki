@@ -5,6 +5,11 @@
     * [Configuring Configure] your project
     * [FirstActivity Annotate] your first activity
   * Documentation
+    * Build Tools
+      * [ProGuard Using ProGuard]
+      * [MavenEclipse Maven + Eclipse]
+      * [Ant Ant]
+      * [Gradle Gradle]
     * [HowItWorks How it works]
     * [LayoutAndViews Layout and Views]
     * [HandlingEvents Handling events]
@@ -18,9 +23,7 @@
     * [Troubleshooting]
     * [RoboGuiceIntegration Integration with RoboGuice]
     * [FragmentActivity Using the Fragments API]
-    * Build
-      * [ProGuard Using ProGuard]
-      * [MavenEclipse Maven + Eclipse]
+
   * Examples
     * [http://code.google.com/p/androidannotations/source/browse/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/MyActivity.java MyActivity]
     * [http://code.google.com/p/androidannotations/source/browse/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/ActivityWithExtra.java ActivityWithExtra]
