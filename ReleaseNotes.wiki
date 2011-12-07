@@ -37,7 +37,7 @@ _A snapshot will be available on the [https://oss.sonatype.org/content/repositor
   * Issue 137: Disable warning on @EActivity when the activity is abstract
   * Issue 136: New tests for @ItemClick Annotation
   * Issue 133: @EActivity on abstract classes generated errors when doing a clean build
- * Issue 135: Support for "setRestTemplate()" in @Rest
+  * Issue 135: Support for "setRestTemplate()" in @Rest
 
 = Latest release: 2.1.2 =
 
