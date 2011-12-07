@@ -1,6 +1,6 @@
 <table><tbody><tr>
 <td>
-<a href="http://code.google.com/p/androidannotations/wiki/GettingStarted"><img src="http://androidannotations.googlecode.com/git/logo.png" /></a>
+<a href="http://code.google.com/p/androidannotations/wiki/GettingStarted"><img src="http://wiki.androidannotations.googlecode.com/git/logo.png" /></a>
 </td>
 <td>
 <font size="6"><strong>Is your Android code:</strong></font>
