@@ -38,6 +38,7 @@ _A snapshot will be available on the [https://oss.sonatype.org/content/repositor
   * Issue 136: New tests for @ItemClick Annotation
   * Issue 133: @EActivity on abstract classes generated errors when doing a clean build
   * Issue 135: Support for "setRestTemplate()" in @Rest
+  * Issue 138: onCreate() visibility adapted in abstract activities
 
 = Latest release: 2.1.2 =
 
