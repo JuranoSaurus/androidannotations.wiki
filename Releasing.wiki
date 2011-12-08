@@ -47,7 +47,7 @@ git branch -d release/<release-ver>
 git push origin :release/<release-ver>
 }}}
 
-Then you need to close and release the staging repository on Sonatype OSS. Once done, it will be synced to Maven Central a few hours later.
+Then you need to close and release the staging repository on [https://oss.sonatype.org/index.html Sonatype Nexus OSS]. Once done, it will be synced to Maven Central a few hours later.
 
 = After releasing =
 
