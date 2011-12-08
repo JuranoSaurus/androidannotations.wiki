@@ -29,18 +29,6 @@ As well as the following dependencies:
 </dependencies>
 }}}
 
-_If you want to use snapshots, you should configure your project with the snapshot repository:_ 
-
-{{{
-<repositories>
-	<repository>
-		<id>snapshots-repository</id>
-		<name>Sonatype oss snapshot repo</name>
-		<url>https://oss.sonatype.org/content/repositories/snapshots</url>
-	</repository>
-</repositories>
-}}}
-
 Make sure your project is built with Java 1.6:
 
 {{{
@@ -89,7 +77,21 @@ org.eclipse.jdt.apt.genSrcDir=.apt_generated
 org.eclipse.jdt.apt.reconcileEnabled=true
 }}}
 
-= When using a central company repository =
+= Snapshots =
+
+_If you want to use snapshot versions of AndroidAnnotations, you should configure your project with the snapshot repository:_ 
+
+{{{
+<repositories>
+	<repository>
+		<id>snapshots-repository</id>
+		<name>Sonatype oss snapshot repo</name>
+		<url>https://oss.sonatype.org/content/repositories/snapshots</url>
+	</repository>
+</repositories>
+}}}
+
+== When using a central company repository ==
 
 Some companies use a central nexus repository that works as a cache, so that all artifacts are download from this repository to accelerate artifact download. Usually, you will find the following configuration in settings.xml :
 
@@ -115,7 +117,7 @@ If you don't have access to the configuration of this repository to add `Android
                        <id>internal-repo</id>
                        <name>Maven 2 Repository</name>
                        <url>http://maven.mycompany.com/content/groups/mycompany</url>
-                       <mirrorOf>*,!androidannotations-releases</mirrorOf>
+                       <mirrorOf>*,!snapshots-repository</mirrorOf>
                </mirror>
        </mirrors>
        <profiles>
@@ -126,13 +128,13 @@ If you don't have access to the configuration of this repository to add `Android
                        </activation>
                        <repositories>
 				<repository>
-					<id>androidannotations-releases</id>
-					<name>androidannotations Maven2 repository</name>
-					<url>http://repository.excilys.com/content/repositories/releases/</url>
+					<id>snapshots-repository</id>
+					<name>Sonatype oss snapshot repo</name>
+					<url>https://oss.sonatype.org/content/repositories/snapshots</url>
 				</repository>
                        </repositories>
                </profile>
        </profiles>
 </settings>
 }}}
-The key setting here is *`<mirrorOf>*,!androidannotations-releases</mirrorOf>`*, it says : "download everything from the central repository, except artifacts comming from the `AndroidAnnotations` repository".
+The key setting here is *`<mirrorOf>*,!snapshots-repository</mirrorOf>`*, it says : "download everything from the central repository, except artifacts coming from the `AndroidAnnotations` repository".
