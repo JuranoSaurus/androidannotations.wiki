@@ -13,7 +13,7 @@
 </font>
 </td>
 <td>
-<wiki:gadget url="http://wiki.androidannotations.googlecode.com/git/gadget/plusone.xml" width="150" height="100" border="0"/>
+<wiki:gadget url="http://wiki.androidannotations.googlecode.com/git/gadget/plusone.xml" width="200" height="150" border="0"/>
 </td>
 </tr>
 <tr>
@@ -21,18 +21,6 @@
 </tr>
 </tbody></table>
 "_The ratio of time spent reading `[`code] versus writing is well over 10 to 1 [...] `[`therefore] making it easy to read makes it easier to write._" - *Robert C. Martin*
-
-<table border="1" width="100%">
-<tr>
- <td>a</td>
- <td rowspan="2">b</td>
- <td>c</td>
-</tr>
-<tr>
- <td>c</td>
- <td>e</td>
-</tr>
-</table>
 
 We provide those good things for *less than 50kb*, without any [FAQ#Does_AndroidAnnotations_have_any_perf_impact? perf impact]! Any question? Please ask them on the dedicated [http://groups.google.com/group/androidannotations mailing list].
 ==[ReleaseNotes#Latest_release:_2.2 AndroidAnnotations 2.2] is out!==
