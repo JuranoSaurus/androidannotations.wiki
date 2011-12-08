@@ -39,9 +39,9 @@ git checkout -b release/<release-ver>
 mvn clean release:prepare -DdevelopmentVersion=<next-ver> -DreleaseVersion=<release-ver> -Dtag=androidannotations-<release-ver>
 mvn release:perform
 git checkout master
-git merge androidannotations-<release-ver>
+git merge --no-ff androidannotations-<release-ver>
 git checkout develop
-git merge release/<release-ver>
+git merge --no-ff release/<release-ver>
 git push origin master develop
 git branch -d release/<release-ver>
 git push origin :release/<release-ver>
