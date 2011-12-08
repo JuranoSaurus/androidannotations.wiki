@@ -1,8 +1,8 @@
 <table><tbody><tr>
-<td colspan="2">
+<td rowspan="2">
 <a href="http://code.google.com/p/androidannotations/wiki/GettingStarted"><img src="http://wiki.androidannotations.googlecode.com/git/logo.png" /></a>
 </td>
-<td colspan="2">
+<td rowspan="2">
 <font size="6"><strong>Is your Android code:</strong></font>
 <font size="5">
 <ul>
