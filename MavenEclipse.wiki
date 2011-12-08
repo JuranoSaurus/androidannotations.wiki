@@ -9,19 +9,6 @@ Follow the [http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integra
 = POM configuration =
 The *pom.xml* configuration is quite straightforward.
 
-You will need the following repository in your Maven project:
-
-{{{
-<repositories>
-	<repository>
-		<id>releases-repository</id>
-		<name>androidannotations Maven2 repository</name>
-		<url>http://repository.excilys.com/content/repositories/releases/</url>
-	</repository>
-</repositories>
-}}}
-_If you want to use snapshots, you should configure your project with the snapshot repository instead:_ https://oss.sonatype.org/content/repositories/snapshots
-
 As well as the following dependencies:
 
 {{{
@@ -30,16 +17,28 @@ As well as the following dependencies:
 	<dependency>
 		<groupId>com.googlecode.androidannotations</groupId>
 		<artifactId>androidannotations</artifactId>
-		<version>2.1.2</version>
+		<version>2.2</version>
 		<scope>provided</scope>
 	</dependency>
 	<dependency>
 		<groupId>com.googlecode.androidannotations</groupId>
 		<artifactId>androidannotations</artifactId>
 		<classifier>api</classifier>
-		<version>2.1.2</version>
+		<version>2.2</version>
 	</dependency>
 </dependencies>
+}}}
+
+_If you want to use snapshots, you should configure your project with the snapshot repository:_ 
+
+{{{
+<repositories>
+	<repository>
+		<id>snapshots-repository</id>
+		<name>Sonatype oss snapshot repo</name>
+		<url>https://oss.sonatype.org/content/repositories/snapshots</url>
+	</repository>
+</repositories>
 }}}
 
 Make sure your project is built with Java 1.6:
@@ -67,7 +66,7 @@ The steps are quite simple though:
 
   * Right-click your project, choose *Properties*
   * Go to *Java Compiler - Annotation Processing* and choose *Enable annotation processing*
-  * Go to *Java Compiler - Annotation Processing - Factory Path*, click on *Add Variable*, select on *M2_REPO* and click on *Extend...* and select the following JAR : *com/googlecode/androidannotations/androidannotations/2.1.2/androidannotations-2.1.2.jar*
+  * Go to *Java Compiler - Annotation Processing - Factory Path*, click on *Add Variable*, select on *M2_REPO* and click on *Extend...* and select the following JAR : *com/googlecode/androidannotations/androidannotations/2.2/androidannotations-2.2.jar*
   * Confirm the workspace rebuild
 
 Done!
@@ -78,7 +77,7 @@ The previous manual configuration can also be created by adding the following fi
 {{{
 <factorypath>
     <factorypathentry kind="PLUGIN" id="org.eclipse.jst.ws.annotations.core" enabled="true" runInBatchMode="false"/>
-    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations/2.1.2/androidannotations-2.1.2.jar" enabled="true" runInBatchMode="false"/>
+    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations/2.2/androidannotations-2.2.jar" enabled="true" runInBatchMode="false"/>
 </factorypath>
 }}}
 
