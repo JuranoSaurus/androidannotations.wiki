@@ -22,8 +22,6 @@
 </tbody></table>
 "_The ratio of time spent reading `[`code] versus writing is well over 10 to 1 [...] `[`therefore] making it easy to read makes it easier to write._" - *Robert C. Martin*
 
-<wiki:gadget url="http://wiki.androidannotations.googlecode.com/git/gadget/plusone.xml" width="400" height="400" border="0"/>
-
 We provide those good things for *less than 50kb*, without any [FAQ#Does_AndroidAnnotations_have_any_perf_impact? perf impact]! Any question? Please ask them on the dedicated [http://groups.google.com/group/androidannotations mailing list].
 ==[ReleaseNotes#Latest_release:_2.2 AndroidAnnotations 2.2] is out!==
 {{{
