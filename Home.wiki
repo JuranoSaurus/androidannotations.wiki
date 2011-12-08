@@ -1,4 +1,4 @@
-<table><tbody><tr>
+<table  width="100%"><tbody><tr>
 <td rowspan="2">
 <a href="http://code.google.com/p/androidannotations/wiki/GettingStarted"><img src="http://wiki.androidannotations.googlecode.com/git/logo.png" /></a>
 </td>
