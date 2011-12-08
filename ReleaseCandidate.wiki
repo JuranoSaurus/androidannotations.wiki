@@ -1,5 +1,7 @@
 #summary AndroidAnnotations 2.2 Release Candidate
 
+* This page is deprecated, the 2.2 is out*
+
 *AndroidAnnotations 2.2 RC2* has been released to Maven Central. Please *test it*, and report *any bug*.
 
  = [http://search.maven.org/remotecontent?filepath=com/googlecode/androidannotations/androidannotations/2.2-RC2/androidannotations-2.2-RC2.zip Download AndroidAnnotations 2.2-RC2] =
