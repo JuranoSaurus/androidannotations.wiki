@@ -13,11 +13,11 @@
 </font>
 </td>
 <td>
-<wiki:gadget url="http://wiki.androidannotations.googlecode.com/git/gadget/plusone.xml" width="200" height="120" border="0"/>
+<wiki:gadget url="http://wiki.androidannotations.googlecode.com/git/gadget/plusone.xml" width="200" height="120" border="0"/><img src="http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png" />
 </td>
 </tr>
 <tr>
-<td><a href="http://www.ebusinessinformation.fr"><img src="http://wiki.androidannotations.googlecode.com/git/providedbylogo.png" /></a><img src="http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png" /></td>
+<td><a href="http://www.ebusinessinformation.fr"><img src="http://wiki.androidannotations.googlecode.com/git/providedbylogo.png" /></a></td>
 </tr>
 </tbody></table>
 "_The ratio of time spent reading `[`code] versus writing is well over 10 to 1 [...] `[`therefore] making it easy to read makes it easier to write._" - *Robert C. Martin*
