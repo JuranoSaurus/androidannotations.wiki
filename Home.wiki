@@ -13,7 +13,7 @@
 </font>
 </td>
 <td>
-<wiki:gadget url="http://wiki.androidannotations.googlecode.com/git/gadget/plusone.xml" width="200" height="120" border="0"/><img src="http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png" />
+<wiki:gadget url="http://wiki.androidannotations.googlecode.com/git/gadget/plusone.xml" width="200" height="120" border="0"/><a href="https://androidannotations.ci.cloudbees.com/"><img src="http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png" /></a>
 </td>
 </tr>
 <tr>
