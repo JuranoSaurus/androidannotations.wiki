@@ -8,7 +8,7 @@ _Items in *bold* are not backward compatible._
 
 = Upcoming release: 2.3 =
 
-_A snapshot will be available on the [https://oss.sonatype.org/content/repositories/snapshots snapshot repository]._
+_A snapshot is available on the [https://oss.sonatype.org/content/repositories/snapshots snapshot repository]._
 
   * Issue 147: Allow mocking of BackgroundExecutor to unit test @Background methods
 
