@@ -1,3 +1,4 @@
+"_The ratio of time spent reading `[`code] versus writing is well over 10 to 1 [...] `[`therefore] making it easy to read makes it easier to write._" - *Robert C. Martin*
 <table  width="100%"><tbody><tr>
 <td rowspan="2">
 <a href="http://code.google.com/p/androidannotations/wiki/GettingStarted"><img src="http://wiki.androidannotations.googlecode.com/git/logo.png" /></a>
@@ -20,7 +21,6 @@
 <td><a href="http://www.ebusinessinformation.fr"><img src="http://wiki.androidannotations.googlecode.com/git/providedbylogo.png" /></a></td>
 </tr>
 </tbody></table>
-"_The ratio of time spent reading `[`code] versus writing is well over 10 to 1 [...] `[`therefore] making it easy to read makes it easier to write._" - *Robert C. Martin*
 
 We provide those good things for *less than 50kb*, without any [FAQ#Does_AndroidAnnotations_have_any_perf_impact? perf impact]! Any question? Please ask them on the dedicated [http://groups.google.com/group/androidannotations mailing list].
 ==[ReleaseNotes#Latest_release:_2.2 AndroidAnnotations 2.2] is out!==
