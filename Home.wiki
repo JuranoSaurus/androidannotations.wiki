@@ -1,5 +1,4 @@
 "_The ratio of time spent reading `[`code] versus writing is well over 10 to 1 [...] `[`therefore] making it easy to read makes it easier to write._"
-
 *Robert C. Martin*
 <table  width="100%"><tbody><tr>
 <td rowspan="2">
