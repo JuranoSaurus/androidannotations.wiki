@@ -11,6 +11,7 @@ _Items in *bold* are not backward compatible._
 _A snapshot is available on the [https://oss.sonatype.org/content/repositories/snapshots snapshot repository]._
 
   * Issue 147: Allow mocking of BackgroundExecutor to unit test @Background methods
+  * Issue 99: Enhancement and injection of any kind of class, thanks to @Enhanced, @Inject and @RootContext
 
 = Latest release: 2.2 =
 
