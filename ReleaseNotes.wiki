@@ -12,6 +12,7 @@ _A snapshot is available on the [https://oss.sonatype.org/content/repositories/s
 
   * Issue 147: Allow mocking of BackgroundExecutor to unit test @Background methods
   * Issue 99: Enhancement and injection of any kind of class, thanks to @Enhanced, @Inject and @RootContext
+  * Issue 143: static helpers to start enhanced activities
 
 = Latest release: 2.2 =
 
