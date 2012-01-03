@@ -1,0 +1,9 @@
+#summary One-sentence summary of this page.
+
+= Contribute =
+
+If you're willing to contribute, you should read the [Contributing] documentation page.
+
+= Read the source =
+
+If you just want to checkout or browse the source, see the [http://code.google.com/p/androidannotations/source/checkout Source Checkout] page.
