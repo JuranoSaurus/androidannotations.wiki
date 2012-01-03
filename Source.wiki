@@ -2,9 +2,9 @@
 
 = Please note =
 
-The default branch of the repository is *master*. This branch is the *production ready* branch. It *does not contain* the *latest changes*.
+The default branch of the repository is *[http://code.google.com/p/androidannotations/source/browse/?name=master master]*. This branch is the *production ready* branch. It *does not contain* the *latest changes*.
 
-Please checkout the *develop* branch to see the latest changes.
+Please checkout the *[http://code.google.com/p/androidannotations/source/browse/?name=develop develop]* branch to see the *latest changes*.
 
 = Contribute =
 
