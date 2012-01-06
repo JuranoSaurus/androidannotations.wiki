@@ -1,11 +1,9 @@
-#summary A brief example of what AndroidAnnotations does
+Now that your project is [configured](Eclipse-Project-Configuration) to use **AndroidAnnotations**, let's have fun with it!
 
-Now that your project is [Configuring configured] to use `AndroidAnnotations`, let's have fun with it!
+1. Create a new activity (or use an already existing one)
+2. Use `@EActivity`, `@UiView` and `@Click` on the activity, following this example :
 
-  * Create a new activity (or use an already existing one)
-  * Use @EActivity, `@UiView` and @Click on the activity, following this example :
-
-{{{
+```java
 @EActivity(R.layout.main)
 public class MyActivity extends Activity {
 
@@ -21,9 +19,9 @@ public class MyActivity extends Activity {
     	 textView.setText("Hello "+name);
     }
 }
-}}}
+```
 The main.xml layout works as usual :
-{{{
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:orientation="vertical"
@@ -47,15 +45,15 @@ The main.xml layout works as usual :
 	    android:layout_height="wrap_content" 
 	    />    
 </LinearLayout>
-}}}
-  * Save the file (Eclipse will compile it, and generate a subclass of `MyActivity`, named `MyActivity_`)
-  * Register `MyActivity_` instead of `MyActivity` in your manifest :
-{{{
+```
+3. Save the file (Eclipse will compile it, and generate a subclass of `MyActivity`, named `MyActivity_`)
+4. Register `MyActivity_` instead of `MyActivity` in your manifest :
+```xml
 <activity android:name=".MyActivity_" />
-}}}
+```
 
-You should *always* register your activity with a "`_`" suffix in the Android Manifest. This is because `AndroidAnnotations` *generates a subclass* for each annotated activity. It has the same package and name, plus a "`_`" suffix.
+You should **always** register your activity with a `_` suffix in the Android Manifest. This is because **AndroidAnnotations** generates **a subclass** for each annotated activity. It has the same package and name, plus a `_` suffix.
 
-Don't worry too much though, `AndroidAnnotations` will tell you if you forget to register your activities in the `AndroidManifest.xml`.
+Don't worry too much though, **AndroidAnnotations** will tell you if you forget to register your activities in the `AndroidManifest.xml`.
 
-*To learn more about what you can do with `AndroidAnnotations`, read the [http://code.google.com/p/androidannotations/wiki/HowItWorks documentation].*
+>To learn more about what you can do with **AndroidAnnotations**, read the [documentation](HowItWorks).
