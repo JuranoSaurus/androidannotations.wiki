@@ -1,0 +1,9 @@
+## [Download AndroidAnnotations 2.2](http://search.maven.org/remotecontent?filepath=com/googlecode/androidannotations/androidannotations/2.2/androidannotations-2.2.zip)
+
+If you are upgrading, please read the [release notes](ReleaseNotes).
+
+When done with downloading the JARs, [configure](Project-Configuration) your Android project.
+
+**Maven** users, please see the [dedicated page](Building-Project-Maven-Eclipse).
+
+[![Supported by eBusiness Information](img/supportedbylogo.png)](http://www.ebusinessinformation.fr)
