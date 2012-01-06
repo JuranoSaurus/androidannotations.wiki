@@ -8,7 +8,7 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 >Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
 
-See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=1)
+See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=1) for the **2.3** milestone.
 
 ## Latest release: 2.2
 
