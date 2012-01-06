@@ -1,24 +1,22 @@
-#summary Resources
+All `@XXXRes` annotations indicate that an activity **field** should be injected with the corresponding [Android resource](http://developer.android.com/guide/topics/resources/index.html) from your `res` folder. The resource id can be set in the annotation parameter, ie `@StringRes(R.string.hello)`. 
 
-All *@XXXRes* annotations indicate that an activity *field* should be injected with the corresponding [http://developer.android.com/guide/topics/resources/index.html Android resource] from your 'res' folder. The resource id can be set in the annotation parameter, ie `@StringRes(R.string.hello)`. 
+If the resource id is **not set**, the **name** of the field will be used. The field must not be private. 
 
-If the resource id is *not set*, the *name* of the field will be used. The field must not be private. 
-
-=`@StringRes`=
+## @StringRes
 
 The `@StringRes` annotation can be used to retrieve string resources.
 
 Usage example:
-{{{
+```java
 @StringRes(R.string.hello)
 String myHelloString;
 
 @StringRes
 String hello;
-}}}
+```
 
 Equivalent boilerplate code:
-{{{
+```java
 String myHelloString;
 
 String hello;
@@ -29,23 +27,23 @@ public void onCreate(Bundle savedInstanceState) {
     myHelloString = getString(R.string.hello);
     hello = getString(R.string.hello);
 }
-}}}
+```
 
-=`@ColorRes`=
+## @ColorRes
 
 The `@ColorRes` annotation can be used to retrieve color resources.
 
 Usage example:
-{{{
+```java
 @ColorRes(R.color.backgroundColor)
 int someColor;
 
 @ColorRes
 int backgroundColor;
-}}}
+```
 
 Equivalent boilerplate code:
-{{{
+```java
 int someColor;
 
 int backgroundColor;
@@ -57,22 +55,22 @@ public void onCreate(Bundle savedInstanceState) {
     someColor = resources.getColor(R.color.backgroundColor);
     backgroundColor = resources.getColor(R.color.backgroundColor);
 }
-}}}
+```
 
-=`@AnimationRes`=
+## @AnimationRes
 
-`@AnimationRes` can be used to inject *`XmlResourceParser`* fields (not very useful) or *Animation* fields (much more interesting).
+`@AnimationRes` can be used to inject `XmlResourceParser` fields (not very useful) or `Animation` fields (much more interesting).
 
 Usage example:
-{{{
+```java
 @AnimationRes(R.anim.fadein)
 XmlResourceParser xmlResAnim;
     
 @AnimationRes
 Animation fadein;
-}}}
+```
 Equivalent boilerplate code:
-{{{
+```java
 XmlResourceParser xmlResAnim;
     
 Animation fadein;
@@ -84,23 +82,23 @@ public void onCreate(Bundle savedInstanceState) {
     Resources resources = getResources();
     xmlResAnim = resources.getAnimation(R.anim.fadein);
 }
-}}}
+```
 
 
-= Other `@XXXRes` =
+## Other @XXXRes
 
 Here is the list of other supported resource annotations:
 
-  * `@BooleanRes`
-  * `@ColorStateListRes`
-  * `@DimensionRes`
-  * `@DimensionPixelOffsetRes`
-  * `@DimensionPixelSizeRes`
-  * `@DrawableRes`
-  * `@IntArrayRes`
-  * `@IntegerRes`
-  * `@LayoutRes`
-  * `@MovieRes`
-  * `@TextRes`
-  * `@TextArrayRes`
-  * `@StringArrayRes`
+* `@BooleanRes`
+* `@ColorStateListRes`
+* `@DimensionRes`
+* `@DimensionPixelOffsetRes`
+* `@DimensionPixelSizeRes`
+* `@DrawableRes`
+* `@IntArrayRes`
+* `@IntegerRes`
+* `@LayoutRes`
+* `@MovieRes`
+* `@TextRes`
+* `@TextArrayRes`
+* `@StringArrayRes`
