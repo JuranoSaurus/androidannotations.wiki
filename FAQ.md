@@ -10,7 +10,7 @@
 
 ## Technical Questions
 
-`AndroidAnnotations` not working? See the [Troubleshooting](Troubleshooting) guide.
+**AndroidAnnotations** not working? See the [Troubleshooting](Troubleshooting) guide.
 
   * [Warning / error related to AndroidManifest.xml, won't disappear?](#wiki-androidmanifest-persistent-error)
 
