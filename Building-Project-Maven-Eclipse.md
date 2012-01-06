@@ -1,17 +1,15 @@
-#summary Using AndroidAnnotations with Maven and Eclipse
+>Looking for a working example? See [this project](http://code.google.com/p/androidannotations/source/browse/maveneclipse).
 
-Looking for a working example? See [http://code.google.com/p/androidannotations/source/browse/maveneclipse this project].
+## Create/Import a project
 
-= Create / import a project =
+Follow the [Getting Started](http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/wiki/GettingStarted) page of the **m2eclipse-android-integration plugin** to create/import your project as a Maven+Android project.
 
-Follow the [http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/wiki/GettingStarted GettingStarted] page of the m2eclipse-android-integration plugin to create / import your project as a Maven+Android project.
-
-= POM configuration =
-The *pom.xml* configuration is quite straightforward.
+## POM configuration
+The **pom.xml** configuration is quite straightforward.
 
 As well as the following dependencies:
 
-{{{
+```xml
 <dependencies>
         <!-- [...] -->
 	<dependency>
@@ -27,11 +25,11 @@ As well as the following dependencies:
 		<version>2.2</version>
 	</dependency>
 </dependencies>
-}}}
+```
 
 Make sure your project is built with Java 1.6:
 
-{{{
+```xml
 <build>
 	<plugins>
 		<!-- [...] -->
@@ -45,43 +43,42 @@ Make sure your project is built with Java 1.6:
 		</plugin>
 	</plugins>
 </build>
-}}}
+```
 
-= Eclipse configuration =
-The previous configuration enables `AndroidAnnotations` usage from the command line (e.g using `mvn package`). However, since Eclipse uses its own compiler, you'll need to configure it to use too.
+## Eclipse configuration
+The previous configuration enables **AndroidAnnotations** usage from the command line (e.g using `mvn package`). However, since Eclipse uses its own compiler, you'll also need to configure it.
 
 The steps are quite simple though:
 
-  * Right-click your project, choose *Properties*
-  * Go to *Java Compiler - Annotation Processing* and choose *Enable annotation processing*
-  * Go to *Java Compiler - Annotation Processing - Factory Path*, click on *Add Variable*, select on *M2_REPO* and click on *Extend...* and select the following JAR : *com/googlecode/androidannotations/androidannotations/2.2/androidannotations-2.2.jar*
-  * Confirm the workspace rebuild
-
-Done!
+1. Right-click your project, choose **Properties**
+2. Go to **Java Compiler > Annotation Processing** and choose **Enable annotation processing**
+3. Go to **Java Compiler > Annotation Processing > Factory Path**, click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `com/googlecode/androidannotations/androidannotations/2.2/androidannotations-2.2.jar`
+4. Confirm the workspace rebuild
+5. Done!
 
 The previous manual configuration can also be created by adding the following files at the root of your project:
 
-*.factorypath*
-{{{
+* _.factorypath_
+```xml
 <factorypath>
     <factorypathentry kind="PLUGIN" id="org.eclipse.jst.ws.annotations.core" enabled="true" runInBatchMode="false"/>
     <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations/2.2/androidannotations-2.2.jar" enabled="true" runInBatchMode="false"/>
 </factorypath>
-}}}
+```
 
-*.settings/org.eclipse.jdt.apt.core.prefs*
-{{{
+* _.settings/org.eclipse.jdt.apt.core.prefs_
+```
 eclipse.preferences.version=1
 org.eclipse.jdt.apt.aptEnabled=true
 org.eclipse.jdt.apt.genSrcDir=.apt_generated
 org.eclipse.jdt.apt.reconcileEnabled=true
-}}}
+```
 
-= Snapshots =
+## Snapshots
 
-_If you want to use snapshot versions of AndroidAnnotations, you should configure your project with the snapshot repository:_ 
+If you want to use snapshot versions of **AndroidAnnotations**, you should configure your project with the snapshot repository:
 
-{{{
+```xml
 <repositories>
 	<repository>
 		<id>snapshots-repository</id>
@@ -89,13 +86,13 @@ _If you want to use snapshot versions of AndroidAnnotations, you should configur
 		<url>https://oss.sonatype.org/content/repositories/snapshots</url>
 	</repository>
 </repositories>
-}}}
+```
 
-== When using a central company repository ==
+## When using a central company repository
 
-Some companies use a central nexus repository that works as a cache, so that all artifacts are download from this repository to accelerate artifact download. Usually, you will find the following configuration in settings.xml :
+Some companies use a central nexus repository that works as a cache, so that all artifacts are downloaded from this repository to accelerate artifact download. Usually, you will find the following configuration in settings.xml :
 
-{{{
+```xml
 <settings>
        <mirrors>
                <mirror>
@@ -107,10 +104,10 @@ Some companies use a central nexus repository that works as a cache, so that all
        </mirrors>
 <!-- ... -->
 </settings>
-}}}
+```
 
-If you don't have access to the configuration of this repository to add `AndroidAnnotations`' repository, or if it takes time, don't panic, and change your settings.xml to match the following configuration :
-{{{
+If you don't have access to the configuration of this repository to add **AndroidAnnotations**' repository, or if it takes time, don't panic, and change your settings.xml to match the following configuration :
+```xml
 <settings>
        <mirrors>
                <mirror>
@@ -136,5 +133,6 @@ If you don't have access to the configuration of this repository to add `Android
                </profile>
        </profiles>
 </settings>
-}}}
-The key setting here is *`<mirrorOf>*,!snapshots-repository</mirrorOf>`*, it says : "download everything from the central repository, except artifacts coming from the `AndroidAnnotations` repository".
+```
+
+The key setting here is `<mirrorOf>*,!snapshots-repository</mirrorOf>`, it says : "download everything from the central repository, except artifacts coming from the **AndroidAnnotations** repository".
