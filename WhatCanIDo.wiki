@@ -1,9 +1,0 @@
-#summary What can I do?
-
-If you're willing to help, but need ideas, here are some suggestions:
-
-  * Pick up an [http://code.google.com/p/androidannotations/issues/list issue], and give your opinion or [http://code.google.com/p/androidannotations/wiki/HowToContributeCode contribute code].
-
-  * Functional automated testing is done with the great [http://pivotal.github.com/robolectric/ Robolectric] framework. If you feel like rising up the test coverage, please go ahead ;-) .
-
-  * Improve documentation (either the Javadoc or the wiki). We'll be glad to give you the needed rights to write wiki pages if you ask us to.
