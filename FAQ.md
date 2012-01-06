@@ -1,4 +1,4 @@
-## General Questions <a href="#wiki-general-questions" name="general-questions">Q</a>
+## General Questions <a href="#wiki-general-questions" name="general-questions">#</a>
 
   * [Does AndroidAnnotations have any perf impact?](#wiki-perf-impact)
 
