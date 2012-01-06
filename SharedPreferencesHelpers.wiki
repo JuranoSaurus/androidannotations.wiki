@@ -1,5 +1,0 @@
-#summary SharedPreferences Helpers
-
-No doc yet, but issue 47 should give you enough information to get started.
-
-You could also have a look at the [http://code.google.com/p/androidannotations/source/browse/AndroidAnnotations/functional-test-1-5/src/test/java/com/googlecode/androidannotations/test15/prefs/PrefsActivityTest.java functional tests].
