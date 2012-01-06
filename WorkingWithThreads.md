@@ -1,14 +1,13 @@
-#summary Working with threads
+**Get rid of ASyncTasks!!**
 
-*Get rid of ASyncTasks!!*
+## @Background
 
-=@Background=
-The *@Background* annotation indicates that an activity *method* will run in *a thread* other than the [http://developer.android.com/guide/topics/fundamentals.html#threads ui thread].
+The `@Background` annotation indicates that an activity **method** will run in **a thread** other than the [ui thread](http://developer.android.com/guide/topics/fundamentals.html#threads).
 
 The method must not be private and must not declare throwing any exception.
 
 Usage example:
-{{{
+```java
 void myMethod() {
     someBackgroundWork("hello", 42);
 }
@@ -17,10 +16,10 @@ void myMethod() {
 void someBackgroundWork(String aParam, long anotherParam) {
     [...]
 }
-}}}
+```
 
 Equivalent boilerplate code:
-{{{
+```java
 void myMethod() {
     new Thread() {
         public void run() {
@@ -36,16 +35,18 @@ void myMethod() {
 void someBackgroundWork(String aParam, long anotherParam) {
     [...]
 }
-}}}
-_In fact, @Background is not strictly equivalent to the previous code : we use a shared cached [http://download.oracle.com/javase/1.5.0/docs/api/java/util/concurrent/Executors.html#newCachedThreadPool%28%29 thread pool executor] to prevent creating too much threads._
+```
 
-=`@UiThread`=
-The *`@UiThread`* annotation indicates that an activity *method* will run in the [http://developer.android.com/guide/topics/fundamentals.html#threads ui thread].
+>In fact, `@Background` is not strictly equivalent to the previous code : we use a shared cached [thread pool executor](http://download.oracle.com/javase/1.5.0/docs/api/java/util/concurrent/Executors.html#newCachedThreadPool%28%29) to prevent creating too much threads.
+
+## @UiThread
+
+The `@UiThread` annotation indicates that an activity **method** will run in the [ui thread](http://developer.android.com/guide/topics/fundamentals.html#threads).
 
 The method must not be private and must not declare throwing any exception.
 
 Usage example:
-{{{
+```java
 void myMethod() {
     doInUiThread("hello", 42);
 }
@@ -54,10 +55,10 @@ void myMethod() {
 void doInUiThread(String aParam, long anotherParam) {
     [...]
 }
-}}}
+```
 
 Equivalent boilerplate code:
-{{{
+```java
 void myMethod() {
     runOnUiThread(new Runnable() {
         public void run() {
@@ -73,15 +74,16 @@ void myMethod() {
 void doInUiThread(String aParam, long anotherParam) {
     [...]
 }
-}}}
+```
 
-=`@UiThreadDelayed`=
-The *`@UiThreadDelayed`* annotation indicates that an activity *method* will run in the [http://developer.android.com/guide/topics/fundamentals.html#threads ui thread], *after* the specified amount of time elapses.
+## `@UiThreadDelayed`
+
+The `@UiThreadDelayed` annotation indicates that an activity **method** will run in the [ui thread](http://developer.android.com/guide/topics/fundamentals.html#threads), **after** the specified amount of time elapses.
 
 The method must not be private and must not declare throwing any exception.
 
 Usage example:
-{{{
+```java
 void myMethod() {
     doInUiThreadDelayed("hello", 42);
 }
@@ -90,11 +92,10 @@ void myMethod() {
 void doInUiThreadDelayed(String aParam, long anotherParam) {
     [...]
 }
-}}}
+```
 
 Equivalent boilerplate code:
-{{{
-
+```java
 Handler handler = new Handler();
 
 void myMethod() {
@@ -112,15 +113,15 @@ void myMethod() {
 void doInUiThreadDelayed(String aParam, long anotherParam) {
     [...]
 }
-}}}
+```
 
-= Fork / Join for the poor Android dev =
+## Fork / Join for the poor Android dev
 
-Let's say you want to split a background operation into two separate operations than run concurrently, and then do something on the UI thread when both are done.
+Let's say you want to split a background operation into two separate operations that run concurrently, and then do something on the UI thread when both are done.
 
-Here is a simple way to implement this, thanks to @Background and @UiThread.
+Here is a simple way to implement this, thanks to `@Background` and `@UiThread`.
 
-{{{
+```java
 @EActivity
 public class MyActivity extends Activity {
 
@@ -156,13 +157,13 @@ public class MyActivity extends Activity {
   }
 
 }
-}}}
+```
 
-= Publish progress made easy =
+## Publish progress made easy
 
-It's actually quite easy to deal with progress reports when you let AndroidAnnotations handle thread related boilerplate code. Here is a simple example :
+It's actually quite easy to deal with progress reports when you let **AndroidAnnotations** handle thread related boilerplate code. Here is a simple example :
 
-{{{
+```java
 @EActivity
 public class MyActivity extends Activity {
 
@@ -183,6 +184,6 @@ public class MyActivity extends Activity {
 
 
 }
-}}}
+```
 
-No more *AsyncTask<Param, Progress, Result>*!!
+No more `AsyncTask<Param, Progress, Result>`!!
