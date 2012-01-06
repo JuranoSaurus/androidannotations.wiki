@@ -8,9 +8,7 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 >Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
 
-  * Issue 147: Allow mocking of `BackgroundExecutor` to unit test `@Background` methods
-  * Issue 99: Enhancement and injection of any kind of class, thanks to `@Enhanced`, `@Inject` and `@RootContext`
-  * Issue 155 (evolving from issue 143): builders to start enhanced activities, taking extras into account
+See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=1)
 
 ## Latest release: 2.2
 
