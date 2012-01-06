@@ -1,5 +1,0 @@
-#summary Building AndroidAnnotations projects with Gradle
-
-A [https://github.com/ealden/gradle-androidannotations-plugin Gradle AndroidAnnotations Plugin] is available to use !AndroidAnnotations in Gradle project.  This plugin generates output files based on annotations on compile, as well as configure IDEA projects to use !AndroidAnnotations.
-
-Instructions can be found in the [https://github.com/ealden/gradle-androidannotations-plugin/wiki wiki].
