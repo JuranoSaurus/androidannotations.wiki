@@ -1,25 +1,23 @@
-#summary SQLite Transactions
+## @Transactional
 
-= @Transactional =
+The `@Transactional` annotation indicates that an activity method is **transactional**, and therefore that a transaction will be **started before** the method is executed, and **committed afterwards**.
 
-The *@Transactional* annotation indicates that an activity method is *transactional*, and therefore that a transaction will be *started before* the method is executed, and *committed afterwards*.
+If the method throws a `RuntimeException`, the transaction will be **rollbacked**.
 
-If the method throws a *`RuntimeException`*, the transaction will be *rollbacked*.
-
-The method must have *at least* one parameter, which must be a SQLiteDatabase.
+The method must have **at least** one parameter, which must be a SQLiteDatabase.
 
 The method must not be private and must not declare throwing any exception. 
 
 Usage example:
-{{{
+```java
 @Transactional
 void doSomeDbWork(SQLiteDatabase db) {
     db.execSQL("Some SQL");
 }
-}}}
+```
 
 Equivalent boilerplate code:
-{{{
+```java
 void doSomeDbWork(SQLiteDatabase db) {
     db.beginTransaction();
     try {
@@ -33,4 +31,4 @@ void doSomeDbWork(SQLiteDatabase db) {
         db.endTransaction();
     }
 }
-}}}
+```
