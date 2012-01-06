@@ -8,7 +8,7 @@
 
   * [Why generate subclasses instead of directly modifying the activities ?](#wiki-why-subclasses)
 
-## Technical Questions
+## Technical Questions <a href="#wiki-tech-questions" name="tech-questions">#</a>
 
 **AndroidAnnotations** not working? See the [Troubleshooting](Troubleshooting) guide.
 
