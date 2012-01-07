@@ -56,4 +56,4 @@ You should **always** register your activity with a `_` suffix in the Android Ma
 
 Don't worry too much though, **AndroidAnnotations** will tell you if you forget to register your activities in the `AndroidManifest.xml`.
 
->To learn more about what you can do with **AndroidAnnotations**, read the [documentation](HowItWorks).
+>To learn more about what you can do with **AndroidAnnotations**, read the [Cookbook](Cookbook).
