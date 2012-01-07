@@ -1,4 +1,4 @@
-What you have to know before starting
+What you should know before starting
 -------------------------------------
 
 AndroidAnnotations works by generating code at __compile time__. In fact it uses an Annotation Processor. 
