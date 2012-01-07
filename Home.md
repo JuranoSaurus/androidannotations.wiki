@@ -4,19 +4,6 @@ This is the old structure of the AndroidAnnotations Wiki, it will soon disappear
 
   * [Release Notes](wiki/ReleaseNotes)
   * [FAQ](wiki/FAQ)
-  * Documentation
-    * [Layout and Views](wiki/LayoutAndViews)
-    * [Handling events](wiki/HandlingEvents)
-    * [Resources](wiki/Resources)
-    * [Extras](wiki/Extras)
-    * [System Services](wiki/SystemServices)
-    * [SharedPreferences helpers](wiki/SharedPreferencesHelpers)
-    * [Working with threads](wiki/WorkingWithThreads)
-    * [SQLite Transactions](wiki/SQLiteTransactions)
-    * [Android backward compatibility](wiki/Android-Backward-Compatibility)
-    * [Troubleshooting](wiki/Troubleshooting)
-    * [Integration with RoboGuice](wiki/RoboGuiceIntegration)
-    * [Using the Fragments API](wiki/FragmentActivity)
   * Examples
     * [MyActivity](https://github.com/excilys/androidannotations/blob/develop/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/MyActivity.java)
     * [ActivityWithExtra](https://github.com/excilys/androidannotations/blob/develop/HelloWorldEclipse/src/com/googlecode/androidannotations/helloworldeclipse/ActivityWithExtra.java)
