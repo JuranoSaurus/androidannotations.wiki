@@ -4,21 +4,7 @@ This is the old structure of the AndroidAnnotations Wiki, it will soon disappear
 
   * [Release Notes](wiki/ReleaseNotes)
   * [FAQ](wiki/FAQ)
-  * [Get Started](wiki/GettingStarted)
-    * [Download](wiki/Download) the jars
-    * [Configure](wiki/Eclipse-Project-Configuration) your project
-    * [Annotate](wiki/FirstActivity) your first activity
   * Documentation
-    * [How it works](wiki/HowItWorks)
-    * Build Tools
-      * [Using ProGuard](wiki/Proguard)
-      * [Maven + Eclipse](wiki/Building-Project-Maven-Eclipse)
-      * [Ant](wiki/Building-Project-Ant)
-      * [Gradle](wiki/Building-Project-Gradle)
-    * IDE
-      * [Eclipse](wiki/Eclipse-Project-Configuration)
-      * [IntelliJ IDEA](wiki/IntelliJIDEA)
-      * [Netbeans](wiki/Netbeans)
     * [Layout and Views](wiki/LayoutAndViews)
     * [Handling events](wiki/HandlingEvents)
     * [Resources](wiki/Resources)
