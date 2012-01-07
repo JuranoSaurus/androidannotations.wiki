@@ -3,7 +3,7 @@ What you should know before starting
 
 AndroidAnnotations works by generating code at __compile time__. In fact it uses an Annotation Processor. 
 
-AndroidAnnotations provides you two jars :
+AndroidAnnotations provides two jars :
 
 * _androidannotations-X.Y.jar_ contains the code to generate the code at compile time. There is no reason to keep this jar at runtime because :
 
