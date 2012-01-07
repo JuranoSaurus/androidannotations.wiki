@@ -30,4 +30,4 @@ Have a look at the [Release Notes](wiki/ReleaseNotes)!
 * [Old Pages](OldPages)
 
 ## Looking for references?
-We are listing links on the [Press](Press) page.
+We are listing links on the [Press](wiki/Press) page.
