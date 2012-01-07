@@ -1,7 +1,7 @@
  
-# Read the [Cookbook](Cookbook)
+## Read the [Cookbook](Cookbook)
 
-This is the old structure of the AndroidAnnotations Wiki, it will soon disappear.
+This is the old structure of the AndroidAnnotations Wiki, it will soon disappear :
 
   * [Release Notes](wiki/ReleaseNotes)
   * [FAQ](wiki/FAQ)
