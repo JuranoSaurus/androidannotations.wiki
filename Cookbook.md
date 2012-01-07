@@ -4,6 +4,9 @@ Let's add some AndroidAnnotations recipes here! (one wiki page per recipe, add a
 
 ## Build
 
-* Building with [Proguard](Proguard)
+* How to configure [Proguard](Proguard) for AndroidAnnotations
+* How to build an AndroidAnnotations project with [Ant]
+* How to build an AndroidAnnotations project with Maven
+* How to build an AndroidAnnotations project with Gradle
 
 ## IDE
