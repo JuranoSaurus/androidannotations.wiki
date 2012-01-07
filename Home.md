@@ -1,3 +1,8 @@
+ 
+# Read the [Cookbook](Cookbook)
+
+This is the old structure of the AndroidAnnotations Wiki, it will soon disappear.
+
   * [Release Notes](wiki/ReleaseNotes)
   * [FAQ](wiki/FAQ)
   * [Get Started](wiki/GettingStarted)
