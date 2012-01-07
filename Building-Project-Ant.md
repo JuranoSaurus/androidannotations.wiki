@@ -23,9 +23,9 @@ android update project --path="$PROJECT_ROOT$"
 How to
 ------
 
-* Create a folder at the root of your project ("compile-libs" seems to be a good candidate) and put the _androidannotations-X.Y.jar_ in this folder.
+* Create a new folder at the root of your project (**compile-libs** would be a good candidate) and put the _androidannotations-X.Y.jar_ in this folder.
 
-* Put the _androidannotations-X.Y-api.jar_ in the __$PROJECT_ROOT$/libs__ 
+* Put the _androidannotations-X.Y-**api**.jar_ in the __$PROJECT_ROOT$/libs__ 
 
 * Override the __-compile__ target defined in the imported ant script in your build.xml :
 
