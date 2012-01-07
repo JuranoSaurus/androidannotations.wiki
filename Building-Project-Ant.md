@@ -1,30 +1,26 @@
 What you should know before starting
 -------------------------------------
 
-AndroidAnnotations works by generating code at __compile time__. In fact it uses an Annotation Processor. 
+AndroidAnnotations works by generating code at __compile time__. 
 
-AndroidAnnotations provides two jars :
+AndroidAnnotations provides two **jar**s:
 
-* _androidannotations-X.Y.jar_ contains the code to generate the code at compile time. There is no reason to keep this jar at runtime because :
-
-  * This code will never be executed at runtime.
-
-  * This jar make your apk size bigger than needed. (near 100kb)
-
+* _androidannotations-X.Y.jar_ is needed to generate the code at compile time. There is no reason to keep this **jar** at **runtime** because:
+  * Its code will never be executed at runtime.
+  * It makes your **APK** size bigger than needed.
 * _androidannotations-X.Y-api.jar_ only contains the code you need at runtime.
 
-Prerequisite
+Prerequisites
 ------------
 
 * This tutorial is based on the SDK v16. If you are using an other version, you will certainly need to adapt this tutorial.
 
-* We suppose you have already a build.xml, if not you can easily generate it : 
+* We suppose you already have a **build.xml**, if not you can easily generate it : 
 ```bash
 android update project --path="$PROJECT_ROOT$"
 ```
 
-
-How to do
+How to
 ---------
 
 * Create a folder at the root of your project ("compile-libs" seems to be a good candidate) and put the _androidannotations-X.Y.jar_ in this folder.
@@ -75,10 +71,3 @@ _androidannotations-X.Y-api.jar_ is a subset of _androidannotations-X.Y.jar_. So
 In our case, this error is thrown when the dx command is invoked and two classes with the same name and package name are detected. To prevent this error you have to move androidannotations-X.Y.jar from the *$PROJECT_ROOT$/libs* folder to another folder. 
 
 * Contact us using the [mailing list](http://groups.google.com/group/androidannotations), we'll try to help you.
-  
-Other resources 
----------------
-
-* http://groups.google.com/group/androidannotations/browse_thread/thread/6292934fb03aef1a
-
-* http://code.google.com/p/androidannotations/issues/detail?id=153#c1
