@@ -15,13 +15,13 @@ Prerequisites
 
 * This tutorial is based on the SDK v16. If you are using an other version, you will certainly need to adapt this tutorial.
 
-* We suppose you already have a **build.xml**, if not you can easily generate it : 
+* if you don't already have a **build.xml**, you can easily generate it: 
 ```bash
 android update project --path="$PROJECT_ROOT$"
 ```
 
 How to
----------
+------
 
 * Create a folder at the root of your project ("compile-libs" seems to be a good candidate) and put the _androidannotations-X.Y.jar_ in this folder.
 
