@@ -60,14 +60,14 @@ How to
 ant release
 ```
 
-
 Possible problems
 ---------------
-* If you put the two AndroidAnnotations jars in the __$PROJECT_ROOT$/libs__ you will certainly obtain this result : 
+* If you put the two AndroidAnnotations jars in the __$PROJECT_ROOT$/libs__ you will encounter the following error: 
 ```
 java.lang.IllegalArgumentException: already added: Lcom/googlecode/androidannotations/annotations/AfterViews;
 ```
 _androidannotations-X.Y-api.jar_ is a subset of _androidannotations-X.Y.jar_. So each class in _androidannotations-X.Y-api.jar_ is present in _androidannotations-X.Y.jar_. 
-In our case, this error is thrown when the dx command is invoked and two classes with the same name and package name are detected. To prevent this error you have to move androidannotations-X.Y.jar from the *$PROJECT_ROOT$/libs* folder to another folder. 
 
-* Contact us using the [mailing list](http://groups.google.com/group/androidannotations), we'll try to help you.
+This error is thrown when the dx command is invoked and two classes with the same name and package name are detected. To prevent this error you have to move *androidannotations-X.Y.jar* file away from the *$PROJECT_ROOT$/libs* folder. 
+
+* Anything else ? Contact us on the [mailing list](http://groups.google.com/group/androidannotations), or [create an issue](https://github.com/excilys/androidannotations/issues), and we'll try to help you.
