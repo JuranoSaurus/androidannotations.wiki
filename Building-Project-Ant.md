@@ -60,7 +60,7 @@ How to
 ant release
 ```
 
-Possible problems
+Potential issues
 ---------------
 * If you put the two AndroidAnnotations jars in the __$PROJECT_ROOT$/libs__ you will encounter the following error: 
 ```
