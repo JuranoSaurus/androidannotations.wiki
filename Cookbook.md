@@ -11,26 +11,26 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 3. [Annotate](FragmentActivity) your first activity
 
 
-* How to [troubleshoot](wiki/Troubleshooting) your AndroidAnnotation project
+* How to [troubleshoot](Troubleshooting) your AndroidAnnotation project
 
 ## Our beloved Annotations
 
 ### Injecting stuff
 
-* How to inject [Layout and Views](wiki/LayoutAndViews)
-* How to inject your project [resources](wiki/Resources)
-* How to inject [intent extras](wiki/Extras) 
-* How to inject [Android System Services](wiki/SystemServices)
+* How to inject [Layout and Views](LayoutAndViews)
+* How to inject your project [resources](Resources)
+* How to inject [intent extras](Extras) 
+* How to inject [Android System Services](SystemServices)
 
 ### Other goodies
 
-* How to easily handle [clicks and other events](wiki/HandlingEvents)
-* How to stop worrying about [threads](wiki/WorkingWithThreads)
-* How to use typesafe [SharedPreferences](wiki/SharedPreferencesHelpers) 
-* How to combine [AndroidAnnotations with RoboGuice](wiki/RoboGuiceIntegration)
-* How to use the [Fragments API](wiki/FragmentActivity)
-* How to handle [SQLite Transactions](wiki/SQLiteTransactions)
-* How to handle [Android backward compatibility](wiki/Android-Backward-Compatibility)
+* How to easily handle [clicks and other events](HandlingEvents)
+* How to stop worrying about [threads](WorkingWithThreads)
+* How to use typesafe [SharedPreferences](SharedPreferencesHelpers) 
+* How to combine [AndroidAnnotations with RoboGuice](RoboGuiceIntegration)
+* How to use the [Fragments API](FragmentActivity)
+* How to handle [SQLite Transactions](SQLiteTransactions)
+* How to handle [Android backward compatibility](Android-Backward-Compatibility)
 
 ## Build and IDE
 
