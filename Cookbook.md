@@ -1,6 +1,6 @@
 # Cookbook
 
-Let's add some AndroidAnnotations recipes here! (one wiki page per recipe, add a link here)
+You'll find some AndroidAnnotations recipes here!
 
 ## Getting Started
 
