@@ -1,6 +1,14 @@
+# Cookbook
+
 Let's add some AndroidAnnotations recipes here! (one wiki page per recipe, add a link here)
 
-# Cookbook
+## Getting Started
+
+To get started with **AndroidAnnotations**, 3 easy steps:
+
+1. [Download](Download) **AndroidAnnotations**
+2. [Configure](Eclipse-Project-Configuration) your Android project
+3. [Annotate](FragmentActivity) your first activity
 
 ## Build and IDE
 
