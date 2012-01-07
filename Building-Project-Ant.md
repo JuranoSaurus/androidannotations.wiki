@@ -9,7 +9,7 @@ AndroidAnnotations provides you two jars :
 
   * This code will never be executed at runtime.
 
-  * This jar make your apk size bigger than needed. (near 250kb)
+  * This jar make your apk size bigger than needed. (near 100kb)
 
 * _androidannotations-X.Y-api.jar_ only contains the code you need at runtime.
 
