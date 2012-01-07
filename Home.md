@@ -1,10 +1,10 @@
 # Home
 
 ## First time here?
-[Get started](GettingStarted)!
+[Get started](wiki/GettingStarted)!
 
 ## Looking for recipes?
-Read the [Cookbook](https://github.com/excilys/androidannotations/wiki/Cookbook).
+Read the [Cookbook](wiki/Cookbook).
 
 ## Wondering **what's new**?
 Have a look at the [Release Notes](wiki/ReleaseNotes).
