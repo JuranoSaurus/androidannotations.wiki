@@ -1,5 +1,7 @@
 If you have troubles with **AndroidAnnotations**, here is a short guide to **kill the bugs**:
 
+  * Open the generated subclasses (**Ctrl+Shift+T** in Eclipse) and put breakpoints there. The generated code is readable on purpose, to let you debug it easily.
+  * Make sure you've read the [Cookbook](Cookbook) sections related to the features you are using.
   * Check that your problem is not referenced in the [Technical FAQ](FAQ#wiki-tech-questions)
   * Check the annotation processor logs (in Eclipse: **Window > Show View > Error Log**)
   * Check that your issue is not already reported in the existing [open issues](https://github.com/excilys/androidannotations/issues).
