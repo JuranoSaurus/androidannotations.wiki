@@ -37,7 +37,7 @@ See our list of links on the [Press](wiki/Press) page.
 
 ***********
 
-A few lines about AndroidAnnotations feature, I don't know where to put them yet:
+A few lines about AndroidAnnotations features, I don't know where to put them yet:
 
 Features :
 
