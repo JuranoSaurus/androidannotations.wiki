@@ -1,7 +1,7 @@
 > Since AndroidAnnotations **1.0**
 
 ## Standard Android System Service injection
-Retrieving Android System Services requires remembering the name of the constants, and casting the retrieved object.
+Retrieving Android System Services requires remembering the name of the constant, and casting the retrieved object.
 ```java
 notificationManager = (NotificationManager) context.getSystemService(Context.NOTIFICATION_SERVICE);
 ```
