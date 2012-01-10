@@ -1,3 +1,5 @@
+> Since AndroidAnnotations **1.0**
+
 ## Fork / Join for the poor Android dev
 
 Let's say you want to split a background operation into two separate operations that run concurrently, and then do something on the UI thread when both are done.
