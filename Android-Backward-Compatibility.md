@@ -1,3 +1,5 @@
+> Since AndroidAnnotations **1.0**
+
 ## onBackPressed()
 
 Since Android 2.0, activities can implement `onBackPressed()` to modify the default behavior when the user presses the back key.
