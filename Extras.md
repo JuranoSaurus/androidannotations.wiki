@@ -1,3 +1,5 @@
+> Since AndroidAnnotations **1.0**
+
 ## @Extra
 
 The `@Extra` annotation indicates that an activity _field_ should be injected with the corresponding [Extra](http://developer.android.com/reference/android/content/Intent.html#getExtras%28%29) from the _Intent_ that was used to start the activity.
