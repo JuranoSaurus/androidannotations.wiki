@@ -1,7 +1,7 @@
 Now that your project is [configured](Eclipse-Project-Configuration) to use **AndroidAnnotations**, let's have fun with it!
 
-1. Create a new activity (or use an already existing one)
-2. Use `@EActivity`, `@UiView` and `@Click` on the activity, following this example :
+* Create a new activity (or use an already existing one)
+* Use `@EActivity`, `@UiView` and `@Click` on the activity, following this example :
 
 ```java
 @EActivity(R.layout.main)
@@ -46,10 +46,8 @@ The main.xml layout works as usual :
 	    />    
 </LinearLayout>
 ```
-
-3. Save the file (Eclipse will compile it, and generate a subclass of `MyActivity`, named `MyActivity_`)
-
-4. Register `MyActivity_` instead of `MyActivity` in your manifest :
+* Save the file (Eclipse will compile it, and generate a subclass of `MyActivity`, named `MyActivity_`)
+* Register `MyActivity_` instead of `MyActivity` in your manifest :
 
 ```xml
 <activity android:name=".MyActivity_" />
