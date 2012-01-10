@@ -1,4 +1,4 @@
-> Since AndroidAnnotations **2.3**
+> Since AndroidAnnotations **2.2**
 
 Nothing much there yet, waiting for more documention :)
 
