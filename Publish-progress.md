@@ -2,8 +2,9 @@
 
 ## Publish progress made easy
 
-It's actually quite easy to deal with progress reports when you let **AndroidAnnotations** handle thread related boilerplate code. Here is a simple example :
+It's actually quite easy to deal with progress reports when you let **AndroidAnnotations** handle thread related boilerplate code.
 
+Here is a simple example:
 ```java
 @EActivity
 public class MyActivity extends Activity {
