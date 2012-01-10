@@ -17,6 +17,14 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 
 ## Our beloved Annotations
 
+### Enhanced components
+
+* How to enhance [Activities](Enhance Activities)
+* How to enhance [ViewGroups](Enhance Viewgroups)
+* How to enhance [Services](Enhance Services)
+* How to enhance [BroadcastReceiver](Enhance BroadcastReceivers)
+* How to enhance [custom classes](Enhance custom classes)
+
 ### Injecting stuff
 
 * How to inject [Layout and Views](LayoutAndViews)
