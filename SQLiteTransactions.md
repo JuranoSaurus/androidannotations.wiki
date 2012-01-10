@@ -1,3 +1,5 @@
+> Since AndroidAnnotations **1.0**
+
 ## @Transactional
 
 The `@Transactional` annotation indicates that an activity method is **transactional**, and therefore that a transaction will be **started before** the method is executed, and **committed afterwards**.
