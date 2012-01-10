@@ -46,8 +46,11 @@ The main.xml layout works as usual :
 	    />    
 </LinearLayout>
 ```
+
 3. Save the file (Eclipse will compile it, and generate a subclass of `MyActivity`, named `MyActivity_`)
+
 4. Register `MyActivity_` instead of `MyActivity` in your manifest :
+
 ```xml
 <activity android:name=".MyActivity_" />
 ```
