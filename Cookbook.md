@@ -27,7 +27,7 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 
 ### Injecting stuff
 
-* How to inject [Layout and Views](LayoutAndViews)
+* How to inject [Views](Injecting-Views)
 * How to inject your project [resources](Resources)
 * How to inject [intent extras](Extras) 
 * How to inject [Android System Services](SystemServices)
