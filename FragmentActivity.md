@@ -6,7 +6,7 @@ We plan to add specific support for fragments for the next release. If you need 
 
 > Since AndroidAnnotations **2.1**
 
-Activities containing Fragments should work normally with it.
+Activities containing Fragments should work perfectly with AndroidAnnotations.
 
 ```java
 @EActivity(R.id.main)
