@@ -1,3 +1,5 @@
+> Since AndroidAnnotations **1.0**
+
 All `@XXXRes` annotations indicate that an activity **field** should be injected with the corresponding [Android resource](http://developer.android.com/guide/topics/resources/index.html) from your `res` folder. The resource id can be set in the annotation parameter, ie `@StringRes(R.string.hello)`. 
 
 If the resource id is **not set**, the **name** of the field will be used. The field must not be private. 
