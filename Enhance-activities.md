@@ -1,6 +1,6 @@
-## @EActivity
-
 > Since AndroidAnnotations **1.0**
+
+## @EActivity
 
 The `@EActivity` annotation indicates that an activity is part of **AndroidAnnotations**. Its value parameter must be a valid **layout id**, that will be used as the [Content View](http://developer.android.com/reference/android/app/Activity.html#setContentView%28int%29) for the activity. The activity **must not** be final, and **can** be abstract.
 
