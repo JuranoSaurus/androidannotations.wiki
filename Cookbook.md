@@ -29,6 +29,7 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 * How to easily handle [clicks and other events](HandlingEvents)
 * How to stop worrying about [threads](WorkingWithThreads)
 * How to use typesafe [SharedPreferences](SharedPreferencesHelpers) 
+* How to use the simple [Rest API](Rest API)
 * How to combine [AndroidAnnotations with RoboGuice](RoboGuiceIntegration)
 * How to use the [Fragments API](FragmentActivity)
 * How to handle [SQLite Transactions](SQLiteTransactions)
