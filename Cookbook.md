@@ -32,10 +32,16 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 * How to inject [intent extras](Extras) 
 * How to inject [Android System Services](SystemServices)
 
+### Simple threading
+
+* How to stop worrying about [threads](WorkingWithThreads)
+* [Fork / Join](Fork Join) for the poor Android dev
+* [Publish progress](Publish Progress) made easy
+
 ### Other goodies
 
 * How to easily handle [clicks and other events](HandlingEvents)
-* How to stop worrying about [threads](WorkingWithThreads)
+
 * How to use typesafe [SharedPreferences](SharedPreferencesHelpers) 
 * How to use the simple [Rest API](Rest API)
 * How to combine [AndroidAnnotations with RoboGuice](RoboGuiceIntegration)
