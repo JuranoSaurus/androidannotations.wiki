@@ -8,7 +8,6 @@ It's actually quite easy to deal with progress reports when you let **AndroidAnn
 @EActivity
 public class MyActivity extends Activity {
 
-
   @Background
   void doSomeStuffInBackground() {
     publishProgress(0);
@@ -22,7 +21,6 @@ public class MyActivity extends Activity {
   void publishProgress(int progress) {
     // Update progress views
   }
-
 
 }
 ```
