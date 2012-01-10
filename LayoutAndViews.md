@@ -1,3 +1,5 @@
+> Since AndroidAnnotations **1.0**
+
 ## @ViewById
 
 The `@ViewById` annotation indicates that an activity **field** should be bound with the corresponding View component from the layout. It is the same as calling the [findViewById()](http://developer.android.com/reference/android/app/Activity.html#findViewById%28int%29) method. The view id can be set in the annotation parameter, ie `@ViewById(R.id.myTextView)`. If the view id is not set, the name of the field will be used. The field **must not** be private.
