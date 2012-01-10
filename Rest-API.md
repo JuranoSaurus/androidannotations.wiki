@@ -1,3 +1,5 @@
+> Since AndroidAnnotations **2.3**
+
 Nothing much there yet, waiting for @a-thomas to write docs :)
 
 Meanwhile, here is an example of a REST interface:
