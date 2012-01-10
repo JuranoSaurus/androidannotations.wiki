@@ -10,7 +10,9 @@ Usage example:
 ```java
 @EActivity
 public class MyActivity extends Activity {
+
   @SystemService
   NotificationManager notificationManager;
+
 }
 ```
