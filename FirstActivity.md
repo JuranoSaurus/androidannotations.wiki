@@ -46,14 +46,16 @@ The main.xml layout works as usual :
 	    />    
 </LinearLayout>
 ```
+
 * Save the file (Eclipse will compile it, and generate a subclass of `MyActivity`, named `MyActivity_`)
+
 * Register `MyActivity_` instead of `MyActivity` in your manifest :
 
 ```xml
 <activity android:name=".MyActivity_" />
 ```
 
-You should **always** register your activity with a `_` suffix in the Android Manifest. This is because **AndroidAnnotations** generates **a subclass** for each annotated activity. It has the same package and name, plus a `_` suffix.
+You should **always** register your activity with a `_` suffix in the Android Manifest. This is because **AndroidAnnotations** generates a **subclass** for each annotated activity. It has the same package and name, plus a `_` suffix.
 
 Don't worry too much though, **AndroidAnnotations** will tell you if you forget to register your activities in the `AndroidManifest.xml`.
 
