@@ -17,7 +17,7 @@ Prerequisites
 
 * if you don't already have a **build.xml**, you can easily generate it: 
 ```bash
-android update project --path="$PROJECT_ROOT$"
+android update project --path "$PROJECT_ROOT$"
 ```
 
 How to
