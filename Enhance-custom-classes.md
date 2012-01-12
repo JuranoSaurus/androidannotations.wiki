@@ -4,7 +4,7 @@ Documentation needed!
 
 Meanwhile, have a look at `@Enhanced`.
 
-## @Enhanced
+## Enhancing custom classes
 
 You can use annotations in a class that is not a standard Android component (such as an Activity, a Service).
 
@@ -17,7 +17,7 @@ public class MyClass {
 }
 ```
 
-## @Inject
+## Injecting enhanced classes
 
 To use this enhanced class in another enhanced class or in an enhanced Android component, use `@Inject`:
 
