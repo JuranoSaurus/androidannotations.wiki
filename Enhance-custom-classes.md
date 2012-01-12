@@ -6,7 +6,9 @@ Meanwhile, have a look at `@Enhanced`.
 
 ## @Enhanced
 
-You can use annotations in a class that is not a standard Android component (such as an Activity, a Service). You just need to annotate it with `@Enhanced`:
+You can use annotations in a class that is not a standard Android component (such as an Activity, a Service).
+
+You just need to annotate it with `@Enhanced`:
 
 ```java
 @Enhanced
