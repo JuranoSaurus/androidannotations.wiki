@@ -31,7 +31,7 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 * How to inject your project [resources](Resources)
 * How to inject [intent extras](Extras) 
 * How to inject [Android System Services](SystemServices)
-* How to inject [Html text](Injecting Html) in `TextView`s
+* How to inject [Html text](Injecting Html) in TextViews
 
 ### Simple threading
 
