@@ -10,7 +10,7 @@ Read the [Cookbook](wiki/Cookbook).
 Have a look at the [Release Notes](wiki/ReleaseNotes).
 
 ## Want the list of all available annotations?
-Read [the sources](https://github.com/excilys/androidannotations/tree/develop/AndroidAnnotations/androidannotations/src/main/java/com/googlecode/androidannotations/annotations)!
+Read [the sources](https://github.com/excilys/androidannotations/tree/develop/AndroidAnnotations/androidannotations/src/main/java/com/googlecode/androidannotations/annotations)
 
 
 ## Having questions?
