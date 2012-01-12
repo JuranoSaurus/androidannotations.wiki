@@ -1,9 +1,5 @@
 > Since AndroidAnnotations **2.3**
 
-Documentation needed!
-
-Meanwhile, have a look at `@Enhanced`.
-
 ## Enhancing custom classes
 
 You can use annotations in a class that is not a standard Android component (such as an Activity, a Service).
@@ -43,5 +39,43 @@ public class MyActivity extends Activity {
 ```
 
 ## Supported annotations
+
+You can use most AA annotations in an `@Enhanced` class:
+
+```java
+@Enhanced
+public class MyClass {
+
+  @SystemService
+  NotificationManager notificationManager;
+
+  @UiThread
+  void updateUI() {
+
+  }
+
+}
+```
+
+### View related annotations
+
+You can use view related annotations ([@View](Injecting Views), [@Click](HandlingEvents)...) in your `@Enhanced` class:
+
+```java
+@Enhanced
+public class MyClass {
+
+  @ViewById
+  TextView myTextView;
+
+  @Click(R.id.myButton)
+  void handleButtonClick() {
+
+  }
+
+}
+```
+
+Notice that this will only work if the root Android component that depends on `MyClass` is an activity with a layout that contains the needed views. Otherwise, `myTextView` will be null, and `handleButtonClick()` will never be called.
 
 ## @RootContext
