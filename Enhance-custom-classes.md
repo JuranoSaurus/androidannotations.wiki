@@ -38,6 +38,8 @@ public class MyActivity extends Activity {
 }
 ```
 
+> Please note that there is currently no notion of scope (singleton, prototype, context scope). This means that you **always get a new instance** when you use @Inject on a field.
+
 ## Supported annotations
 
 You can use most AA annotations in an `@Enhanced` class:
