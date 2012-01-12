@@ -1,6 +1,6 @@
 > Since AndroidAnnotations **2.3**
 
-**Not implemented yet**
+> **Feature not implemented yet**
 
 You can enhance an Android Service with the `@EService` annotation:
 
