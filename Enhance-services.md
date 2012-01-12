@@ -26,8 +26,8 @@ public class MyService extends IntentService {
   @RestService
   MyService myService;
 
-  public HelloIntentService() {
-      super("HelloIntentService");
+  public MyService() {
+      super(MyService.class.getSimpleName());
   }
 
   @Override
