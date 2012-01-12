@@ -28,6 +28,6 @@ public class MyContentProvider extends ContentProvider {
     Toast.makeText(getApplicationContext(), "Hello World!", Toast.LENGTH_LONG).show();
   }
 
- // ...
+  // ...
 }
 ```
