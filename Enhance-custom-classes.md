@@ -78,4 +78,29 @@ public class MyClass {
 
 Notice that this will only work if the root Android component that depends on `MyClass` is an activity with a layout that contains the needed views. Otherwise, `myTextView` will be null, and `handleButtonClick()` will never be called.
 
-## @RootContext
+## Injecting the root context
+
+You can inject the root Android component that depends on your `@Enhanced` class, using the `@RootContext` annotation. Please notice that it only gets injected if the context has the right type.
+
+```java
+@Enhanced
+public class MyClass {
+
+  @RootContext
+  Context context;
+
+  // Only injected if the root context is an activity
+  @RootContext
+  Activity activity;
+
+  // Only injected if the root context is a service
+  @RootContext
+  Service service;
+
+  // Only injected if the root context is an instance of MyActivity
+  @RootContext
+  MyActivity myActivity;
+
+}
+```
+
