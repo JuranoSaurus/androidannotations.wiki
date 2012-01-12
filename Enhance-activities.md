@@ -2,7 +2,7 @@
 
 ## @EActivity
 
-The `@EActivity` annotation indicates that an activity is part of **AndroidAnnotations**. Its value parameter must be a valid **layout id**, that will be used as the [Content View](http://developer.android.com/reference/android/app/Activity.html#setContentView%28int%29) for the activity. The activity **must not** be final, and **can** be abstract.
+The `@EActivity` annotation indicates that an activity will be enhanced by **AndroidAnnotations**. Its value parameter must be a valid **layout id**, that will be used as the [Content View](http://developer.android.com/reference/android/app/Activity.html#setContentView%28int%29) for the activity.
 
 You can leave the value parameter empty, which means that no content view will be set. You will probably want to set the content view yourself in the `onCreate()` method, before the binding is done.
 
