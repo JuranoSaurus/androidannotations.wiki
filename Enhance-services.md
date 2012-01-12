@@ -4,12 +4,12 @@
 
 You can enhance an Android Service with the `@EService` annotation:
 
-``` java
+```java
 @EService
 public class MyService extends Service {
 
 }
-````
+```
 
 You can then start using most AA annotations, except the ones related to views and extras:
 
@@ -42,4 +42,4 @@ public class MyService extends IntentService {
     Toast.makeText(getApplicationContext(), "Hello World!", Toast.LENGHT_LONG).show();
   }
 }
-````
+```
