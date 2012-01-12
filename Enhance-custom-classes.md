@@ -17,12 +17,31 @@ public class MyClass {
 }
 ```
 
-This will generate `MyClass_`, and you can get instances of this class by calling the static factory method `getInstance(Context)`:
+## @Inject
+
+To use this enhanced class in another enhanced class or in an enhanced Android component, use `@Inject`:
 
 ```java
-MyClass myObject = MyClass_.getInstance(context);
+@Enhanced
+public class MyOtherClass {
+
+  @Inject
+  MyClass myClass;
+
+}
 ```
 
-## @Inject
+Notice how you can chain dependencies:
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @Inject
+  MyOtherClass myOtherClass;
+
+}
+```
+
+## Supported annotations
 
 ## @RootContext
