@@ -17,7 +17,7 @@ public class MyClass {
 }
 ```
 
-This will generate `MyClass_`, and you can get instances of this class by calling the factory method `getInstance()`:
+This will generate `MyClass_`, and you can get instances of this class by calling the static factory method `getInstance(Context)`:
 
 ```java
 MyClass myObject = MyClass_.getInstance(context);
