@@ -46,6 +46,7 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 
 * How to use typesafe [SharedPreferences](SharedPreferencesHelpers) 
 * How to use the simple [Rest API](Rest API)
+* How to [trace the execution of your code](Trace-Method-Execution)
 * How to combine [AndroidAnnotations with RoboGuice](RoboGuiceIntegration)
 * How to use the [Fragments API](FragmentActivity)
 * How to handle [SQLite Transactions](SQLiteTransactions)
