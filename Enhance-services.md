@@ -4,7 +4,7 @@
 
 You can enhance an Android Service with the `@EService` annotation:
 
-```java
+``` java
 @EService
 public class MyService extends Service {
 
