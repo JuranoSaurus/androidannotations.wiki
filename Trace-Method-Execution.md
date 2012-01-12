@@ -4,7 +4,7 @@ The `@Trace` annotation allows you to trace the execution of a method by writing
 
 The method must not be private.
 
-Usage examples :
+Usage examples:
 
 ```java
 @Trace
@@ -13,7 +13,7 @@ void doWork() {
 }
 ```
 
-Will generate those log entries :
+Will generate those log entries:
  
 ```
 I/TracedMethodActivity(  302): Entering [void doWork() ]
@@ -39,7 +39,7 @@ public void doWork() {
 ```
 
 
-You can also specify the tag and the level of the log message : 
+You can also specify the tag and the level of the log message: 
 
 ```java
 @Trace(tag="CustomTag", level=Log.WARN)
