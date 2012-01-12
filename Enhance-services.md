@@ -39,7 +39,7 @@ public class MyService extends IntentService {
 
   @UiThread
   void showToast() {
-    Toast.makeText(getApplicationContext(), "Hello World!", Toast.LENGHT_LONG).show();
+    Toast.makeText(getApplicationContext(), "Hello World!", Toast.LENGTH_LONG).show();
   }
 }
 ```
