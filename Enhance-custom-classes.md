@@ -104,3 +104,14 @@ public class MyClass {
 }
 ```
 
+In the `MyClass` instance referenced by the following activity, the `service` field of `MyClass` (see above) will be `null`.
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @Inject
+  MyClass myClass;
+
+}
+```
+```
