@@ -118,3 +118,30 @@ public class MyActivity extends Activity {
 
 }
 ```
+
+## Executing code after dependency injection
+ 
+When the constructor of your `@Enhanced` annotated class is called, it's fields have not been injected yet.
+If you need to execute code at build time, after dependency injection, you should use the `@AfterInject` annotation on some methods.
+
+```java
+@Enhanced
+public class MyClass {
+
+  @SystemService
+  NotificationManager notificationManager;
+
+  @Inject
+  MyOtherClass dependency;
+
+  public MyClass() {
+    // notificationManager and dependency are null
+  }
+
+  @AfterInject
+  public void doSomethingAfterInjection() {
+    // notificationManager and dependency are set
+  }
+
+}
+```
