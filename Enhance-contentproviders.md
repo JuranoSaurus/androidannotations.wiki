@@ -25,7 +25,7 @@ public class MyContentProvider extends ContentProvider {
 
   @UiThread
   void showToast() {
-    Toast.makeText(getApplicationContext(), "Hello World!", Toast.LENGTH_LONG).show();
+    Toast.makeText(getContext().getApplicationContext(), "Hello World!", Toast.LENGTH_LONG).show();
   }
 
   // ...
