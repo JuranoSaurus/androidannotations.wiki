@@ -52,3 +52,5 @@ public class MyActivity extends Activity {
 
 }
 ```
+
+This works because we are joining the work in the UiThread, which is always the same thread.
