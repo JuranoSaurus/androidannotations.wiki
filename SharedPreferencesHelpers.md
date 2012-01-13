@@ -41,13 +41,29 @@ public class MyActivity extends Activity {
 You can then start using it:
 
 ```java
+// Simple edit
 myPrefs.name().put("John");
-myPrefs.edit() //
-                                .name() //
-                                .put("John") //
-                                .age() //
-                                .put(42) //
-                                .apply();
+
+// Batch edit
+myPrefs.edit()
+  .name()
+  .put("John")
+  .age()
+  .put(42)
+  .apply();
+
+// Preference clearing:
+myPrefs.clear();
+
+// Check if a value exists:
+boolean nameExists = myPrefs.name().exists();
+
+// Reading a value
+long lastUpdated = myPrefs.lastUpdated().get();
+
+// Reading a value and providing a fallback default value
+long now = System.currentTimeMillis();
+long lastUpdated = myPrefs.lastUpdated().getOr(now);
 ```
 
 > Please note that shared prefs can only be used in activities, due to some compiler specific hairy bugs. If you really think you'd need to use them in another kind of component, please let us know by [raising an issue](https://github.com/excilys/androidannotations/issues). 
