@@ -10,29 +10,31 @@ Here is a simple way to implement this, thanks to `@Background` and `@UiThread`.
 @EActivity
 public class MyActivity extends Activity {
 
+  // Instances should only be accessed from the UI Thread to guarantee thread safety
   static class ResultHolder {
     ResultA resultA;
     ResultB resultB;
   } 
-
-  @UiThread
-  void someForkableWork() {
+ 
+  // Multiple clicks will start multiple distinguished computations
+  @Click(R.id.myButton)
+  void startForkableComputation() {
     ResultHolder resultHolder = new ResultHolder();
-    doStuffA(resultHolder);
-    doStuffB(resultHolder);
+    computeResultA(resultHolder);
+    computeResultA(resultHolder);
   }
 
   @Background
-  void doStuffA(ResultHolder resultHolder) {
+  void computeResultA(ResultHolder resultHolder) {
     ResultA resultA = new ResultA();
-    // Do some stuff
+    // Do some stuff with resultA
     joinWork(resultHolder, resultA, null);
   }
 
   @Background
-  void doStuffB(ResultHolder resultHolder) {
+  void computeResultB(ResultHolder resultHolder) {
     ResultB resultB = new ResultB();
-    // Do some stuff
+    // Do some stuff with resultB
     joinWork(resultHolder, null, resultB);
   }
 
@@ -45,7 +47,7 @@ public class MyActivity extends Activity {
       return;
     }
 
-    // Do some stuff on the Ui thread with the results
+    // Show the results on the UI Thread
   }
 
 }
