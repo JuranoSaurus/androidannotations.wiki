@@ -33,3 +33,6 @@ void doWork() {
 W/CustomTag(  533): Entering [void doWork() ]
 W/CustomTag(  533): Exiting [void doWork() ], duration in ms: 1001
 ```
+
+You can disable the code generation for this annotation by passing an option to the annotation processor when javac is invoked : 
+`javac -Atrace=false ...`
