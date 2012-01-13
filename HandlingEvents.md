@@ -74,6 +74,19 @@ Currently, **AndroidAnnotations** supports the following [events](http://develop
  * [Clicks](http://developer.android.com/reference/android/view/View.OnClickListener.html) with `@Click`
  * [Long clicks](http://developer.android.com/reference/android/view/View.OnLongClickListener.html) with `@LongClick`
  * [Touches](http://developer.android.com/reference/android/view/View.OnTouchListener.html) with `@Touch`
+
+## AdapterView events
+
+You can bind methods to handle events on items in an AdapterView: 
+
  * [Item clicks](http://developer.android.com/reference/android/widget/AdapterView.OnItemClickListener.html) with `@ItemClick`
  * [Long item clicks](http://developer.android.com/reference/android/widget/AdapterView.OnItemLongClickListener.html) with `@LongItemClick`
  * [Item selection](http://developer.android.com/reference/android/widget/AdapterView.OnItemSelectedListener.html) with `@ItemSelect`
+
+`@ItemClick` and `@LongItemClick` may have one parameter. This parameter can be of any type, it's the object retrieved when calling `adapter.getItem(position)`.
+
+`@ItemSelect` may have one or two parameters. The first parameter must be a boolean, and the second is the object from the adapter, at the selected position.
+
+> Since AndroidAnnotations **2.3**
+
+> For `@ItemClick`, `@LongItemClick` and `@ItemSelect`, if the parameter is of type `int`, then the **position** is given instead of the object coming from the adapter.
