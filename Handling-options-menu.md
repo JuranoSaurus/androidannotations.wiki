@@ -9,7 +9,7 @@ Both annotations can be used independently.
 
 Here is a simple example on how to use them:
 
-```
+```java
 @EActivity
 @OptionsMenu(R.menu.my_menu)
 public class MyActivity extends Activity {
