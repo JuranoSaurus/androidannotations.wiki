@@ -55,4 +55,4 @@ public class MyActivity extends Activity {
 
 This works because we are joining the work in the Ui Thread, which is always the same thread. We also ensure that we always access `ResultHolder` from the Ui Thread.
 
-> Note by [@pyricau](http://github.com/pyricau): although I'm quite sure everything here is right and safe, I just received **Java Concurrency in Practice** from Amazon, so I'll read it with that use case in mind :) .
+> Note by [@pyricau](http://github.com/pyricau): although I'm quite sure everything here is right and safe, I just received **Java Concurrency in Practice** from Amazon, so I'll read it with this *fork / join* use case in mind!
