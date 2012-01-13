@@ -10,35 +10,42 @@ Here is a simple way to implement this, thanks to `@Background` and `@UiThread`.
 @EActivity
 public class MyActivity extends Activity {
 
-  static class Counter {
-    int i;
+  static class ResultHolder {
+    ResultA resultA;
+    ResultB resultB;
   } 
 
+  @UiThread
   void someForkableWork() {
-    Counter c = new Counter();
-    doStuffA(c);
-    doStuffB(c);
+    ResultHolder resultHolder = new ResultHolder();
+    doStuffA(resultHolder);
+    doStuffB(resultHolder);
   }
 
   @Background
-  void doStuffA(Counter c) {
+  void doStuffA(ResultHolder resultHolder) {
+    ResultA resultA = new ResultA();
     // Do some stuff
-    joinWork(c);
+    joinWork(resultHolder, resultA, null);
   }
 
   @Background
-  void doStuffB(Counter c) {
+  void doStuffB(ResultHolder resultHolder) {
+    ResultB resultB = new ResultB();
     // Do some stuff
-    joinWork(c);
+    joinWork(resultHolder, null, resultB);
   }
 
   @UiThread
-  void joinWork(Counter c) {
-    if (++c.i < 2) {
+  void joinWork(ResultHolder resultHolder, ResultA resultA, ResultB resultB) {
+    resultHolder.resultA = resultA;
+    resultHolder.resultB = resultB;
+
+    if (resultHolder.resultA == null || resultHolder.resultB == null) {
       return;
     }
 
-    // Do some stuff on the Ui thread
+    // Do some stuff on the Ui thread with the results
   }
 
 }
