@@ -43,7 +43,7 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 ### Other goodies
 
 * How to easily handle [clicks and other events](HandlingEvents)
-
+* How to simplify handling of [Options Menu](Handling Options Menu)
 * How to use typesafe [SharedPreferences](SharedPreferencesHelpers) 
 * How to use the simple [Rest API](Rest API)
 * How to [trace the execution of your code](Trace-Method-Execution)
