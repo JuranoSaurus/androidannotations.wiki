@@ -6,15 +6,17 @@ If you want to inject HTML text in a `TextView` (may it be to format it or becau
 * `@HtmlRes`
 
 ## @HtmlRes
-This annotation acts as [@StringRes](Resources) and adds a call to `HTML.fromHtml`:
+This annotation acts as [@StringRes](Resources) (retrieves a `String` resource) and wraps the result with a call to `HTML.fromHtml`:
 
 ```java
-@Enhanced
+@EActivity
 public class MyActivity extends Activity {
 
+  // Injects R.string.hello_html
   @HtmlRes(R.string.hello_html)
   Spanned myHelloString;
 
+  // Also injects R.string.hello_html
   @HtmlRes
   CharSequence helloHtml;
 
@@ -24,35 +26,22 @@ public class MyActivity extends Activity {
 >Note that `Spanned` implements `CharSequence`, thus you can use both for a `@HtmlRes`.
 
 ## @FromHtml
-This annotation must be used on a `TextView` with `@ViewById`. The purpose of this annotation is to set HTML text in a TextView:
+This annotation must be used on a `TextView` already annotated with `@ViewById`. The purpose of this annotation is to set HTML text in a TextView:
 
 ```java
-@ViewById(R.id.my_text_view)
-@FromHtml(R.string.hello_html)
-TextView textView;
+@EActivity
+public class MyActivity extends Activity {
 
-@ViewById
-@FromHtml
-TextView someView;
-```
+  @ViewById(R.id.my_text_view)
+  @FromHtml(R.string.hello_html)
+  TextView textView;
 
-Equivalent boilerplate code:
+  // Injects R.string.goodbye into the R.id.goodbye view
+  @ViewById
+  @FromHtml
+  TextView goodbye;
 
-```java
-TextView textView;
-
-TextView someView;
-
-@Override
-public void onCreate(Bundle savedInstanceState) {
-    [...]
-    textView = ((TextView) findViewById(id.my_text_view));
-    someView = ((TextView) findViewById(id.someView));
-    if (textView!= null) {
-        textView.setText(Html.fromHtml(getString(string.hello_html)));
-    }
-    if (someView!= null) {
-        someView.setText(Html.fromHtml(getString(string.someView)));
-    }
 }
 ```
+
+
