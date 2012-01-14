@@ -10,40 +10,14 @@ The field **must not** be private. The extra can be of any type.
 
 Usage example:
 ```java
-@Extra("my_string_extra")
-String myMessage;
+@EActivity
+public class MyActivity extends Activity {
+
+  @Extra("my_string_extra")
+  String myMessage;
 	
-@Extra("my_date_extra")
-Date myDateExtraWithDefaultValue = new Date();
-```
+  @Extra("my_date_extra")
+  Date myDateExtraWithDefaultValue = new Date();
 
-Equivalent boilerplate code:
-
-```java
-String myMessage;
-	
-Date myDateExtraWithDefaultValue = new Date();
-
-@Override
-public void onCreate(Bundle savedInstanceState) {
-    [...]
-    Intent intent = getIntent();
-    Bundle extras = intent.getExtras();
-
-    if (extras.containsKey("my_string_extra")) {
-        try {
-            myMessage = (String) extras.get("my_string_extra");
-        } catch (ClassCastException e) {
-            Log.e(TAG, "Could not cast extra to expected type, the field is left to its default value", e);
-        }
-    }
-
-    if (extras.containsKey("my_date_extra")) {
-        try {
-            myDateExtraWithDefaultValue = (Date) extras.get("my_date_extra");
-        } catch (ClassCastException e) {
-            Log.e(TAG, "Could not cast extra to expected type, the field is left to its default value", e);
-        }
-    }
 }
 ```
