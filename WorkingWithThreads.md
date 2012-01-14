@@ -19,10 +19,6 @@ void someBackgroundWork(String aParam, long anotherParam) {
     [...]
 }
 ```
-void someBackgroundWork(String aParam, long anotherParam) {
-    [...]
-}
-```
 
 >In fact, `@Background` is not strictly equivalent to the previous code : we use a shared cached [thread pool executor](http://download.oracle.com/javase/1.5.0/docs/api/java/util/concurrent/Executors.html#newCachedThreadPool%28%29) to prevent creating too much threads.
 
