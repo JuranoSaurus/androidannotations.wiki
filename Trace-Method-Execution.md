@@ -1,4 +1,4 @@
-> Since AndroidAnnotations 2.2
+> Since AndroidAnnotations **2.2**
 
 The `@Trace` annotation allows you to trace the execution of a method by writing log entries.
 
@@ -13,7 +13,7 @@ void doWork() {
 }
 ```
 
-Will generate those log entries:
+Will generate the following log entries:
  
 ```
 I/TracedMethodActivity(  302): Entering [void doWork() ]
@@ -34,5 +34,7 @@ W/CustomTag(  533): Entering [void doWork() ]
 W/CustomTag(  533): Exiting [void doWork() ], duration in ms: 1001
 ```
 
-You can disable the code generation for this annotation by passing an option to the annotation processor when javac is invoked : 
+You can disable `@Trace` related code at compile by passing an option to the annotation processor when javac is invoked : 
 `javac -Atrace=false ...`
+
+It can also be added in Eclipse as an annotation processor parameter, in **Project Properties** > **Java Compiler** > **Annotation Processing** > **Processor options** > **New** with **key** `trace` and **value** `false`.
