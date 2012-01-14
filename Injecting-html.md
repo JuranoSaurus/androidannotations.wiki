@@ -5,6 +5,14 @@ If you want to inject HTML text in a `TextView` (may it be to format it or becau
 * `@FromHtml`
 * `@HtmlRes`
 
+Let's say you have the following string resource:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hello_html"><![CDATA[Hello <b>World</b>!]]></string>
+</resources>
+```
+
 ## @HtmlRes
 This annotation acts as [@StringRes](Resources) (retrieves a `String` resource) and wraps the result with a call to `HTML.fromHtml`:
 
@@ -36,10 +44,10 @@ public class MyActivity extends Activity {
   @FromHtml(R.string.hello_html)
   TextView textView;
 
-  // Injects R.string.goodbye into the R.id.goodbye view
+  // Injects R.string.hello_html into the R.id.hello_html view
   @ViewById
   @FromHtml
-  TextView goodbye;
+  TextView helloHtml;
 
 }
 ```
