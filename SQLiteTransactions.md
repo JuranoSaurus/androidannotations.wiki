@@ -17,20 +17,3 @@ void doSomeDbWork(SQLiteDatabase db) {
     db.execSQL("Some SQL");
 }
 ```
-
-Equivalent boilerplate code:
-```java
-void doSomeDbWork(SQLiteDatabase db) {
-    db.beginTransaction();
-    try {
-        db.execSQL("Some SQL");
-        db.setTransactionSuccessful();
-        return ;
-    } catch (RuntimeException e) {
-        Log.e("TransactionalActivity", "Error in transaction", e);
-        throw e;
-    } finally {
-        db.endTransaction();
-    }
-}
-```
