@@ -14,7 +14,7 @@ Let's say you have the following string resource:
 ```
 
 ## @HtmlRes
-This annotation acts as [@StringRes](Resources) (retrieves a `String` resource) and wraps the result with a call to `HTML.fromHtml`:
+This annotation acts as [@StringRes](Resources) (retrieves a `String` resource) and wraps the result with a call to `HTML.fromHtml()`:
 
 ```java
 @EActivity
