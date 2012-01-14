@@ -2,14 +2,15 @@
 
 **AndroidAnnotations** works in a very simple way. It automatically adds an extra compilation step that generates source code, using the standard [Java Annotation Processing Tool](http://download.oracle.com/javase/6/docs/technotes/guides/apt/index.html).
 
-What source code ? For each `@EActivity` annotated activity, a subclass of this activity is generated, with the same name plus an underscore appended at the end.
+What source code ? For each enhanced class, for example each `@EActivity` annotated activity, a subclass of this activity is generated, with the same name plus an underscore appended at the end.
 
 For instance, the following class:
 ```java
 package com.some.company;
 @EActivity
 public class MyActivity extends Activity {
-[...]
+  // ...
+}
 ```
 
 Will generate the following subclass, in the same package but in another source folder:
@@ -17,7 +18,8 @@ Will generate the following subclass, in the same package but in another source 
 ```java
 package com.some.company;
 public final class MyActivity_ extends MyActivity {
-[...]
+  // ...
+}
 ```
 
 This subclass adds behavior to your activity by overriding some methods (for instance `onCreate()`), yet delegating the calls to super.
