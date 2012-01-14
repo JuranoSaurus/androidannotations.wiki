@@ -31,6 +31,6 @@ public final class MyActivity_ extends MyActivity
         }
         return super.onKeyDown(keyCode, event);
     }
-[...]
+
 }
 ```
