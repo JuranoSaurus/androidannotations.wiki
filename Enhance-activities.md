@@ -11,36 +11,22 @@ Usage example:
 ```java
 @EActivity(R.layout.main)
 public class MyActivity extends Activity {
-[...]
+
+  // ...
+
+}
 ```
-
-Equivalent boilerplate code:
-
-```java
-public class MyActivity extends Activity {
-    @Override
-    public void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        setContentView(R.layout.main);
-    }
-[...]
-```
-
 And without any layout id:
 
 ```java
 @EActivity
 public class MyListActivity extends ListActivity {
-[...]
-```
 
-Equivalent boilerplate code:
-
-```java
-public class MyListActivity extends ListActivity {
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        setContentView(R.layout.main);
     }
-[...]
+
+}
 ```
