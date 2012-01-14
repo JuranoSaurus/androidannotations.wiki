@@ -1,6 +1,6 @@
 ## @EFragment
 
-> Since AndroidAnnotations **2.3**
+> Planned for AndroidAnnotations **2.4**
 
 **Not implemented yet**
 
