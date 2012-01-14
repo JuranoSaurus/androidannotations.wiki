@@ -11,25 +11,15 @@ If you want to inject HTML text in a `TextView` (may it be to format it or becau
 This annotation acts as [@StringRes](Resources) and adds a call to `HTML.fromHtml`:
 
 ```java
-@HtmlRes(R.string.hello_html)
-Spanned myHelloString;
+@Enhanced
+public class MyActivity extends Activity {
 
-@HtmlRes
-CharSequence helloHtml;
-```
+  @HtmlRes(R.string.hello_html)
+  Spanned myHelloString;
 
-Equivalent boilerplate code:
+  @HtmlRes
+  CharSequence helloHtml;
 
-```java
-Spanned myHelloString;
-
-CharSequence hello;
-
-@Override
-public void onCreate(Bundle savedInstanceState) {
-    [...]
-    myHelloString = Html.fromHtml(getString(R.string.hello_html));
-    hello = Html.fromHtml(getString(R.string.hello_html));
 }
 ```
 
