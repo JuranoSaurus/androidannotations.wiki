@@ -16,7 +16,7 @@ public class MyActivity extends Activity {
     public void onBackPressed() {
         // Do something
     }
-[...]
+
 }
 ```
 Generates:
