@@ -1,7 +1,5 @@
 > Since AndroidAnnotations **2.2**
 
-How to inject Html text in TextViews? See `@HtmlRes` and `@FromHtml`.
-
 If you want to inject HTML text in a `TextView` (may it be to format it or because you love HTML), there are two annotations that can help you:
 
 * `@FromHtml`
