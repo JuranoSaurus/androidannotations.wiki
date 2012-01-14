@@ -26,45 +26,6 @@ void yetAnotherButton(View clickedView) {
 }
 ```
 
-Equivalent boilerplate code:
-
-```java
-@Override
-public void onCreate(Bundle savedInstanceState) {
-
-    View myButton = findViewById(R.id.myButton);
-    myButton.setOnClickListener(new OnClickListener() {
-        public void onClick(View v) {
-          myButtonWasClicked();
-        }
-    });
-
-    View anotherButton = findViewById(R.id.anotherButton);
-    anotherButton.setOnClickListener(new OnClickListener() {
-        public void onClick(View v) {
-          anotherButton();
-        }
-    });
-
-    View yetAnotherButton = findViewById(R.id.yetAnotherButton);
-    yetAnotherButton.setOnClickListener(new OnClickListener() {
-        public void onClick(View clickedView) {
-          yetAnotherButton(clickedView);
-        }
-    });
-}
-
-void myButtonWasClicked() {
-    [...]
-}
-void anotherButton() {
-    [...]
-}
-void yetAnotherButton(View clickedView) {
-    [...]
-}
-```
-
 ## Other events
 
 **AndroidAnnotations** supports other kind of events, and it works exactly as with `@Click`.
