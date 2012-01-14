@@ -12,8 +12,6 @@ Usage example:
 @EActivity(R.layout.main)
 public class MyActivity extends Activity {
 
-  // ...
-
 }
 ```
 And without any layout id:
