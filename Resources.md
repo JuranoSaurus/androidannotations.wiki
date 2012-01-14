@@ -10,24 +10,15 @@ The `@StringRes` annotation can be used to retrieve string resources.
 
 Usage example:
 ```java
-@StringRes(R.string.hello)
-String myHelloString;
+@EActivity
+public class MyActivity extends Activity {
 
-@StringRes
-String hello;
-```
+  @StringRes(R.string.hello)
+  String myHelloString;
 
-Equivalent boilerplate code:
-```java
-String myHelloString;
+  @StringRes
+  String hello;
 
-String hello;
-
-@Override
-public void onCreate(Bundle savedInstanceState) {
-    [...]
-    myHelloString = getString(R.string.hello);
-    hello = getString(R.string.hello);
 }
 ```
 
@@ -37,25 +28,13 @@ The `@ColorRes` annotation can be used to retrieve color resources.
 
 Usage example:
 ```java
-@ColorRes(R.color.backgroundColor)
-int someColor;
+@EActivity
+public class MyActivity extends Activity {
+  @ColorRes(R.color.backgroundColor)
+  int someColor;
 
-@ColorRes
-int backgroundColor;
-```
-
-Equivalent boilerplate code:
-```java
-int someColor;
-
-int backgroundColor;
-
-@Override
-public void onCreate(Bundle savedInstanceState) {
-    [...]
-    Resources resources = getResources();
-    someColor = resources.getColor(R.color.backgroundColor);
-    backgroundColor = resources.getColor(R.color.backgroundColor);
+  @ColorRes
+  int backgroundColor;
 }
 ```
 
@@ -65,27 +44,15 @@ public void onCreate(Bundle savedInstanceState) {
 
 Usage example:
 ```java
-@AnimationRes(R.anim.fadein)
-XmlResourceParser xmlResAnim;
+@EActivity
+public class MyActivity extends Activity {
+  @AnimationRes(R.anim.fadein)
+  XmlResourceParser xmlResAnim;
     
-@AnimationRes
-Animation fadein;
-```
-Equivalent boilerplate code:
-```java
-XmlResourceParser xmlResAnim;
-    
-Animation fadein;
-
-@Override
-public void onCreate(Bundle savedInstanceState) {
-    [...]
-    fadein = AnimationUtils.loadAnimation(this, R.anim.fadein);
-    Resources resources = getResources();
-    xmlResAnim = resources.getAnimation(R.anim.fadein);
+  @AnimationRes
+  Animation fadein;
 }
 ```
-
 
 ## Other @XXXRes
 
