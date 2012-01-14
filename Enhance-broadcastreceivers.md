@@ -1,7 +1,5 @@
 > Since AndroidAnnotations **2.3**
 
-> **Feature not implemented yet**
-
 You can enhance an Android BroadcastReceiver with the `@EReceiver` annotation:
 
 ```java
