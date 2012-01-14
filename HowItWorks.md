@@ -39,6 +39,22 @@ However, with **AndroidAnnotations**, the real activity that must be started is 
 startActivity(this, MyListActivity_.class);
 ```
 
+> Starting with AndroidAnnotations **2.3**, we provide static helpers to let you start the generated activities:
+
+```java
+// Starting the activity
+MyListActivity_.intent(context).start();
+
+// Building an intent from the activity
+Intent intent = MyListActivity_.intent(context).build();
+
+// You can provide flags
+MyListActivity_.intent(context).flags(FLAG_ACTIVITY_CLEAR_TOP).start();
+
+// You can even provide extras defined with @Extra in the activity
+MyListActivity_.intent(context).myDateExtra(someDate).start();
+```
+
 ## Is there any performance impact?
 The short answer is **no**. More on this subject in the [FAQ](FAQ#wiki-perf-impact).
 
