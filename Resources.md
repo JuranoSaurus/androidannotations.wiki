@@ -30,11 +30,13 @@ Usage example:
 ```java
 @EActivity
 public class MyActivity extends Activity {
+
   @ColorRes(R.color.backgroundColor)
   int someColor;
 
   @ColorRes
   int backgroundColor;
+
 }
 ```
 
@@ -46,11 +48,13 @@ Usage example:
 ```java
 @EActivity
 public class MyActivity extends Activity {
+
   @AnimationRes(R.anim.fadein)
   XmlResourceParser xmlResAnim;
     
   @AnimationRes
   Animation fadein;
+
 }
 ```
 
