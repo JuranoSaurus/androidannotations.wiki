@@ -21,7 +21,7 @@ public class MyActivity extends Activity {
   void startForkableComputation() {
     ResultHolder resultHolder = new ResultHolder();
     computeResultA(resultHolder);
-    computeResultA(resultHolder);
+    computeResultB(resultHolder);
   }
 
   @Background
@@ -40,8 +40,10 @@ public class MyActivity extends Activity {
 
   @UiThread
   void joinWork(ResultHolder resultHolder, ResultA resultA, ResultB resultB) {
-    resultHolder.resultA = resultA;
-    resultHolder.resultB = resultB;
+    if (resultA != null)
+      resultHolder.resultA = resultA;
+    if (resultB != null)
+      resultHolder.resultB = resultB;
 
     if (resultHolder.resultA == null || resultHolder.resultB == null) {
       return;
