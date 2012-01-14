@@ -60,4 +60,4 @@ MyListActivity_.intent(context).myDateExtra(someDate).start();
 ## Is there any performance impact?
 The short answer is **no**. More on this subject in the [FAQ](FAQ#wiki-perf-impact).
 
-Now that you get the basics, see how to bind the [layout & views](LayoutAndViews).
+Now that you get the basics, let's see how to [enhance Activities](Enhance%20Activities).
