@@ -19,21 +19,6 @@ void someBackgroundWork(String aParam, long anotherParam) {
     [...]
 }
 ```
-
-Equivalent boilerplate code:
-```java
-void myMethod() {
-    new Thread() {
-        public void run() {
-            try {
-                 someBackgroundWork("hello", 42);
-            } catch (RuntimeException e) {
-                Log.e(TAG, "A runtime exception was thrown while executing code in a background thread", e);
-            }
-        }
-    }.start();
-}
-
 void someBackgroundWork(String aParam, long anotherParam) {
     [...]
 }
@@ -59,25 +44,6 @@ void doInUiThread(String aParam, long anotherParam) {
 }
 ```
 
-Equivalent boilerplate code:
-```java
-void myMethod() {
-    runOnUiThread(new Runnable() {
-        public void run() {
-            try {
-                 doInUiThread("hello", 42);
-            } catch (RuntimeException e) {
-                Log.e(TAG, "A runtime exception was thrown while executing code in the ui thread", e);
-            }
-        }
-    });
-}
-
-void doInUiThread(String aParam, long anotherParam) {
-    [...]
-}
-```
-
 ## `@UiThreadDelayed`
 
 The `@UiThreadDelayed` annotation indicates that an activity **method** will run in the [ui thread](http://developer.android.com/guide/topics/fundamentals.html#threads), **after** the specified amount of time elapses.
@@ -96,24 +62,4 @@ void doInUiThreadDelayed(String aParam, long anotherParam) {
 }
 ```
 
-Equivalent boilerplate code:
-```java
-Handler handler = new Handler();
-
-void myMethod() {
-    handler.postDelayed(new Runnable() {
-        public void run() {
-            try {
-                 doInUiThreadDelayed("hello", 42);
-            } catch (RuntimeException e) {
-                Log.e(TAG, "A runtime exception was thrown while executing code in the ui thread", e);
-            }
-        }
-    }, 2000);
-}
-
-void doInUiThreadDelayed(String aParam, long anotherParam) {
-    [...]
-}
-```
 No more `AsyncTask<Param, Progress, Result>`!!
