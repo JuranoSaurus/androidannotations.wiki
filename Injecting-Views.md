@@ -7,25 +7,16 @@ The `@ViewById` annotation indicates that an activity **field** should be bound 
 Usage example:
 
 ```java
-@ViewById
-EditText myEditText;
 
-@ViewById(R.id.myTextView)
-TextView textView;
-```
+@EActivity
+public class MyActivity extends Activity {
 
-Equivalent boilerplate code:
+  // Injects R.id.myEditText
+  @ViewById
+  EditText myEditText;
 
-```java
-EditText myEditText;
-
-TextView textView;
-
-@Override
-public void onCreate(Bundle savedInstanceState) {
-    [...]
-    myEditText = (EditText) findViewById(R.id.myEditText);
-    textView = (TextView) findViewById(R.id.myTextView);
+  @ViewById(R.id.myTextView)
+  TextView textView;
 }
 ```
 
@@ -46,23 +37,6 @@ public class MyActivity extends Activity {
 
     @AfterViews
     void updateTextWithDate() {
-        myTextView.setText("Date: " + new Date());
-    }
-[...]
-```
-
-Equivalent boilerplate code:
-
-```java
-public class MyActivity extends Activity {
-
-    TextView myTextView;
-
-    @Override
-    public void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        setContentView(R.layout.main);
-        myTextView = (TextView) findViewById(R.id.myTextView);
         myTextView.setText("Date: " + new Date());
     }
 [...]
