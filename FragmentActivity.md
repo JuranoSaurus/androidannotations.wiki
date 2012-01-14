@@ -2,7 +2,7 @@
 
 > Planned for AndroidAnnotations **2.4**
 
-**Not implemented yet**
+> **Not implemented yet**
 
 We plan to add specific support for fragments for the next release.
 
