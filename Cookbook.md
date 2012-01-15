@@ -52,7 +52,7 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 * How to handle [SQLite Transactions](SQLiteTransactions)
 * How to handle [Android backward compatibility](Android-Backward-Compatibility)
 
-## Build and IDE
+## Build and IDE Recipes
 
 * How to configure [Eclipse](Eclipse-Project-Configuration) for AndroidAnnotations
 * How to configure [IntelliJ IDEA](IntelliJIDEA) for AndroidAnnotations
