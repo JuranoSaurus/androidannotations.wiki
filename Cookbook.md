@@ -15,7 +15,7 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 * [How AndroidAnnotations works](HowItWorks)
 * How to [troubleshoot](Troubleshooting) your AndroidAnnotation project
 
-## Our beloved Annotations
+## Annotation recipes
 
 ### Enhanced components
 
