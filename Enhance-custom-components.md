@@ -6,7 +6,7 @@
 
 If you notice that you're **duplicating** some parts of your layouts in different locations in your app, and that you're duplicating and calling the same methods **again and again** to control these parts, then a custom component can probably make your life **a lot easier** !
 
-![Custom component usage example](http://img267.imageshack.us/img267/603/evg.png)
+![Custom component usage example](http://img32.imageshack.us/img32/603/evg.png)
 
 ## How to create it ?
 
