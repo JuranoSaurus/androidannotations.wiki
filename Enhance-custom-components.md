@@ -139,4 +139,4 @@ public class Main extends Activity {
 }
 ```
 
-Most context related annotations are available in this ViewGroup, give it a try !
+Most AA annotations are available in an ```@EViewGroup```, **give it a try** !
