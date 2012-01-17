@@ -124,20 +124,19 @@ public class Main extends Activity {
 	@AfterViews
 	protected void init() {
 		
-		firstTitle.setTexts("decouple your code", //
+		firstTitle.setTexts("decouple your code",
 				"Hide the component logic from the code using it.");
 		
-		secondTitle.setTexts("write once, reuse anywhere", //
+		secondTitle.setTexts("write once, reuse anywhere",
 				"Declare you component in multiple " +
 				"places, just as easily as you " +
 				"would put a single basic View.");
 		
-		thirdTitle.setTexts("Let's get stated!",//
+		thirdTitle.setTexts("Let's get stated!",
 				"Let's see how AndroidAnnotations can make it easier!");
 	}
 
 }
 ```
 
-
-
+Most context related annotations are available in this ViewGroup, give it a try !
