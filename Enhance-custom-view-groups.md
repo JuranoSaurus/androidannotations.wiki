@@ -1,4 +1,4 @@
-> Since AndroidAnnotations **2.3**
+> Since AndroidAnnotations **2.2**
 
 # **@ViewGroup** is **the** annotation to use if you want to create [custom components](http://developer.android.com/guide/topics/ui/custom-components.html).
 
