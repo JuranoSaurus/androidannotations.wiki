@@ -52,10 +52,7 @@ As you can see I used some **RelativeLayout specific layout attributes** (*layou
 public class TitleWithSubtitle extends RelativeLayout {
 
 	@ViewById
-	protected TextView title;
-
-	@ViewById
-	protected TextView subtitle;
+	protected TextView title, subtitle;
 
 	public TitleWithSubtitle(Context context, AttributeSet attrs) {
 		super(context, attrs);
@@ -113,13 +110,7 @@ And because I'm using AA, I can just as easily get my custom components injected
 public class Main extends Activity {
 
 	@ViewById
-	protected TitleWithSubtitle firstTitle;
-
-	@ViewById
-	protected TitleWithSubtitle secondTitle;
-	
-	@ViewById
-	protected TitleWithSubtitle thirdTitle;
+	protected TitleWithSubtitle firstTitle, secondTitle, thirdTitle;
 
 	@AfterViews
 	protected void init() {
