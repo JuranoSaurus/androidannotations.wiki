@@ -21,7 +21,7 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 
 * How to enhance [Activities](Enhance Activities)
 * How to enhance [custom classes](Enhance custom classes)
-* How to enhance [custom view components](Enhance custom view components)
+* How to enhance [custom view groups](Enhance custom view groups)
 * How to enhance [Services](Enhance Services)
 * How to enhance [BroadcastReceiver](Enhance BroadcastReceivers)
 * How to enhance [ContentProviders](Enhance ContentProviders)
