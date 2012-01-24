@@ -6,7 +6,7 @@ Rest API works with an @Rest annotated interface. It's the entry point.
 In a common use, you should define a BASE_URI in @Rest annotation,
  
 ```java
-@Rest("http://company.com/ajax/services") //BASE_URI
+@Rest("http://company.com/ajax/services")
 public interface MyRestClient {
     @Get("/events")
     EventList getEvents();
