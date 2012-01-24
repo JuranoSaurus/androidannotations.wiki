@@ -3,7 +3,8 @@
 # Create your REST API interface
 ## @Rest
 Rest API works with an @Rest annotated interface. It's the entry point.
-In a common use, you should define a BASE_URI in @Rest annotation, 
+In a common use, you should define a BASE_URI in @Rest annotation,
+ 
 ```java
 @Rest("http://company.com/ajax/services") //BASE_URI
 public interface MyRestClient {
@@ -13,6 +14,7 @@ public interface MyRestClient {
 ```
 
 but you can omit the BASE_URI and define a complete URI on every methods.
+
 ```java
 @Rest
 public interface MyRestClient {
@@ -24,6 +26,7 @@ public interface MyRestClient {
 ## Placeholders
 You can add parameters in every URI except for URI in @Rest.
 You've to write parameters name in brackets and you **must** define all of them as parameters of your method.
+
 ```java
 @Get("/events/{year}/{location}")
 EventList getEvents(int year, String location);
@@ -45,18 +48,21 @@ EventList getEvents(String location); //Wrong, "year" must be define.
 Send a request with GET HTTP Method. The example shows you the different possible return types.
 
 Your method can return nothing,
+
 ```java
 @Get("/events/{id}")
 void getEvent(long id);
 ```
 
 or a representing class of the object contained in the HTTP response. The binding JSON/XML to Object is automatically done by the RestTemplate. You have just to add an Json Parser library in your Classpath (only Jackson or GSon).
+
 ```java
 @Get("/events/{id}")
 Event getEvent(long id);
 ```
 
 You can't return a List of Object but it's possible to return an Object containing a list of Object.
+
 ```java
 @Get("/events/{year}/{location}")
 EventList getEvents(String location, int year);
@@ -71,6 +77,7 @@ public class EventList {
 ```
 
 For example, whether you want check the Http header you can get the ResponseEntity, a Http Response representation.
+
 ```java
 @Get("/events/{year}/{location}")
 ResponseEntity<Event> getEvents(String location, int year);
@@ -81,6 +88,7 @@ ResponseEntity<Event> getEvents(String location, int year);
 Send a request with POST HTTP method.
 
 POST HTTP method is principally used to send object in order to add it. You've just to add a parameter representing the object in your annotated method. The return types are the same as @GET.
+
 ```java
 @Post("/events")
 public void addEvent(Event event);
@@ -102,6 +110,7 @@ public ResponseEntity<Event> addEvent(Event event);
 ```
 
 Of course, you can send a POST request without send any object, 
+
 ```java
 	@Post("/events")
 	public void addEvent();
@@ -112,6 +121,7 @@ Of course, you can send a POST request without send any object,
 Send a PUT HTTP Method request.
 
 @Put annotated methods **must** return void.
+
 ```java
 @Put("/events")
 public void updateEvent();
@@ -143,6 +153,7 @@ public void deleteEvent3(Event event, long id);
 ```
 ## @Options
 Send a OPTIONS HTTP Method request. Your method **must** return a set of HttpMethod.
+
 ```java
 @Options("/events")
 public Set<HttpMethod> getEventOptions();
@@ -155,6 +166,7 @@ public Set<HttpMethod> getEventOptions(String location, int year);
 ## @Head
 Send a HEAD HTTP Method request.
 @HEAD annotated methods **must** return HttpHeaders.
+
 ```java
 	@Head("/events")
 	public HttpHeaders getEventHeader();
@@ -167,6 +179,7 @@ Send a HEAD HTTP Method request.
 You can define the response format sent by your webservices (JSON, XML, TEXT, HTML...).
 
 @Accept can **only** be used on @Get and @Post methods.
+
 ```java
 @Get("/events/{id}")
 @Accept(MediaType.APPLICATION_JSON)
@@ -187,6 +200,7 @@ public interface MyService {
 
 # Use your REST API
 ## @RestService
+
 ```java
 @EActivity
 public class MyActivity extends Activity {
@@ -203,6 +217,7 @@ public class MyActivity extends Activity {
 ```
 
 # A Full REST API example
+
 ```java
 @Rest("http://company.com/ajax/services")
 // if defined, the url will be added as a prefix to every request
