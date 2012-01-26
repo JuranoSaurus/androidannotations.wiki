@@ -65,11 +65,7 @@ Your method can return nothing,
 void getEvent(long id);
 ```
 
-> TODO more on the data binding
-
-> TODO more on Spring Rest Template
-
-or a class representing the object contained in the HTTP response. The binding from JSON/XML to Object is automatically done by the RestTemplate. You just need to add a Json Parser library in your Classpath (only Jackson or GSon).
+or a class representing the object contained in the HTTP response. The binding from JSON/XML to Object is automatically done by the RestTemplate, please check the [related documentation](http://static.springsource.org/spring-android/docs/1.0.x/reference/htmlsingle/#rest-template-howtoget).
 
 ```java
 @Get("/events/{id}")
@@ -103,8 +99,6 @@ ResponseEntity<Event> getEvents(String location, int year);
 Send a request with POST HTTP method.
 
 The POST HTTP method is used to add objects to a REST resource. You only need to add a parameter representing the object to your annotated method. The allowed return types are the same as `@Get`.
-
-> TODO link to spring rest template doc
 
 ```java
 @Rest("http://company.com/ajax/services")
