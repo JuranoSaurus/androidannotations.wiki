@@ -2,18 +2,18 @@
 
 # Create your REST API interface
 ## @Rest
-Rest API works with an @Rest annotated interface. It's the entry point.
-In a common use, you should define a BASE_URI in @Rest annotation,
+The Rest API works with an `@Rest` annotated interface. It's the entry point.
+You will usually want to define a ROOT_URL in @Rest annotation,
  
-```java
-@Rest("http://company.com/ajax/services") //BASE_URI
+``` java
+@Rest("http://company.com/ajax/services") // ROOT_URL
 public interface MyRestClient {
     @Get("/events")
     EventList getEvents();
 }
 ```
 
-but you can omit the BASE_URI and define a complete URI on every methods.
+but you can omit the ROOT_URL and define a complete URL on each methods.
 
 ```java
 @Rest
