@@ -5,7 +5,7 @@
 The Rest API works with an `@Rest` annotated interface. It's the entry point.
 You will usually want to define a ROOT_URL in @Rest annotation,
  
-``` java
+```java
 @Rest("http://company.com/ajax/services") // ROOT_URL
 public interface MyRestClient {
     @Get("/events")
