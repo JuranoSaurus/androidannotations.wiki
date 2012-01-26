@@ -94,7 +94,7 @@ ResponseEntity<Event> getEvents(String location, int year);
 
 Send a request with POST HTTP method.
 
-The POST HTTP method is used to add objects to a REST resource. You only need to add a parameter representing the object to your annotated method. The allowed return types are the same as @GET.
+The POST HTTP method is used to add objects to a REST resource. You only need to add a parameter representing the object to your annotated method. The allowed return types are the same as `@Get`.
 
 > TODO link to spring rest template doc
 
@@ -117,7 +117,7 @@ public interface MyRestClient {
 }
 ```
 
-Of course, you can send a POST request without sending any object
+Of course, you can send a POST request without sending any entity.
 
 ```java
   @Post("/events")
@@ -128,82 +128,105 @@ Of course, you can send a POST request without sending any object
 
 Send a PUT HTTP Method request.
 
-@Put annotated methods **must** return void.
+`@Put` annotated methods **must** return void.
 
 ```java
-@Put("/events")
-public void updateEvent();
+@Rest("http://company.com/ajax/services")
+public interface MyRestClient {
 
-@Put("/events")
-public void updateEvent(Event event);
+  @Put("/events")
+  void updateEvent(Event event);
 
-@Put("/events/{id}")
-public void updateEvent(long id);
+  @Put("/events/{id}")
+  void updateEventById(Event event, long id);
 
-@Put("/events/{id}")
-public void updateEvent2(Event event, long id);
+  @Put("/events")
+  void updateEventNoEntity();
+
+  @Put("/events/{id}")
+  void updateEventNoEntityById(long id);
+
+}
 ```
 
 ## @Delete
 
-Send a DELETE HTTP Method request. Very close to the @Put annotation.
-@Delete annotated methods **must** return void.
+Send a DELETE HTTP Method request. Quite similar to the @Put annotation.
+`@Delete` annotated methods **must** return void.
 
 ```java
-@Delete("/events")
-public void deleteEvent();
+@Rest("http://company.com/ajax/services")
+public interface MyRestClient {
 
-@Delete("/events/{id}")
-public void deleteEvent2(long id);
+  @Delete("/events")
+  void deleteEvents();
 
-@Delete("/events/{id}")
-public void deleteEvent3(Event event, long id);
+  @Delete("/events/{id}")
+  void deleteEventById(long id);
+
+  @Delete("/events/{id}")
+  void deleteEventWithEntityById(Event event, long id);
+}
 ```
 ## @Options
 Send a OPTIONS HTTP Method request. Your method **must** return a set of HttpMethod.
 
 ```java
-@Options("/events")
-public Set<HttpMethod> getEventOptions();
+@Rest("http://company.com/ajax/services")
+public interface MyRestClient {
 
-OR
+  @Options("/events")
+  Set<HttpMethod> getEventOptions();
 
-@Options("/events/{year}/{location}")
-public Set<HttpMethod> getEventOptions(String location, int year);
+  @Options("/events/{year}/{location}")
+  Set<HttpMethod> getEventOptions(String location, int year);
+}
 ```
+
 ## @Head
 Send a HEAD HTTP Method request.
-@HEAD annotated methods **must** return HttpHeaders.
+`@Head` annotated methods **must** return `HttpHeaders`.
 
 ```java
-	@Head("/events")
-	public HttpHeaders getEventHeader();
+@Rest("http://company.com/ajax/services")
+public interface MyRestClient {
+
+  @Head("/events")
+  HttpHeaders getEventHeader();
 	
-	@Head("/events/{year}/{location}")
-	public HttpHeaders getEventHeader2(String location, int year);
+  @Head("/events/{year}/{location}")
+  HttpHeaders getEventHeader2(String location, int year);
+
+}
 ```
 
 ## @Accept
-You can define the response format sent by your webservices (JSON, XML, TEXT, HTML...).
+You can negotiate the response format expected by your REST client (JSON, XML, TEXT, HTML...).
 
-@Accept can **only** be used on @Get and @Post methods.
+`@Accept` can **only** be used on `@Get` and `@Post` methods.
 
 ```java
-@Get("/events/{id}")
-@Accept(MediaType.APPLICATION_JSON)
-Event getEvent(long id);
+@Rest("http://company.com/ajax/services")
+public interface MyRestClient {
 
-@Post("/entity")
-@Accept(MediaType.APPLICATION_XML)
-public Event addEvent(Event event);
+  @Get("/events/{id}")
+  @Accept(MediaType.APPLICATION_JSON)
+  Event getEvent(long id);
+
+  @Post("/entity")
+  @Accept(MediaType.APPLICATION_XML)
+  Event addEvent(Event event);
+
+}
 ```
-You can directly annotate the @Rest interface but only @Get and @Post will use it.
+You can directly annotate the `@Rest` interface but only `@Get` and `@Post` will use it.
 
 ```java
 @Rest("http://company.com/ajax/services")
 @Accept(MediaType.APPLICATION_XML)
 public interface MyService {
-[...]
+
+}
 ```
 
 # Use your REST API
