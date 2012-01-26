@@ -1,5 +1,13 @@
 > Since AndroidAnnotations **2.2**
 
+# Introduction
+
+The REST API allows you to quickly write REST clients using clean interfaces. 
+
+It is a wrapper around the great [Spring Android](http://www.springsource.org/spring-android) RestTemplate Module. As such, if you want to use the REST API, you should make sure that your application has the right [Jars/dependencies](http://static.springsource.org/spring-android/docs/1.0.x/reference/htmlsingle/#spring-android-maven) set.
+
+You should also read the Spring Android [RestTemplate Module Documentation](http://static.springsource.org/spring-android/docs/1.0.x/reference/htmlsingle/#rest-template), to know more about entity serialization / deserialization and how the RestTemplate works.
+
 # Create your REST API interface
 ## @Rest
 The Rest API works with an `@Rest` annotated interface. It's the entry point.
