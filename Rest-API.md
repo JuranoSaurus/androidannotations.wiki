@@ -29,7 +29,7 @@ You can add URL parameters (except for the ROOT_URL in `@Rest`).
 You need to write the parameter names in brackets and you **must** define them all as parameters of your method.
 
 ```java
-@Rest
+@Rest("http://company.com/ajax/services")
 public interface MyRestClient {
 
   // OK
@@ -94,33 +94,34 @@ ResponseEntity<Event> getEvents(String location, int year);
 
 Send a request with POST HTTP method.
 
-POST HTTP method is principally used to send object in order to add it. You've just to add a parameter representing the object in your annotated method. The return types are the same as @GET.
+The POST HTTP method is used to add objects to a REST resource. You only need to add a parameter representing the object to your annotated method. The allowed return types are the same as @GET.
+
+> TODO link to spring rest template doc
 
 ```java
-@Post("/events")
-public void addEvent(Event event);
+@Rest("http://company.com/ajax/services")
+public interface MyRestClient {
 
-OR
+  @Post("/events")
+  void addEvent(Event event);
 
-@Post("/events/{id}")
-public void addEvent(Event event, long id);
+  @Post("/events/{id}")
+  void addEventById(Event event, long id);
 
-OR
+  @Post("/events")
+  Event addAndReturnEvent(Event event);
 
-@Post("/events")
-public Event addEvent(Event event);
+  @Post("/events")
+  ResponseEntity<Event> addAndReturnResponseEntity(Event event);
 
-OR
-
-@Post("/events")
-public ResponseEntity<Event> addEvent(Event event);
+}
 ```
 
-Of course, you can send a POST request without send any object, 
+Of course, you can send a POST request without sending any object
 
 ```java
-	@Post("/events")
-	public void addEvent();
+  @Post("/events")
+  void addEvent();
 ```
 
 ## @Put
