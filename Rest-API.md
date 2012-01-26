@@ -25,28 +25,30 @@ public interface MyRestClient {
 ```
 
 ## Placeholders
-You can add parameters in every URI except for URI in @Rest.
-You've to write parameters name in brackets and you **must** define all of them as parameters of your method.
+You can add URL parameters (except for the ROOT_URL in `@Rest`).
+You need to write the parameter names in brackets and you **must** define them all as parameters of your method.
 
 ```java
-@Get("/events/{year}/{location}")
-EventList getEvents(int year, String location);
+@Rest
+public interface MyRestClient {
 
-OR
+  // OK
+  @Get("/events/{year}/{location}")
+  EventList getEventsByYearAndLocation(int year, String location);
 
-@Get("/events/{year}/{location}")
-EventList getEvents(String location, int year);
+  // OK
+  @Get("/events/{year}/{location}")
+  EventList getEventsByLocationAndYear(String location, int year);
 
-BUT NOT
-
-@Get("/events/{year}/{location}")
-EventList getEvents(String location); //Wrong, "year" must be define.
+  // WRONG
+  @Get("/events/{year}/{location}")
+  EventList getEventsByLocation(String location); // Wrong, "year" must be define.
+}
 ```
-
 
 ## @Get
 
-Send a request with GET HTTP Method. The example shows you the different possible return types.
+Send a request with GET HTTP Method. The example shows the different possible return types.
 
 Your method can return nothing,
 
@@ -55,14 +57,18 @@ Your method can return nothing,
 void getEvent(long id);
 ```
 
-or a representing class of the object contained in the HTTP response. The binding JSON/XML to Object is automatically done by the RestTemplate. You have just to add an Json Parser library in your Classpath (only Jackson or GSon).
+> TODO more on the data binding
+
+> TODO more on Spring Rest Template
+
+or a class representing the object contained in the HTTP response. The binding from JSON/XML to Object is automatically done by the RestTemplate. You just need to add a Json Parser library in your Classpath (only Jackson or GSon).
 
 ```java
 @Get("/events/{id}")
 Event getEvent(long id);
 ```
 
-You can't return a List of Object but it's possible to return an Object containing a list of Object.
+You currently can't return a parameterized class (such as `List<Event>`) but you can return an Object wrapping this parameterized class.
 
 ```java
 @Get("/events/{year}/{location}")
@@ -74,10 +80,10 @@ With
 ```java 
 public class EventList {
     private List<Event> events;
-[...]
+}
 ```
 
-For example, whether you want check the Http header you can get the ResponseEntity, a Http Response representation.
+You can also return a `ResponseEntity` parameterized by the expected result type, which gives you access to to the response context. For instance, it could be useful to check the HTTP headers of the response.
 
 ```java
 @Get("/events/{year}/{location}")
