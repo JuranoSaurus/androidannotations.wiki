@@ -3,7 +3,8 @@
 # Create your REST API interface
 ## @Rest
 The Rest API works with an `@Rest` annotated interface. It's the entry point.
-You will usually want to define a ROOT_URL in @Rest annotation,
+
+You will usually define a ROOT_URL in @Rest annotation,
  
 ```java
 @Rest("http://company.com/ajax/services") // ROOT_URL
