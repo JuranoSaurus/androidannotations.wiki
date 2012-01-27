@@ -1,3 +1,5 @@
+> Since AndroidAnnotations **2.3**
+
 ## Executing code after dependency injection
  
 If you need to execute code at build time, after dependency injection, you should use the `@AfterInject` annotation on some methods.
