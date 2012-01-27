@@ -49,4 +49,4 @@ public class MyActivity extends Activity {
 }
 ```
 
-> Please note that the view related injection are not done when `@AfterInject` methods are executed. You should use `@AfterViews` for such needs, see [Injecting Views](Injecting Views).
+> Please note that the view related injection hasn't occurred yet when `@AfterInject` methods are executed. You should use `@AfterViews` for such needs, see [Injecting Views](Injecting Views).
