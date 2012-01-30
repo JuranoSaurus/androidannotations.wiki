@@ -10,6 +10,41 @@ If you notice that you're **duplicating** some parts of your layouts in differen
 
 > Since AndroidAnnotations **2.3**
 
+Just create a new class that extends View, and annotate it with `@EView`. You can than start using annotations in this view:
+
+```java
+@EView
+public class CustomButton extends Button {
+
+        @App
+        MyApplication application;
+
+        @StringRes
+        String someStringResource;
+
+	public CustomButton(Context context, AttributeSet attrs) {
+		super(context, attrs);
+	}
+}
+```
+
+You can then start using it in your layouts (don't forget the **_**):
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <com.androidannotations.view.CustomButton_
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- ... -->
+
+</LinearLayout>
+```
 
 # Custom ViewGroups with **@EViewGroup**
 
