@@ -1,12 +1,20 @@
-> Since AndroidAnnotations **2.2**
-
-# **@ViewGroup** is **the** annotation to use if you want to create [custom components](http://developer.android.com/guide/topics/ui/custom-components.html).
+**@EView** and **@EViewGroup** are the annotations to use if you want to create [custom components](http://developer.android.com/guide/topics/ui/custom-components.html).
 
 ## Why should I use custom components ?
 
 If you notice that you're **duplicating** some parts of your layouts in different locations in your app, and that you're duplicating and calling the same methods **again and again** to control these parts, then a custom component can probably make your life **a lot easier** !
 
 ![Custom component usage example](http://img32.imageshack.us/img32/603/evg.png)
+
+# Custom Views with **@EView**
+
+> Since AndroidAnnotations **2.3**
+
+
+# Custom ViewGroups with **@EViewGroup**
+
+> Since AndroidAnnotations **2.2**
+
 
 ## How to create it ?
 
