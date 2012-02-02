@@ -14,10 +14,10 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 
 ### Main changes
 
-* Support for new Android components : Service, BroadcastReceiver, ContentProvider, Application
-* Support for annotating custom classes
-* Support for annotating custom Views
-* New `@AfterInject` annotation
+* Support for new Android components : [Service](Enhance Services), [BroadcastReceiver](Enhance BroadcastReceivers), [ContentProvider](Enhance ContentProviders), [Application](Enhancing-the-Application-class)
+* Support for annotating [custom classes](Enhance custom classes)
+* Support for annotating [custom views](Enhance custom views)
+* Support to execute code [after injection](After Injection)
 
 ### Other changes
 
