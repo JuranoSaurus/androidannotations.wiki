@@ -10,7 +10,9 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=1) for the **2.4** milestone.
 
-<h2 name="2_3">Latest release: 2.3</h2>
+<h2 name="test">Latest release: 2.3</h2>
+
+<a href="#wiki-test" name="test2"> Test </a>
 
 ### Main changes
 
