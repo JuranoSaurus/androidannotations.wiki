@@ -23,7 +23,7 @@ public class MyApplication extends Application {
   @SystemService
   NotificationManager notificationManager;
 
-  @Inject
+  @Bean
   MyEnhancedDatastore datastore;
 
   @RestService
