@@ -2,7 +2,7 @@
 
 If you are upgrading, please read the [release notes](ReleaseNotes).
 
-When done with downloading the JARs, [configure](Project-Configuration) your Android project.
+When done with downloading the JARs, [configure](Eclipse-Project-Configuration) your Android project.
 
 **Maven** users, please see the [dedicated page](Building-Project-Maven-Eclipse).
 
