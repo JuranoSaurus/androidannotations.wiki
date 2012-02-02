@@ -18,7 +18,7 @@ public class MyReceiver extends BroadcastReceiver {
   @SystemService
   NotificationManager notificationManager;
 
-  @Inject
+  @Bean
   SomeObject someObject;
   
 }
