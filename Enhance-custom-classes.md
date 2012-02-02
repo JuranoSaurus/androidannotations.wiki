@@ -4,10 +4,10 @@
 
 You can use annotations in a class that is not a standard Android component (such as an Activity, a Service).
 
-You just need to annotate it with `@Enhanced`:
+You just need to annotate it with `@EBean`:
 
 ```java
-@Enhanced
+@EBean
 public class MyClass {
 
 }
@@ -15,13 +15,13 @@ public class MyClass {
 
 ## Injecting enhanced classes
 
-To use this enhanced class in another enhanced class or in an enhanced Android component, use `@Inject`:
+To use this enhanced class in another enhanced class or in an enhanced Android component, use `@Bean`:
 
 ```java
-@Enhanced
+@EBean
 public class MyOtherClass {
 
-  @Inject
+  @Bean
   MyClass myClass;
 
 }
@@ -32,7 +32,7 @@ Notice how you can chain dependencies:
 @EActivity
 public class MyActivity extends Activity {
 
-  @Inject
+  @Bean
   MyOtherClass myOtherClass;
 
 }
@@ -40,14 +40,14 @@ public class MyActivity extends Activity {
 
 > Please note that there is currently no notion of scope (singleton, prototype, context scope).
 
->This means that you **always get a new instance** when you use `@Inject` on a field.
+>This means that you **always get a new instance** when you use `@Bean` on a field.
 
 ## Supported annotations
 
-You can use most AA annotations in an `@Enhanced` class:
+You can use most AA annotations in an `@EBean` class:
 
 ```java
-@Enhanced
+@EBean
 public class MyClass {
 
   @SystemService
@@ -63,10 +63,10 @@ public class MyClass {
 
 ### View related annotations
 
-You can use view related annotations ([@View](Injecting Views), [@Click](HandlingEvents)...) in your `@Enhanced` class:
+You can use view related annotations ([@View](Injecting Views), [@Click](HandlingEvents)...) in your `@EBean` class:
 
 ```java
-@Enhanced
+@EBean
 public class MyClass {
 
   @ViewById
@@ -84,10 +84,10 @@ public class MyClass {
 
 ## Injecting the root context
 
-You can inject the root Android component that depends on your `@Enhanced` class, using the `@RootContext` annotation. Please notice that it only gets injected if the context has the right type.
+You can inject the root Android component that depends on your `@EBean` class, using the `@RootContext` annotation. Please notice that it only gets injected if the context has the right type.
 
 ```java
-@Enhanced
+@EBean
 public class MyClass {
 
   @RootContext
@@ -113,7 +113,7 @@ In the `MyClass` instance referenced by the following activity, the `service` fi
 @EActivity
 public class MyActivity extends Activity {
 
-  @Inject
+  @Bean
   MyClass myClass;
 
 }
@@ -121,17 +121,17 @@ public class MyActivity extends Activity {
 
 ## Executing code after dependency injection
  
-When the constructor of your `@Enhanced` annotated class is called, it's fields have not been injected yet.
+When the constructor of your `@EBean` annotated class is called, it's fields have not been injected yet.
 If you need to execute code at build time, after dependency injection, you should use the `@AfterInject` annotation on some methods.
 
 ```java
-@Enhanced
+@EBean
 public class MyClass {
 
   @SystemService
   NotificationManager notificationManager;
 
-  @Inject
+  @Bean
   MyOtherClass dependency;
 
   public MyClass() {
