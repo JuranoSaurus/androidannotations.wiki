@@ -6,13 +6,13 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 ## Upcoming release: 2.5
 
-Released on Feb 2, 2011
-
 >Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
 
 See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=2) for the **2.5** milestone.
 
 <h2 name="test">Latest release: 2.4 <a href="#wiki-2.4" name="2.4">#</a></h2>
+
+Released on Feb 2, 2011
 
 ### Main changes
 
