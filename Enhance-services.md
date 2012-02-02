@@ -18,7 +18,7 @@ public class MyService extends IntentService {
   @SystemService
   NotificationManager notificationManager;
 
-  @Inject
+  @Bean
   MyEnhancedDatastore datastore;
 
   @RestService
