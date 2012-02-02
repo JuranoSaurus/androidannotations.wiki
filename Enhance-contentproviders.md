@@ -18,7 +18,7 @@ public class MyContentProvider extends ContentProvider {
   @SystemService
   NotificationManager notificationManager;
 
-  @Inject
+  @Bean
   MyEnhancedDatastore datastore;
 
   @UiThread
