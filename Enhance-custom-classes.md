@@ -1,4 +1,4 @@
-> Since AndroidAnnotations **2.3**
+> Since AndroidAnnotations **2.4**
 
 ## Enhancing custom classes
 

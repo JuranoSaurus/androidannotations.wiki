@@ -1,4 +1,4 @@
-> Since AndroidAnnotations **2.3**
+> Since AndroidAnnotations **2.4**
 
 You can enhance your Android `Application` class with the `@EApplication` annotation:
 

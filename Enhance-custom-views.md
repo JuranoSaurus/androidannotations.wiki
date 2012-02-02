@@ -8,7 +8,7 @@ If you notice that you're **duplicating** some parts of your layouts in differen
 
 # Custom Views with **@EView**
 
-> Since AndroidAnnotations **2.3**
+> Since AndroidAnnotations **2.4**
 
 Just create a new class that extends View, and annotate it with `@EView`. You can than start using annotations in this view:
 

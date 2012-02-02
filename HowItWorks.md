@@ -41,7 +41,9 @@ However, with **AndroidAnnotations**, the real activity that must be started is 
 startActivity(this, MyListActivity_.class);
 ```
 
-> Starting with AndroidAnnotations **2.3**, we provide static helpers to let you start the generated activities:
+> Since AndroidAnnotations **2.4**
+
+We provide static helpers to let you start the generated activities:
 
 ```java
 // Starting the activity

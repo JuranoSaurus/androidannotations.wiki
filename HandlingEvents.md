@@ -72,7 +72,7 @@ public class MyListActivity extends Activity {
 }
 ```
 
-> Since AndroidAnnotations **2.3**
+> Since AndroidAnnotations **2.4**
 
 > For `@ItemClick`, `@LongItemClick` and `@ItemSelect`, if the parameter is of type `int`, then the **position** is given instead of the object coming from the adapter.
 
