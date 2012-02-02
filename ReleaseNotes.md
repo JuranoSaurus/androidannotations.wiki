@@ -4,13 +4,21 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 >Note: Items in **bold** are not backward compatible.
 
-## Upcoming release: 2.3
+## Upcoming release: 2.4
 
 >Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
 
-See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=1) for the **2.3** milestone.
+See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=1) for the **2.4** milestone.
 
-## Latest release: 2.2
+## Latest release: 2.3
+
+### Main changes
+
+### Other changes
+
+You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=1&state=closed) for the [2.3 Release](https://github.com/excilys/androidannotations/issues/milestones?state=closed) to see all changes.
+
+## 2.2
 
 Released on Dec 8, 2011
 
