@@ -14,9 +14,16 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 
 ### Main changes
 
+* Support for new Android components : Service, BroadcastReceiver, ContentProvider, Application
+* Support for annotating custom classes
+* Support for annotating custom Views
+* New `@AfterInject` annotation
+
 ### Other changes
 
-You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=1&state=closed) for the [2.3 Release](https://github.com/excilys/androidannotations/issues/milestones?state=closed) to see all changes.
+We fixed 35 issues in this release, added continuous integration with automatic deployment of snapshots, moved to GitHub, reorganized the documentation and documented many undocumented features.
+
+You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=1&state=closed) for the [2.3 Release](https://github.com/excilys/androidannotations/issues/milestones?state=closed) to see all the changes.
 
 ## 2.2
 
