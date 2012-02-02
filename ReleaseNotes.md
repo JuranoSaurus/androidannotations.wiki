@@ -4,13 +4,13 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 >Note: Items in **bold** are not backward compatible.
 
-## Upcoming release: 2.4
+## Upcoming release: 2.5
 
 >Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
 
-See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=1) for the **2.4** milestone.
+See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=2) for the **2.5** milestone.
 
-<h2 name="test">Latest release: 2.3 <a href="#wiki-2.3" name="2.3">#</a></h2>
+<h2 name="test">Latest release: 2.4 <a href="#wiki-2.4" name="2.4">#</a></h2>
 
 ### Main changes
 
@@ -23,7 +23,12 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 
 We fixed 35 issues in this release, added continuous integration with automatic deployment of snapshots, moved to GitHub, reorganized the documentation and documented many undocumented features.
 
-You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=1&state=closed) for the [2.3 Release](https://github.com/excilys/androidannotations/issues/milestones?state=closed) to see all the changes.
+You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=1&state=closed) for the [2.4 Release](https://github.com/excilys/androidannotations/issues/milestones?state=closed) to see all the changes.
+
+
+## 2.3
+
+There was no 2.3 release, due to an error at release time. We jump from 2.2 to 2.4 :) .
 
 ## 2.2
 
