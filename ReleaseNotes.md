@@ -16,10 +16,10 @@ Released on Feb 2, 2011
 
 ### Main changes
 
-* Support for new Android components : [Service](Enhance Services), [BroadcastReceiver](Enhance BroadcastReceivers), [ContentProvider](Enhance ContentProviders), [Application](Enhancing-the-Application-class)
-* Support for annotating [custom classes](Enhance custom classes)
-* Support for annotating [custom views](Enhance custom views)
-* Support to execute code [after injection](After Injection)
+* New Android components : [Service](Enhance Services), [BroadcastReceiver](Enhance BroadcastReceivers), [ContentProvider](Enhance ContentProviders), [Application](Enhancing-the-Application-class)
+* Annotating [custom classes](Enhance custom classes)
+* Annotating [custom views](Enhance custom views)
+* Executing code [after injection](After Injection)
 
 ### Other changes
 
