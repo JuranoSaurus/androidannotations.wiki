@@ -14,6 +14,8 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 
 Released on Feb 2, 2011
 
+[Download it](Download) or update your [Maven configuration](Building-Project-Maven-Eclipse).
+
 ### Main changes
 
 * New Android components : [Service](Enhance Services), [BroadcastReceiver](Enhance BroadcastReceivers), [ContentProvider](Enhance ContentProviders), [Application](Enhancing-the-Application-class)
