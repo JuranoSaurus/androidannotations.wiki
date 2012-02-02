@@ -25,7 +25,7 @@ Released on Feb 2, 2011
 
 ### Other changes
 
-We fixed 35 issues in this release, added continuous integration with automatic deployment of snapshots, moved to GitHub, reorganized the documentation and documented many undocumented features.
+We fixed **35 issues** in this release, added continuous integration with **automatic deployment** of snapshots, **moved to GitHub**, reorganized the documentation and **documented** many undocumented features.
 
 You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=1&state=closed) for the [2.4 Release](https://github.com/excilys/androidannotations/issues/milestones?state=closed) to see all the changes.
 
