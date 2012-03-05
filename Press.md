@@ -4,7 +4,6 @@
 * A French [blog article](http://labs.excilys.com/2011/03/14/androidannotations-ou-comment-simplifier-le-dev-android), introducing **AndroidAnnotations**.
 * A Spanish [blog article](http://quepagina.es/android/android-annotations-como-mejorar-la-legibilidad-de-nuestro-codigo-de-android.html), introducing **AndroidAnnotations**.
 * A [bug](http://stackoverflow.com/questions/6580436/android-using-androidannotations-in-library-project-eclipseA) reported on **StackOverflow** instead of the [bug tracker](http://code.google.com/p/androidannotations/issues/detail?id=77).
-* A [French presentation](http://www.jug-montpellier.org/attachment/4/Pr-sentationAndroid-JUGMontpellier-2011.pdf) at a JUG, with a few slides on **AndroidAnnotations** (slides 69-72)
 * Alfred Manser [has talked](http://www.simpligility.com/2011/07/android-open-source-development-tools-at-oscon-2011/) about **AndroidAnnotations** at the Open Source Android convention ([slides](http://www.simpligility.com/wp-content/uploads/2011/07/oscon2011-android-os-tools_short.pdf), page 15)
 * A French [quick note](http://www.androhit.mobi/developpement/10292_androidannotations-loutil-dedie-aux-developpeurs-faineants) about **AndroidAnnotations**.
 * Quick [reference](http://ttlnews.blogspot.com/2011/08/using-dependency-injection-and.html) to **AndroidAnnotations** and **RoboGuice**.
