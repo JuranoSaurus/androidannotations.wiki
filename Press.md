@@ -1,6 +1,5 @@
 * *Matthias Kaeppler* from *Qype* [talked about AndroidAnnotations](http://uk.droidcon.com/programme/day-2#kaeppler-development) at **DroidCon London 2011**.
 * [Clean Code in Android Applications](http://blog.springsource.com/2011/08/26/clean-code-with-android/) on **SpringSource** blog
-* [What Android 3rd-party libraries are there?](http://stackoverflow.com/questions/4078479/what-android-3rd-party-libraries-are-there/4078596#4078596)  on **StackOverflow**
 * A Russian [blog article](http://habrahabr.ru/blogs/android_development/123966), introducing **AndroidAnnotations**.
 * A French [blog article](http://labs.excilys.com/2011/03/14/androidannotations-ou-comment-simplifier-le-dev-android), introducing **AndroidAnnotations**.
 * A Spanish [blog article](http://quepagina.es/android/android-annotations-como-mejorar-la-legibilidad-de-nuestro-codigo-de-android.html), introducing **AndroidAnnotations**.
