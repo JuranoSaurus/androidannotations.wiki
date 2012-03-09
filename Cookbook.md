@@ -54,7 +54,7 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 * How to use the [Fragments API](FragmentActivity)
 * How to handle [SQLite Transactions](SQLiteTransactions)
 * How to handle [Android backward compatibility](Android-Backward-Compatibility)
-* How to get RoboGuice `@Inject` to [work in a `@EBean`](RoboGuice in EBean)
+* How to get RoboGuice `@Inject` to [work in a `@EBean`](RoboGuice-in-@EBean)
 
 ## Build and IDE Recipes
 
