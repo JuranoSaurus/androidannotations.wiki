@@ -1,7 +1,7 @@
 Now that your project is [configured](Eclipse-Project-Configuration) to use **AndroidAnnotations**, let's have fun with it!
 
 * Create a new activity (or use an already existing one)
-* Use `@EActivity`, `@UiView` and `@Click` on the activity, following this example :
+* Use `@EActivity`, `@ViewById` and `@Click` on the activity, following this example :
 
 ```java
 @EActivity(R.layout.main)
