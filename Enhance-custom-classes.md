@@ -52,7 +52,9 @@ If you want to use a dependency in your code through its API (either a superclas
 @EActivity
 public class MyActivity extends Activity {
 
-    // A MyImplementation instance will be injected. MyImplementation must implement MyInterface.
+    /* A MyImplementation instance will be injected. 
+     * MyImplementation must be annotated with @EBean and implement MyInterface.
+     */
     @Bean(MyImplementation.class)
     MyInterface myInterface;
 
