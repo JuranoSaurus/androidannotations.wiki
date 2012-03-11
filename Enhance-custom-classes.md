@@ -42,6 +42,25 @@ public class MyActivity extends Activity {
 
 >This means that you **always get a new instance** when you use `@Bean` on a field.
 
+## Injecting implementations in assignable fields
+
+>Since AndroidAnnotations **2.5**
+
+If you want to use a dependency in your code through its API (either a superclass or an interface), you can specify the implementation class as the value parameter of the `@Bean` annotation.
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+    // A MyImplementation instance will be injected. MyImplementation must implement MyInterface.
+    @Bean(MyImplementation.class)
+    MyInterface myInterface;
+
+}
+```
+
+Does that provide decoupling advantages ? Well, the class still knows about its dependencies implementation, but at least the code using those dependencies has to rely on the API, which is an interesting goal.
+
 ## Supported annotations
 
 You can use most AA annotations in an `@EBean` class:
