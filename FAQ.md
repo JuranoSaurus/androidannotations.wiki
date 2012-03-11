@@ -69,7 +69,14 @@ The most probable cause to this error is the `R` class not being found by Eclips
 
 To fix the error, try to do the following in Eclipse: `Project > Clean...` and clean your Android project. Ensure that `Build automatically` is activated in Eclipse. Then, right click on your project, and hit `Refresh`.
 
-If it still does not work, please consider creating [an issue](https://github.com/excilys/androidannotations/issues).
+If you still have the error, there is a kind of magical trick which triggers a build without using `Project > Clean...` that usually works:
+
+* Right click on the project, go to  `Properties` > `Java Compiler` > `Annotation Processing`
+* Change the name of the `Generated source directory` from `.apt_generated` to something else.
+* Click on `Apply`, accept the rebuild
+* Then change the value back to `.apt_generated`, and `Apply` / rebuild again.
+
+If it still does not work (doh!), please consider creating [an issue](https://github.com/excilys/androidannotations/issues).
 
 ↑[Back to top](#wiki-general-questions)
 
