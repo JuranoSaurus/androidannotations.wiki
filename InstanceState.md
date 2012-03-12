@@ -1,0 +1,1 @@
+> Since AndroidAnnotations **2.5**
