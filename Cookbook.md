@@ -47,12 +47,12 @@ To get started with **AndroidAnnotations**, 3 easy steps:
 
 * How to simplify handling of [Options Menu](Handling Options Menu)
 * How to add callbacks to execute code [after injection](After Injection)
+* How to save your activity [instance state](Save-instance-state)
 * How to use the simple [Rest API](Rest API)
 * How to [trace the execution of your code](Trace-Method-Execution)
 * How to use typesafe [SharedPreferences](SharedPreferencesHelpers) 
 * How to combine [AndroidAnnotations with RoboGuice](RoboGuiceIntegration)
 * How to use the [Fragments API](FragmentActivity)
-* How to [save activity instance state](Save-instance-state) before destruction
 * How to handle [SQLite Transactions](SQLiteTransactions)
 * How to handle [Android backward compatibility](Android-Backward-Compatibility)
 * How to get RoboGuice `@Inject` to [work in a `@EBean`](RoboGuice-in-@EBean)
