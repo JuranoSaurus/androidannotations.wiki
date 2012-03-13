@@ -13,6 +13,6 @@ public class MyActivity extends Activity {
     MySerializableBean bean;
 
 }
-``` 
+```
 
 The attributes values are automatically saved when the system call [onSaveInstanceState(Bundle)](http://developer.android.com/reference/android/app/Activity.html#onSaveInstanceState(android.os.Bundle\)). All of those values are restored when [onCreate(Bundle)](http://developer.android.com/reference/android/app/Activity.html#onCreate(android.os.Bundle\)) is called by the system. 
