@@ -38,9 +38,7 @@ public class MyActivity extends Activity {
 }
 ```
 
-> Please note that there is currently no notion of scope (singleton, prototype, context scope).
-
->This means that you **always get a new instance** when you use `@Bean` on a field.
+> You always get a **new instance** when you use `@Bean` on a field, unless that bean is a **Singleton** (see Scopes below).
 
 ## Injecting implementations in assignable fields
 
@@ -166,3 +164,12 @@ public class MyClass {
 
 }
 ```
+
+## Scopes
+
+>Since AndroidAnnotations **2.5**
+
+AndroidAnnotations currently support two scopes:
+
+* the default scope: a new bean instance is created each time a bean must be injected
+* the singleton scope: a new instance of the bean is created the first time it is needed. It is then retained and the same instance is always injected.
