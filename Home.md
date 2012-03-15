@@ -1,4 +1,4 @@
-Features: 
+### Features
 
 * **Simplified threading model**: annotate your methods to ensure they'll be executed on the UI thread or on a background thread.
 * **Event binding**: annotate methods to handle events on views, no more ugly anonymous listener classes!
