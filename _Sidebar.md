@@ -4,7 +4,7 @@
 
 * [[Get started!|GettingStarted]]
 * [[Cookbook]], full of recipes
-* [[examples|Examples]]
+* [[Examples]]
 
 ### Questions?
 
