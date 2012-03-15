@@ -6,6 +6,6 @@ Features:
 * **Rest client**: define a client interface with a few annotations, and AndroidAnnotations takes care of the implementation details.
 * AndroidAnnotations provides those good things and even more for less than 50kb, without any runtime perf impact!
 
-### [[Get started|GettingStarted]]!
+### [[Get started|GettingStarted!]]
 
 ### Check out the table of contents => 

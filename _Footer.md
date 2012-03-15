@@ -1,1 +1,1 @@
-this is the footer
+Simple and powerful Android code!
