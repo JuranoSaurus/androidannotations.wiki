@@ -1,8 +1,3 @@
-# Welcome!
-
-## First time here?
-[[Get started|GettingStarted]]!
-
 Features: 
 
 * **Simplified threading model**: annotate your methods to ensure they'll be executed on the UI thread or on a background thread.
@@ -10,3 +5,7 @@ Features:
 * **Dependency injection**: inject views, extras, system services, resources, and even custom objects and let AndroidAnnotations take care of the details.
 * **Rest client**: define a client interface with a few annotations, and AndroidAnnotations takes care of the implementation details.
 * AndroidAnnotations provides those good things and even more for less than 50kb, without any runtime perf impact!
+
+[[Get started|GettingStarted]]!
+
+## =>
