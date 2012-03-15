@@ -8,4 +8,4 @@ Features:
 
 [[Get started|GettingStarted]]!
 
-## =>
+## Check the table of contents => 
