@@ -2,14 +2,6 @@
 
 You'll find some AndroidAnnotations recipes here!
 
-## Getting Started
-
-To get started with **AndroidAnnotations**, 3 easy steps:
-
-1. [Download](Download) **AndroidAnnotations**
-2. [Configure](Eclipse-Project-Configuration) your Android project
-3. [Annotate](FragmentActivity) your first activity
-
 ## General recipes
 
 * [How AndroidAnnotations works](HowItWorks)
