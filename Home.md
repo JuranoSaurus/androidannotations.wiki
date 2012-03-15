@@ -1,41 +1,9 @@
-# Home
+# Welcome!
 
 ## First time here?
 [[Get started|GettingStarted]]!
 
-## Looking for recipes?
-Read the [[Cookbook]].
-
-## Wondering **what's new**?
-Have a look at the [[Release Notes|ReleaseNotes]].
-
-## Want the list of all available annotations?
-Read [the sources](https://github.com/excilys/androidannotations/tree/develop/AndroidAnnotations/androidannotations/src/main/java/com/googlecode/androidannotations/annotations)
-
-
-## Having questions?
-
-* Say hello on the [mailing list](http://groups.google.com/group/androidannotations)
-* Read the [[FAQ]]
-* Create [an issue](https://github.com/excilys/androidannotations/issues)
-* If you think you'd rather ask on *StackOverflow*, please don't forget let us know on the [mailing list](http://groups.google.com/group/androidannotations)
-
-## Looking for examples?
-
-Here are some [[examples|Examples]]
-
-## Feeling like contributing?
-
-* [Contributing](wiki/Contributing)
-
-## Looking for references?
-See our list of links on the [Press](wiki/Press) page.
-
-***********
-
-A few lines about AndroidAnnotations features, I don't know where to put them yet:
-
-Features :
+Features: 
 
 * **Simplified threading model**: annotate your methods to ensure they'll be executed on the UI thread or on a background thread.
 * **Event binding**: annotate methods to handle events on views, no more ugly anonymous listener classes!
