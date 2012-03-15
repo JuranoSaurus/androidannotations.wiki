@@ -1,19 +1,15 @@
 # Wiki
 
-### [[Get started|GettingStarted]]!
+### Using AndroidAnnotations
 
-### Recipes of the [[Cookbook]].
+* [[Get started!|GettingStarted]]
+* Recipes of the [[Cookbook]]
+* What's new? [[Release Notes|ReleaseNotes]].
 
-### Wondering **what's new**?
-Have a look at the [[Release Notes|ReleaseNotes]].
+### Questions?
 
-### Want the list of all available annotations?
-Read [the sources](https://github.com/excilys/androidannotations/tree/develop/AndroidAnnotations/androidannotations/src/main/java/com/googlecode/androidannotations/annotations)
-
-### Having questions?
-
-* [Mailing list](http://groups.google.com/group/androidannotations)
 * Read the [[FAQ]]
+* Join the [Mailing list](http://groups.google.com/group/androidannotations)
 * Create [an issue](https://github.com/excilys/androidannotations/issues)
 
 ### Looking for examples?
