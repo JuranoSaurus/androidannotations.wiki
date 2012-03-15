@@ -25,13 +25,8 @@ Read [the sources](https://github.com/excilys/androidannotations/tree/develop/An
 Here are some [[examples|Examples]]
 
 ## Feeling like contributing?
-* [Introduction](wiki/Contributing)
-* [Installing the environment](wiki/InstallingEnvironment)
-* [How to contribute code](wiki/HowToContributeCode)
-* [What can I do?](wiki/WhatCanIDo)
-* [Releasing](wiki/Releasing)
-* [Tweeting with ifttt.com](wiki/TweetingIfttt)
-* [Old Pages](OldPages)
+
+* [Contributing](wiki/Contributing)
 
 ## Looking for references?
 See our list of links on the [Press](wiki/Press) page.
