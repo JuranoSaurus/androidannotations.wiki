@@ -4,7 +4,6 @@
 
 * [[Get started!|GettingStarted]]
 * [[Cookbook]], full of recipes
-* [[Release Notes|ReleaseNotes]]
 * [[examples|Examples]]
 
 ### Questions?
@@ -16,4 +15,7 @@
 ### Developing AndroidAnnotations
 
 * [[Contributing]]
-* [[References|Press]
+
+### Misc
+* [[Release Notes|ReleaseNotes]]
+* [[References|Press]]
