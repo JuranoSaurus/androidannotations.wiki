@@ -1,14 +1,13 @@
 # Home
 
 ## First time here?
-[Get started](wiki/GettingStarted)!
 [[Get started|GettingStarted]]!
 
 ## Looking for recipes?
-Read the [Cookbook](wiki/Cookbook).
+Read the [[Cookbook]].
 
 ## Wondering **what's new**?
-Have a look at the [Release Notes](wiki/ReleaseNotes).
+Have a look at the [[Release Notes|ReleaseNotes]].
 
 ## Want the list of all available annotations?
 Read [the sources](https://github.com/excilys/androidannotations/tree/develop/AndroidAnnotations/androidannotations/src/main/java/com/googlecode/androidannotations/annotations)
@@ -17,7 +16,7 @@ Read [the sources](https://github.com/excilys/androidannotations/tree/develop/An
 ## Having questions?
 
 * Say hello on the [mailing list](http://groups.google.com/group/androidannotations)
-* Read the [FAQ](wiki/FAQ)
+* Read the [[FAQ]]
 * Create [an issue](https://github.com/excilys/androidannotations/issues)
 * If you think you'd rather ask on *StackOverflow*, please don't forget let us know on the [mailing list](http://groups.google.com/group/androidannotations)
 
