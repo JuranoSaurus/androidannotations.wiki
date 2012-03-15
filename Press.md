@@ -1,7 +1,7 @@
-* *Alexandre Thomas* and *Pierre-Yves Ricau* will present AndroidAnnotations [at Devoxx France 2012](http://www.devoxx.fr/pages/viewpage.action?pageId=6128097).
-* *Alexandre Thomas* and *Pierre-Yves Ricau* presented AndroidAnnotations [at PAUG](http://www.paug.fr/conference-paug/prochaine-session-jeudi-8-mars-frameworks-android/).
-* *Pierre-Yves Ricau* presented AndroidAnnotations [at FOSDEM 2012](http://www.fosdem.org/2012/schedule/event/androidannotations).
-* *Matthias Kaeppler* from *Qype* [talked about AndroidAnnotations](http://uk.droidcon.com/programme/day-2#kaeppler-development) at **DroidCon London 2011**.
+* **Alexandre Thomas** and **Pierre-Yves Ricau** will present AndroidAnnotations [at Devoxx France 2012](http://www.devoxx.fr/pages/viewpage.action?pageId=6128097).
+* **Alexandre Thomas** and **Pierre-Yves Ricau** presented AndroidAnnotations [at PAUG](http://www.paug.fr/conference-paug/prochaine-session-jeudi-8-mars-frameworks-android/).
+* **Pierre-Yves Ricau** presented AndroidAnnotations [at FOSDEM 2012](http://www.fosdem.org/2012/schedule/event/androidannotations).
+* **Matthias Kaeppler** from *Qype* [talked about AndroidAnnotations](http://uk.droidcon.com/programme/day-2#kaeppler-development) at **DroidCon London 2011**.
 * [Clean Code in Android Applications](http://blog.springsource.com/2011/08/26/clean-code-with-android/) on **SpringSource** blog
 * A Russian [blog article](http://habrahabr.ru/blogs/android_development/123966), introducing **AndroidAnnotations**.
 * A French [blog article](http://labs.excilys.com/2011/03/14/androidannotations-ou-comment-simplifier-le-dev-android), introducing **AndroidAnnotations**.
