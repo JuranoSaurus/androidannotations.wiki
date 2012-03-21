@@ -66,6 +66,14 @@ long now = System.currentTimeMillis();
 long lastUpdated = myPrefs.lastUpdated().getOr(now);
 ```
 
+Observe that you can name the shared preference by setting `value` to one of the following:
+`ACTIVITY`, for a shared preference named `MyActivity_MyPrefs`; `ACTIVITY_DEFAULT`, for a shared preference named `MyActivity` (also available through `activity.getPreferences()`); `APPLICATION_DEFAULT`, for the default `SharedPreference` or `UNIQUE`, for a shared preference named `MyPrefs`. Therefore, if a single shared preference is needed for the interface defined, _in order to all activities of a given application to share the same preferences_, the following should be used:
+
+```java
+@SharedPref(value=Scope.UNIQUE)
+public interface MyPrefs {
+...
+```
 > Please note that shared prefs can only be used in activities, due to some compiler specific hairy bugs. If you really think you'd need to use them in another kind of component, please let us know by [raising an issue](https://github.com/excilys/androidannotations/issues). 
 
 If you need more details, [Old Issue 47](http://code.google.com/p/androidannotations/issues/detail?id=47) should give you enough information to get started.
