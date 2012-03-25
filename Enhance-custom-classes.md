@@ -173,3 +173,10 @@ AndroidAnnotations currently support two scopes:
 
 * the default scope: a new bean instance is created each time a bean must be injected
 * the singleton scope: a new instance of the bean is created the first time it is needed. It is then retained and the same instance is always injected.
+
+```java
+@EBean(scope = Singleton)
+public class MySingleton {
+
+}
+```
