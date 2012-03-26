@@ -7,6 +7,6 @@ Should you have any question, please use the [mailing list](http://groups.google
 * [Installing the environment](wiki/InstallingEnvironment)
 * [How to contribute code](wiki/HowToContributeCode)
 * [What can I do?](wiki/WhatCanIDo)
-* [Releasing](wiki/Releasing)
+* [[Releasing]]
 * [Tweeting with ifttt.com](wiki/TweetingIfttt)
 * [Old Pages](OldPages)
