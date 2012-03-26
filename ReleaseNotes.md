@@ -18,7 +18,12 @@ Released on March 26, 2012
 
 ### Main changes
 
-TO BE DOCUMENTED
+* Save your activity state with `@InstanceState` on fields
+* Keep references to your costly objects on config changes in activities with `@NonConfigurationInstance` on fields
+* Support for **Singleton** scope on `@EBean` classes: `@EBean(scope = Singleton) public class MySingleton {}`
+* You can specify the implementation of an `@Bean` field: `@Bean(MyImpl.class) MyInterface field;`
+* AndroidAnnotations fully integrate with [GreenDroid](https://github.com/cyrilmottier/GreenDroid)
+* `@UiThread` has an optional `delay` parameter, and `@UiThreadDelayed` is deprecated.
 
 ### Other changes
 
