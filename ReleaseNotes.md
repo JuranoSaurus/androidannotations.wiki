@@ -4,17 +4,31 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 >Note: Items in **bold** are not backward compatible.
 
-## Upcoming release: 2.5
+## Upcoming release: 2.6
 
->Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
+>Note: A snapshot will soon be available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
 
-See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=2) for the **2.5** milestone.
+See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=3) for the **2.6** milestone.
 
-<h2 name="test">Latest release: 2.4 <a href="#wiki-2.4" name="2.4">#</a></h2>
-
-Released on Feb 2, 2011
+<h2>Latest release: 2.5 <a href="#wiki-2.5" name="2.5">#</a></h2>
 
 [Download it](Download) or update your [Maven configuration](Building-Project-Maven-Eclipse).
+
+Released on March 26, 2012
+
+### Main changes
+
+TO BE DOCUMENTED
+
+### Other changes
+
+We fixed **19 issues** in this release.
+
+You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=2&state=closed) for the **2.5 Release** to see all the changes.
+
+## 2.4
+
+Released on Feb 2, 2012
 
 ### Main changes
 
@@ -27,8 +41,7 @@ Released on Feb 2, 2011
 
 We fixed **35 issues** in this release, added continuous integration with **automatic deployment** of snapshots, **moved to GitHub**, reorganized the documentation and **documented** many undocumented features.
 
-You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=1&state=closed) for the [2.4 Release](https://github.com/excilys/androidannotations/issues/milestones?state=closed) to see all the changes.
-
+You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=1&state=closed) for the **2.4 Release** to see all the changes.
 
 ## 2.3
 
