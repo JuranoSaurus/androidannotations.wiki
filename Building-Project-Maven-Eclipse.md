@@ -15,14 +15,14 @@ As well as the following dependencies:
 	<dependency>
 		<groupId>com.googlecode.androidannotations</groupId>
 		<artifactId>androidannotations</artifactId>
-		<version>2.4</version>
+		<version>2.5</version>
 		<scope>provided</scope>
 	</dependency>
 	<dependency>
 		<groupId>com.googlecode.androidannotations</groupId>
 		<artifactId>androidannotations</artifactId>
 		<classifier>api</classifier>
-		<version>2.4</version>
+		<version>2.5</version>
 	</dependency>
 </dependencies>
 ```
@@ -52,7 +52,7 @@ The steps are quite simple though:
 
 1. Right-click your project, choose **Properties**
 2. Go to **Java Compiler > Annotation Processing** and choose **Enable annotation processing**
-3. Go to **Java Compiler > Annotation Processing > Factory Path**, click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `com/googlecode/androidannotations/androidannotations/2.4/androidannotations-2.4.jar`
+3. Go to **Java Compiler > Annotation Processing > Factory Path**, click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `com/googlecode/androidannotations/androidannotations/2.5/androidannotations-2.5.jar`
 4. Confirm the workspace rebuild
 5. Done!
 
@@ -62,7 +62,7 @@ The previous manual configuration can also be created by adding the following fi
 ```xml
 <factorypath>
     <factorypathentry kind="PLUGIN" id="org.eclipse.jst.ws.annotations.core" enabled="true" runInBatchMode="false"/>
-    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations/2.4/androidannotations-2.4.jar" enabled="true" runInBatchMode="false"/>
+    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations/2.5/androidannotations-2.5.jar" enabled="true" runInBatchMode="false"/>
 </factorypath>
 ```
 
