@@ -14,7 +14,7 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 
 [Download it](Download) or update your [Maven configuration](Building-Project-Maven-Eclipse).
 
-Released on March 26, 2012
+Released on March 26, 2012 after a great skiing day :)
 
 ### Main changes
 
