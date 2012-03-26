@@ -51,6 +51,9 @@ Then you need to close and release the staging repository on [Sonatype Nexus OSS
 
   * Update the **HelloWorldEclipse** project with the new **AndroidAnnotation** snapshot version number : In project properties, fix build path and annotation processing factory path.
   * Update the **RoboGuiceExample** project with the new **AndroidAnnotation** snapshot version number : In project properties, fix build path and annotation processing factory path.
+
+> `grep -R "SNAPSHOT" .` should help
+
   * Update the [Download](Download) wiki page with the latest version number (2 places)
   * Update the [Maven + Eclipse](Building-Project-Maven-Eclipse) wiki page (maven conf + factory path)
   * Update the [Release Notes](ReleaseNotes) wiki page with this release notes (new features, bug fixes, etc)
