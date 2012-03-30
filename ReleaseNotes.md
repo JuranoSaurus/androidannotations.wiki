@@ -10,11 +10,19 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=3) for the **2.6** milestone.
 
-<h2>Latest release: 2.5 <a href="#wiki-2.5" name="2.5">#</a></h2>
+<h2>Latest release: 2.5.1 <a href="#wiki-2.5.1" name="2.5.1">#</a></h2>
 
 [Download it](Download) or update your [Maven configuration](Building-Project-Maven-Eclipse).
 
+Released on March 30, 2012
+
+<h2>2.5 <a href="#wiki-2.5" name="2.5">#</a></h2>
+
 Released on March 26, 2012 after a great skiing day :)
+
+### Bugfixes
+
+* `@InstanceState` mades AA crash due to a wrong compile time Android dependency.
 
 ### Main changes
 
