@@ -1,4 +1,4 @@
-### 03/26/2012 [The 2.5 release is out](https://github.com/excilys/androidannotations/wiki/ReleaseNotes#wiki-2.5)
+### 03/30/2012 [The 2.5.1 release is out](https://github.com/excilys/androidannotations/wiki/ReleaseNotes#wiki-2.5.1)
 
 # Wiki
 
