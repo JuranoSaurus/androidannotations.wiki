@@ -24,6 +24,8 @@ Released on March 26, 2012 after a great skiing day :)
 
 * `@InstanceState` mades AA crash due to a wrong compile time Android dependency.
 
+See the [closed issue](https://github.com/excilys/androidannotations/issues?milestone=4&state=closed) for the **2.5.1 Release** for details.
+
 ### Main changes
 
 * Save your activity state with `@InstanceState` on fields
