@@ -16,15 +16,15 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 
 Released on March 30, 2012
 
-<h2>2.5 <a href="#wiki-2.5" name="2.5">#</a></h2>
-
-Released on March 26, 2012 after a great skiing day :)
-
 ### Bugfixes
 
 * `@InstanceState` mades AA crash due to a wrong compile time Android dependency.
 
 See the [closed issue](https://github.com/excilys/androidannotations/issues?milestone=4&state=closed) for the **2.5.1 Release** for details.
+
+<h2>2.5 <a href="#wiki-2.5" name="2.5">#</a></h2>
+
+Released on March 26, 2012 after a great skiing day :)
 
 ### Main changes
 
