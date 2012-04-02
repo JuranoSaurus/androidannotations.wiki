@@ -59,3 +59,22 @@ public class MyActivity extends Activity {
     }
 [...]
 ```
+
+Recall that **injection is always made as soon as possible**. Therefore, it's safe to use any field annotated, e.g., with @Extra or @InstanceState in @AfterViews methods as these tags don't require any view to be set (as  @AfterViews do). Therefore you can safely assume that such fields will be already initialized with their intended values in methods annotated with @AfterViews:
+
+```java
+@EActivity(R.layout.main)
+public class MyActivity extends Activity {
+
+    @ViewById
+    TextView myTextView;
+
+    @InstanceState
+    Integer textPosition;
+
+    @AfterViews
+    void updateTextPosition() {
+        myTextView.setSelection(textPosition); //Sets the cursor position of myTextView
+    }
+[...] // The remaining code must keep textPosition updated.
+```
