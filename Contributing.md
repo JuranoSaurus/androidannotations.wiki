@@ -4,9 +4,9 @@ You may contribute [code](https://github.com/excilys/androidannotations/fork), [
 
 Should you have any question, please use the [mailing list](http://groups.google.com/group/androidannotations).
 
-* [Installing the environment](wiki/InstallingEnvironment)
-* [How to contribute code](wiki/HowToContributeCode)
-* [What can I do?](wiki/WhatCanIDo)
+* [[Installing the environment|InstallingEnvironment]]
+* [[How to contribute code|HowToContributeCode]]
+* [[What can I do?|WhatCanIDo]]
 * [[Releasing]]
-* [Tweeting with ifttt.com](wiki/TweetingIfttt)
-* [Old Pages](OldPages)
+* [[Tweeting with ifttt.com|TweetingIfttt]]
+* [[Old Pages|OldPages]]
