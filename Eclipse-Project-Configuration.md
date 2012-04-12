@@ -25,9 +25,11 @@ Do the following to use `AndroidAnnotations` within the Eclipse IDE:
   8. Confirm the workspace rebuild
   9. You can [start using](FirstActivity) **AndroidAnnotations** and you should now see any annotation problems as regular error markers within the editor and in the _**Problem**_ view.
 
-> If you get a `java.lang.IllegalArgumentException: already added: Lcom/googlecode/androidannotations/annotations/AfterInject;` when compiling, please check that you did **not** put the processor jar `androidannotations-X.X.X.jar` in the `libs` folder.
+## Troubleshooting
 
-> If you get a `java.lang.NoClassDefFoundError` at runtime, please verify in `project properties > Java Build Path > Order and Export` that `androidannotations-xxx-api.jar` is checked.
+* If you get a `java.lang.IllegalArgumentException: already added: Lcom/googlecode/androidannotations/annotations/AfterInject;` when compiling, please check that you did **not** put the processor jar `androidannotations-X.X.X.jar` in the `libs` folder.
+
+* If you get a `java.lang.NoClassDefFoundError` at runtime, please verify in `project properties > Java Build Path > Order and Export` that `androidannotations-xxx-api.jar` is checked.
 
 ***
 This documentation is highly inspired (not to say c&p) from the [Hibernate Validation Annotation Processor Documentation](http://docs.jboss.org/hibernate/validator/4.1/reference/en-US/html/ch08.html). If you do not use Eclipse, you will find it quite helpful.
