@@ -8,15 +8,26 @@ Once you have [downloaded](Download) `AndroidAnnotations`, you may add it to you
 
 ## Configuring Eclipse
 
+Please note that there are two important JARs in AndroidAnnotations:
+
+* `androidannotations-X.X.X-api.jar` is the API JAR, it must be in your build path and will be part of the final APK
+* `androidannotations-X.X.X.jar` is the processor JAR, it's only needed at compile time, and must be in the compiler classpath.
+
 Do the following to use `AndroidAnnotations` within the Eclipse IDE:
 
-  1. Right-click your project, choose "Properties"
-  2. Go to **Java Compiler** and make sure that "Compiler compliance level" is set to "1.6", otherwise the processor won't be activated
-  3. Go to **Java Compiler > Annotation Processing** and choose "Enable annotation processing"
-  4. Go to **Java Compiler > Annotation Processing > Factory Path** and add the processor JAR : [androidannotations-X.X.X.jar](Download)
-  5. Go to **Java Build Path > Libraries** and add the API JAR : [androidannotations-X.X.X-api.jar](Download)
-  6. Confirm the workspace rebuild
-  7. You can [start using](FirstActivity) **AndroidAnnotations** and you should now see any annotation problems as regular error markers within the editor and in the _**Problem**_ view.
+  1. Put `androidannotations-X.X.X-api.jar` in the `libs` folder
+  2. Put `androidannotations-X.X.X.jar` in another folder, for instance `ext-libs`. `androidannotations-X.X.X.jar` **must not go in the `libs` folder**.
+  3. Right-click your project, choose "Properties"
+  4. Go to `Java Compiler` and make sure that "Compiler compliance level" is set to "1.6", otherwise the processor won't be activated
+  5. Go to `Java Compiler > Annotation Processing` and choose "Enable annotation processing"
+  6. Go to `Java Compiler > Annotation Processing > Factory Path` and add the processor JAR : `androidannotations-X.X.X.jar`.
+  7. Go to `Java Build Path > Libraries` and add the API JAR : `androidannotations-X.X.X-api.jar`, unless it's already in the build path (ADT 17 automatically adds JARs that are in the libs folder).
+  8. Confirm the workspace rebuild
+  9. You can [start using](FirstActivity) **AndroidAnnotations** and you should now see any annotation problems as regular error markers within the editor and in the _**Problem**_ view.
+
+> If you get a `java.lang.IllegalArgumentException: already added: Lcom/googlecode/androidannotations/annotations/AfterInject;` when compiling, please check that you did **not** put the processor jar `androidannotations-X.X.X.jar` in the `libs` folder.
+
+> If you get a `java.lang.NoClassDefFoundError` at runtime, please verify in `project properties > Java Build Path > Order and Export` that `androidannotations-xxx-api.jar` is checked.
 
 ***
 This documentation is highly inspired (not to say c&p) from the [Hibernate Validation Annotation Processor Documentation](http://docs.jboss.org/hibernate/validator/4.1/reference/en-US/html/ch08.html). If you do not use Eclipse, you will find it quite helpful.
