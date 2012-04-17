@@ -47,8 +47,9 @@ You can then start using it in your layouts (don't forget the **_**):
 ```
 
 You can also create it programmatically:
+
 ```java
-CustomButton_.build(context);
+CustomButton button = CustomButton_.build(context);
 ```
 
 # Custom ViewGroups with **@EViewGroup**
