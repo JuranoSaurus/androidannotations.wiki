@@ -46,6 +46,11 @@ You can then start using it in your layouts (don't forget the **_**):
 </LinearLayout>
 ```
 
+You can also create it programmatically:
+```java
+CustomButton_.build(context);
+```
+
 # Custom ViewGroups with **@EViewGroup**
 
 > Since AndroidAnnotations **2.2**
