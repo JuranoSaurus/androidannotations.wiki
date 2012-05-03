@@ -6,7 +6,7 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 ## Upcoming release: 2.6
 
->Note: A snapshot will soon be available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
+>Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
 
 See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=3) for the **2.6** milestone.
 
