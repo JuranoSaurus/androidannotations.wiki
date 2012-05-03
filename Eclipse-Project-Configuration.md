@@ -1,10 +1,10 @@
 Once you have [downloaded](Download) `AndroidAnnotations`, you may add it to your projects.
 
->**Warning**: Make sure executing ```java -version``` in a prompt shows **version 1.6.X**.
+> **Notes:**
 
->**Warning**: Annotation processing is not well implemented on Eclipse **3.4.X**. Please use at least Eclipse **3.5**.
-
->**Note**: If you use **Maven** in your Android projects, please follow the [Maven + Eclipse](Building-Project-Maven-Eclipse) instructions instead.
+> * Make sure executing ```java -version``` in a prompt shows **version 1.6.X**.
+> * Annotation processing is not well implemented on Eclipse **3.4.X**. Please use at least Eclipse **3.5**.
+> * If you use **Maven** in your Android projects, please follow the [Maven + Eclipse](Building-Project-Maven-Eclipse) instructions instead.
 
 ## Configuring Eclipse
 
