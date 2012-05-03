@@ -11,7 +11,7 @@ Once you have [downloaded](Download) `AndroidAnnotations`, you may add it to you
 Please note that there are two important JARs in AndroidAnnotations:
 
 * `androidannotations-X.X.X-api.jar` is the API JAR, it must be in your build path and will be part of the final APK
-* `androidannotations-X.X.X.jar` is the processor JAR, it's only needed at compile time, and must be in the compiler classpath.
+* `androidannotations-X.X.X.jar` is the processor JAR, it is only needed at compile time, and must be in the compiler classpath.
 
 Do the following to use `AndroidAnnotations` within the Eclipse IDE:
 
