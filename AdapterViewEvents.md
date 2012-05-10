@@ -1,4 +1,4 @@
-## AdapterView events
+
 
 > Since AndroidAnnotations **1.0**
 
