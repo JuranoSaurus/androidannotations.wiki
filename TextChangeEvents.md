@@ -44,7 +44,7 @@ This annotation is intended to be used on methods to receive events defined by `
 * An int parameter named count to know the number of modified characters.
 * An int parameter named after to know the text length after the text modification.
 
-Some usage examples of @BeforeTextChange annotation:
+Some usage examples of `@BeforeTextChange` annotation:
 
 ```java
  @BeforeTextChange(R.id.helloTextView)
