@@ -180,3 +180,5 @@ public class MySingleton {
 
 }
 ```
+
+> If your bean has a `Singleton` scope, it will only keep a reference to the application context (using `context.getApplicationContext()`. That's because it leaves longer then any activity / service, so it shouldn't keep a reference to any such Android component, to avoid leaks. 
