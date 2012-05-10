@@ -17,7 +17,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 
 * [[@AfterInject|Enhance custom classes]]
 * [[@AfterViews|Injecting-Views]]
-* [[@App|]]
+* [[@App|Enhancing-the-Application-class]]
 * [[@Bean|Enhance custom classes]]
 * [[@Extra|Extras]]
 * [[@FromHtml|Injecting Html]]
