@@ -154,7 +154,6 @@ A custom component can be declared and placed in a layout just as any other View
 And because I'm using AA, I can just as easily get my custom components injected in my activity and use them!
 
 ```java
-@NoTitle
 @EActivity(R.layout.main)
 public class Main extends Activity {
 
