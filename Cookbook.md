@@ -27,6 +27,12 @@ You'll find some AndroidAnnotations recipes here!
 * How to inject [Android System Services](SystemServices)
 * How to inject [Html text](Injecting Html) in TextViews
 
+### Clear event handling
+
+* Listening to [click, touch & long click](ClickEvents) events
+* Listening to [AdapterView](AdapterViewEvents] events
+* Listening to [text changes][TextChangeEvents] 
+
 ### Simple threading
 
 * How to stop worrying about [threads](WorkingWithThreads)
