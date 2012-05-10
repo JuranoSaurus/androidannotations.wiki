@@ -64,7 +64,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@DimensionPixelSizeRes|Resources]]
 * [[@DimensionRes|Resources]]
 * [[@DrawableRes|Resources]]
-* [[@HtmlRes|Resources]]
+* [[@HtmlRes|Injecting Html]]
 * [[@IntArrayRes|Resources]]
 * [[@IntegerRes|Resources]]
 * [[@LayoutRes|Resources]]
