@@ -4,40 +4,39 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 
 ## Enhanced components
 
-* [[@EActivity|]]
-* [[@EApplication|]]
-* [[@EBean|]]
-* [[@EProvider|]]
-* [[@EReceiver|]]
-* [[@EService|]]
-* [[@EView|]]
-* [[@EViewGroup|]]
-
-## Event binding
-
-* [[@AfterTextChange|]]
-* [[@BeforeTextChange|]]
-* [[@Click|]]
-* [[@ItemClick|]]
-* [[@ItemLongClick|]]
-* [[@ItemSelect|]]
-* [[@LongClick|]]
-* [[@OptionsItem|]]
-* [[@OptionsMenu|]]
+* [[@EActivity|Enhance Activities]]
+* [[@EApplication|Enhancing-the-Application-class]]
+* [[@EBean|Enhance custom classes]]
+* [[@EProvider|Enhance ContentProviders]]
+* [[@EReceiver|Enhance BroadcastReceivers]]
+* [[@EService|Enhance Services]]
+* [[@EView|Enhance custom views]]
+* [[@EViewGroup|Enhance custom views]]
 
 ## Injection
 
-* [[@AfterInject|]]
-* [[@AfterViews|]]
+* [[@AfterInject|Enhance custom classes]]
+* [[@AfterViews|Injecting-Views]]
 * [[@App|]]
-* [[@Bean|]]
-* [[@Extra|]]
-* [[@FromHtml|]]
-* [[@RootContext|]]
-* [[@SystemService|]]
-* [[@TextChange|]]
-* [[@Touch|]]
-* [[@ViewById|]]
+* [[@Bean|Enhance custom classes]]
+* [[@Extra|Extras]]
+* [[@FromHtml|Injecting Html]]
+* [[@RootContext|Enhance custom classes]]
+* [[@SystemService|SystemServices]]
+* [[@ViewById|Injecting-Views]]
+
+## Event binding
+
+* [[@AfterTextChange|TextChangeEvents]]
+* [[@BeforeTextChange|TextChangeEvents]]
+* [[@Click|ClickEvents]]
+* [[@ItemClick|AdapterViewEvents]]
+* [[@ItemLongClick|AdapterViewEvents]]
+* [[@ItemSelect|AdapterViewEvents]]
+* [[@LongClick|ClickEvents]]
+* [[@OptionsItem|Handling Options Menu]]
+* [[@TextChange|TextChangeEvents]]
+* [[@Touch|ClickEvents]]
 
 ## Threading
 
@@ -53,6 +52,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@RoboGuice|]]
 * [[@Trace|]]
 * [[@Transactional|]]
+* [[@OptionsMenu|Handling Options Menu]]
 
 ## Resource injection
 
