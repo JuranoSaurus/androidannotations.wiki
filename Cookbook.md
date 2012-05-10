@@ -32,6 +32,7 @@ You'll find some AndroidAnnotations recipes here!
 * Listening to [click, touch & long click](ClickEvents) events
 * Listening to [AdapterView](AdapterViewEvents) events
 * Listening to [text changes](TextChangeEvents) 
+* How to simplify handling of [Options Menu](Handling Options Menu)
 
 ### Simple threading
 
@@ -42,7 +43,6 @@ You'll find some AndroidAnnotations recipes here!
 
 ### Other goodies
 
-* How to simplify handling of [Options Menu](Handling Options Menu)
 * How to add callbacks to execute code [after injection](After Injection)
 * How to save your activity [instance state](Save-instance-state)
 * How to use the simple [Rest API](Rest API)
