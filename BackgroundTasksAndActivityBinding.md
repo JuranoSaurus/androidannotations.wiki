@@ -42,10 +42,10 @@ public void MyBackgroundTask {
 
   @Background
   void doSomethingInBackground() {
-      // do something
-     MyResult result = XXX;
+    // do something
+    MyResult result = XXX;
 
-      updateUI(result);
+    updateUI(result);
   }
 
   // Notice that we manipulate the activity ref only from the UI thread
