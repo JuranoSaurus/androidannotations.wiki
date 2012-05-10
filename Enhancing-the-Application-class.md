@@ -38,6 +38,8 @@ public class MyApplication extends Application {
 
 ## Injecting your application class
 
+> Since AndroidAnnotations **2.1**
+
 You can inject the application class using the `@App` annotation:
 
 ```java
