@@ -13,39 +13,46 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@EView|]]
 * [[@EViewGroup|]]
 
+## Events
 
-
-* [[@AfterInject|]]
 * [[@AfterTextChange|]]
-* [[@AfterViews|]]
-* [[@App|]]
-* [[@Background|]]
-* [[@Bean|]]
 * [[@BeforeTextChange|]]
 * [[@Click|]]
-* [[@Extra|]]
-* [[@FromHtml|]]
-* [[@Fullscreen|]]
-* [[@Id|]]
-* [[@InstanceState|]]
 * [[@ItemClick|]]
 * [[@ItemLongClick|]]
 * [[@ItemSelect|]]
 * [[@LongClick|]]
-* [[@NoTitle|]]
-* [[@NonConfigurationInstance|]]
 * [[@OptionsItem|]]
 * [[@OptionsMenu|]]
-* [[@RoboGuice|]]
+
+## Injection
+
+* [[@AfterInject|]]
+* [[@AfterViews|]]
+* [[@App|]]
+* [[@Bean|]]
+* [[@Extra|]]
+* [[@FromHtml|]]
 * [[@RootContext|]]
 * [[@SystemService|]]
 * [[@TextChange|]]
 * [[@Touch|]]
+* [[@ViewById|]]
+
+## Threading
+
+* [[@Background|]]
+* [[@UiThread|]]
+
+## Misc
+
+* [[@Fullscreen|]]
+* [[@InstanceState|]]
+* [[@NoTitle|]]
+* [[@NonConfigurationInstance|]]
+* [[@RoboGuice|]]
 * [[@Trace|]]
 * [[@Transactional|]]
-* [[@UiThread|]]
-* [[@UiThreadDelayed|]]
-* [[@ViewById|]]
 
 ## Resource injection
 
