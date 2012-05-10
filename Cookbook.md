@@ -38,6 +38,7 @@ You'll find some AndroidAnnotations recipes here!
 * How to stop worrying about [threads](WorkingWithThreads)
 * [Fork / Join](Fork Join) for the poor Android dev
 * [Publish progress](Publish Progress) made easy
+* Background tasks and [screen rotations](BackgroundTasksAndActivityBinding)
 
 ### Other goodies
 
