@@ -20,7 +20,9 @@ void someBackgroundWork(String aParam, long anotherParam) {
 }
 ```
 
-> the method is executed on a separate thread, but this doesn't necessarily mean that a new thread will be started, because we use a shared cached [thread pool executor](http://download.oracle.com/javase/1.5.0/docs/api/java/util/concurrent/Executors.html#newCachedThreadPool%28%29) (which can be replaced) to prevent creating too much threads.
+> The method is executed on a separate thread, but this doesn't necessarily mean that a new thread will be started, because we use a shared cached [thread pool executor](http://download.oracle.com/javase/1.5.0/docs/api/java/util/concurrent/Executors.html#newCachedThreadPool%28%29) (which can be replaced) to prevent creating too much threads.
+
+> This also means that two `@Background` methods may run in parallel
 
 ## @UiThread
 
