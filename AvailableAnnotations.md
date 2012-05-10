@@ -45,10 +45,10 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 
 ## Misc
 
-* [[@Fullscreen|]]
+* [[@Fullscreen|NoTitleAndFullscreen]]
 * [[@InstanceState|Save-instance-state]]
-* [[@NoTitle|]]
-* [[@NonConfigurationInstance|]]
+* [[@NoTitle|NoTitleAndFullscreen]]
+* [[@NonConfigurationInstance|NonConfigurationInstance]]
 * [[@RoboGuice|RoboGuiceIntegration]]
 * [[@Trace|Trace-Method-Execution]]
 * [[@Transactional|SQLiteTransactions]]
