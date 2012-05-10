@@ -35,3 +35,30 @@ public class MyApplication extends Application {
   }
 }
 ```
+
+## Injecting your enhanced application class
+
+You can inject the application class using the `@App` annotation:
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @App
+  MyApplication application;
+
+}
+```
+
+It also works for any kind of annotated component, such as `@EBean`:
+```java
+@EBean
+public class MyBean {
+
+  @App
+  MyApplication application;
+
+}
+```
+
+> You can inject your application class even if it has not been annotated with `@EApplication`.
