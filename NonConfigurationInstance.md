@@ -2,7 +2,7 @@
 
 When a configuration change occurs, your activities are usually destroyed and recreated. This behavior is great to reload resources, but you usually need to transfert references to extensive states (loaded bitmaps,  network connections, actively running threads...) from the old to new activity instance.
 
-That's what [Activity.onRetainNonConfigurationInstance()](http://developer.android.com/reference/android/app/Activity.html#onRetainNonConfigurationInstance()) is for (see [RetainingAnObject](http://developer.android.com/guide/topics/resources/runtime-changes.html#RetainingAnObject). Using this method requires casting from `Object`, and can be cumbersome when you have multiple objects.
+That's what [Activity.onRetainNonConfigurationInstance()](http://developer.android.com/reference/android/app/Activity.html#onRetainNonConfigurationInstance()) is for (see [RetainingAnObject](http://developer.android.com/guide/topics/resources/runtime-changes.html#RetainingAnObject)). Using this method requires casting from `Object`, and can be cumbersome when you have multiple objects.
 
 ## @NonConfigurationInstance
 
