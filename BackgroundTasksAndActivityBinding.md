@@ -15,7 +15,10 @@ Here is an example, first of all the activity:
 @EActivity
 public class MyActivity extends Activity {
 
-  // Using @NonConfigurationInstance on a @Bean will automatically update the context ref on configuration changes (if the bean is not a singleton)
+  /* Using @NonConfigurationInstance on a @Bean will automatically 
+   * update the context ref on configuration changes,
+   * if the bean is not a singleton
+   */
   @NonConfigurationInstance
   @Bean
   MyBackgroundTask task;
