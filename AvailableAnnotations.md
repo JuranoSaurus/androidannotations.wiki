@@ -13,7 +13,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@EView|]]
 * [[@EViewGroup|]]
 
-## Events
+## Event binding
 
 * [[@AfterTextChange|]]
 * [[@BeforeTextChange|]]
