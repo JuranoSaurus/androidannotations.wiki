@@ -46,7 +46,7 @@ This annotation is intended to be used on methods to receive events defined by `
 
 Some usage examples of @BeforeTextChange annotation:
 
-```
+```java
  @BeforeTextChange(R.id.helloTextView)
  void beforeTextChangedOnHelloTextView(TextView hello, CharSequence text, int start, int count, int after) {
  	// Something Here
