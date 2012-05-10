@@ -28,6 +28,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * How to inject [intent extras](Extras) 
 * How to inject [Android System Services](SystemServices)
 * How to inject [Html text](Injecting Html) in TextViews
+* How to reinject [[NonConfiguration instances|NonConfigurationInstance]]
 
 ### Clear event handling
 
@@ -49,6 +50,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * How to save your activity [instance state](Save-instance-state)
 * How to use the simple [Rest API](Rest API)
 * How to [trace the execution of your code](Trace-Method-Execution)
+* Easily setting your activity to [[no title / fullscreen|NoTitleAndFullscreen]]
 * How to use typesafe [SharedPreferences](SharedPreferencesHelpers) 
 * How to combine [AndroidAnnotations with RoboGuice](RoboGuiceIntegration)
 * How to use the [Fragments API](FragmentActivity)
