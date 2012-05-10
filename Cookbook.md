@@ -2,6 +2,8 @@
 
 You'll find some AndroidAnnotations recipes here!
 
+You can also check the list of all [[available annotations|AvailableAnnotations]].
+
 ## General recipes
 
 * [How AndroidAnnotations works](HowItWorks)
