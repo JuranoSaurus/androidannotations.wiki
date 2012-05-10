@@ -1,6 +1,6 @@
-> Since AndroidAnnotations **1.0**
-
 ## @Click
+
+> Since AndroidAnnotations **1.0**
 
 The `@Click` annotation indicates that an activity **method** must be called when the corresponding **view** is **clicked**. 
 
