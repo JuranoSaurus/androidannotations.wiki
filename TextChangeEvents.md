@@ -5,7 +5,7 @@
 This annotation is intended to be used on methods to receive events defined by `android.text.TextWatcher.onTextChanged(CharSequence s, int start, int before, int count)` when the text is changed on the targeted TextView or subclass of TextView. The annotation value should be one or several `R.id.*` fields that refers to TextView or subclasses of TextView. If not set, the method name will be used as the `R.id.*` field name. The method may have multiple parameter:
 
 * A `android.widget.TextView` parameter to know which view has received this event
-* An `java.lang.CharSequence` parameter to get the modified text.
+* A `java.lang.CharSequence` parameter to get the modified text.
 * An int parameter named start to get the start position of the modified text.
 * An int parameter named before to know the text length before modification.
 * An int parameter named count to know the number of modified characters.
