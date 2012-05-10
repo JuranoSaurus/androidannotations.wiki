@@ -4,6 +4,7 @@
 
 * [[Get started!|GettingStarted]]
 * [[Cookbook]], full of recipes
+* [[List of all available annotations]]
 * [[Examples]]
 
 ### Questions?
