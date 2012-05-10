@@ -36,7 +36,7 @@ public class MyApplication extends Application {
 }
 ```
 
-## Injecting your enhanced application class
+## Injecting your application class
 
 You can inject the application class using the `@App` annotation:
 
