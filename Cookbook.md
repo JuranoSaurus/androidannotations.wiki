@@ -30,8 +30,8 @@ You'll find some AndroidAnnotations recipes here!
 ### Clear event handling
 
 * Listening to [click, touch & long click](ClickEvents) events
-* Listening to [AdapterView](AdapterViewEvents] events
-* Listening to [text changes][TextChangeEvents] 
+* Listening to [AdapterView](AdapterViewEvents) events
+* Listening to [text changes](TextChangeEvents) 
 
 ### Simple threading
 
@@ -40,8 +40,6 @@ You'll find some AndroidAnnotations recipes here!
 * [Publish progress](Publish Progress) made easy
 
 ### Other goodies
-
-* How to easily handle [clicks and other events](HandlingEvents)
 
 * How to simplify handling of [Options Menu](Handling Options Menu)
 * How to add callbacks to execute code [after injection](After Injection)
