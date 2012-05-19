@@ -29,5 +29,5 @@
 
 ## Tweets
 
-[Amro Mousa](https://twitter.com/#!/amdev/status/183194090140205056)
-> I freaking live by @AndAnnotations these days. Makes Android development a breeze.
+* [Amro Mousa](https://twitter.com/#!/amdev/status/183194090140205056)
+  > I freaking live by @AndAnnotations these days. Makes Android development a breeze.
