@@ -39,4 +39,8 @@
 
 * Mohit Aggarwal, on the [mailing list](https://groups.google.com/d/topic/androidannotations/0GdtkUQmh98/discussion)
 
-    > Just want to say thanks to AA. What an awesome library. So many features are just at fingertips. I recently started developing for Android and find AA indispensable for all future development. [...] Using AA is like having an extra team member.
+    > What an awesome library. So many features are just at fingertips. I [...] find AA indispensable for all future development. [...] Using AA is like having an extra team member.
+
+* funk78 in [the issues](https://github.com/excilys/androidannotations/issues/26#issuecomment-4612034)
+
+    > That was one point when i started AA where i said WOW that it wouldnt let me make mistakes and brainfuck myself like a jboss installation does
