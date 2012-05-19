@@ -181,6 +181,6 @@ public class MySingleton {
 }
 ```
 
-> Notice:
+> **Caution**
 * If your bean has a `Singleton` scope, it will only keep a reference to the application context (using `context.getApplicationContext()`. That's because it leaves longer then any activity / service, so it shouldn't keep a reference to any such Android component, to avoid memory leaks. 
 * We also disable view injection and view event binding in `@EBean` components with `Singleton` scope, for the exact same reason (views have a reference to the activity, which may therefore create a leak).
