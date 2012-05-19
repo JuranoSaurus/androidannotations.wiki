@@ -1,3 +1,7 @@
+* **Adam Giemza** wrote an article in the German monthly magazine [Android360](http://android360.de/inhalte)
+
+![Alt text](img/android360.jpg "Optional title")
+
 * **Alexandre Thomas** and **Pierre-Yves Ricau** presented AndroidAnnotations [at Devoxx France 2012](http://www.devoxx.fr/pages/viewpage.action?pageId=6128097).
 * **Alexandre Thomas** and **Pierre-Yves Ricau** presented AndroidAnnotations [at PAUG](http://www.paug.fr/conference-paug/prochaine-session-jeudi-8-mars-frameworks-android/).
 * **Pierre-Yves Ricau** presented AndroidAnnotations [at FOSDEM 2012](http://www.fosdem.org/2012/schedule/event/androidannotations).
