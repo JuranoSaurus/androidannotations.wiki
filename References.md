@@ -1,6 +1,8 @@
 * **Adam Giemza** wrote an article in the German monthly magazine [Android360](http://android360.de/inhalte)
+![Android 360](img/android360.jpg "Android 360")
+* **Matthieu Boniface** wrote an article in [GNU/Linux Magazine France](http://www.ed-diamond.com/produit.php?ref=lmhs60&id_rubrique=2&caracteristique=1-2-&caracdisp=2-4-#)
 
-![Alt text](img/android360.jpg "Optional title")
+![Linux Mag France](img/linux_mag_france.jpg "Linux Mag France") 
 
 * **Alexandre Thomas** and **Pierre-Yves Ricau** presented AndroidAnnotations [at Devoxx France 2012](http://www.devoxx.fr/pages/viewpage.action?pageId=6128097).
 * **Alexandre Thomas** and **Pierre-Yves Ricau** presented AndroidAnnotations [at PAUG](http://www.paug.fr/conference-paug/prochaine-session-jeudi-8-mars-frameworks-android/).
