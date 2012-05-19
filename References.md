@@ -6,6 +6,9 @@
 > Photo by **Claude Falguière** 
 
 * **Alexandre Thomas** and **Pierre-Yves Ricau** presented AndroidAnnotations [at PAUG](http://www.paug.fr/conference-paug/prochaine-session-jeudi-8-mars-frameworks-android/).
+
+![PAUG](img/paug.jpg "PAUG") 
+
 * **Pierre-Yves Ricau** presented AndroidAnnotations [at FOSDEM 2012](http://www.fosdem.org/2012/schedule/event/androidannotations).
 * **Matthias Kaeppler** from *Qype* [talked about AndroidAnnotations](http://uk.droidcon.com/programme/day-2#kaeppler-development) at **DroidCon London 2011**.
 
