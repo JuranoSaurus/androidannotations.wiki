@@ -175,7 +175,7 @@ AndroidAnnotations currently support two scopes:
 * the singleton scope: a new instance of the bean is created the first time it is needed. It is then retained and the same instance is always injected.
 
 ```java
-@EBean(scope = Singleton)
+@EBean(scope = Scope.Singleton)
 public class MySingleton {
 
 }
