@@ -4,7 +4,7 @@
 
 ![Linux Mag France](img/linux_mag_france.jpg "Linux Mag France") 
 
-* **Alexandre Thomas** and **Pierre-Yves Ricau** presented AndroidAnnotations [at Devoxx France 2012](http://www.devoxx.fr/pages/viewpage.action?pageId=6128097).
+* **Pierre-Yves Ricau** and **Alexandre Thomas** presented AndroidAnnotations [at Devoxx France 2012](http://www.devoxx.fr/pages/viewpage.action?pageId=6128097).
 
 ![Devoxx France](img/devoxx_france.jpg "Devoxx France") 
 > Photo by **Claude Falguière** 
