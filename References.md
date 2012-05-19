@@ -27,8 +27,16 @@
 * [Article](http://mdbsoftwares.blogspot.com/2011/07/android-annotations.html) describing **AndroidAnnotations**.
 * The author of ActiveAndroid [suggest](http://tracker.activeandroid.com/boards/2/topics/307) to someone that he should use **AndroidAnnotations**.
 
-## Tweets
+## Quotes
 
-* [Amro Mousa](https://twitter.com/#!/amdev/status/183194090140205056)
+* Amro Mousa [on Twitter](https://twitter.com/#!/amdev/status/183194090140205056)
 
     > I freaking live by @AndAnnotations these days. Makes Android development a breeze.
+
+* Jerome BaToN [on Twitter](https://twitter.com/#!/wadael/status/185696411155824640)
+
+    > @AndAnnotations achievement unlocked : you're an open source hero :)
+
+* Mohit Aggarwal, on the [mailing list](https://groups.google.com/d/topic/androidannotations/0GdtkUQmh98/discussion)
+
+    > Just want to say thanks to AA. What an awesome library. So many features are just at fingertips. I recently started developing for Android and find AA indispensable for all future development. [...] Using AA is like having an extra team member.
