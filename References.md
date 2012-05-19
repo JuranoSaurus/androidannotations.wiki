@@ -1,8 +1,4 @@
-* **Adam Giemza** wrote an article in the German monthly magazine [Android360](http://android360.de/inhalte)
-![Android 360](img/android360.jpg "Android 360")
-* **Matthieu Boniface** wrote an article in [GNU/Linux Magazine France](http://www.ed-diamond.com/produit.php?ref=lmhs60&id_rubrique=2&caracteristique=1-2-&caracdisp=2-4-#)
-
-![Linux Mag France](img/linux_mag_france.jpg "Linux Mag France") 
+## Conferences
 
 * **Pierre-Yves Ricau** and **Alexandre Thomas** presented AndroidAnnotations [at Devoxx France 2012](http://www.devoxx.fr/pages/viewpage.action?pageId=6128097).
 
@@ -12,6 +8,15 @@
 * **Alexandre Thomas** and **Pierre-Yves Ricau** presented AndroidAnnotations [at PAUG](http://www.paug.fr/conference-paug/prochaine-session-jeudi-8-mars-frameworks-android/).
 * **Pierre-Yves Ricau** presented AndroidAnnotations [at FOSDEM 2012](http://www.fosdem.org/2012/schedule/event/androidannotations).
 * **Matthias Kaeppler** from *Qype* [talked about AndroidAnnotations](http://uk.droidcon.com/programme/day-2#kaeppler-development) at **DroidCon London 2011**.
+
+## Articles
+
+* **Adam Giemza** wrote an article in the German monthly magazine [Android360](http://android360.de/inhalte)
+![Android 360](img/android360.jpg "Android 360")
+* **Matthieu Boniface** wrote an article in [GNU/Linux Magazine France](http://www.ed-diamond.com/produit.php?ref=lmhs60&id_rubrique=2&caracteristique=1-2-&caracdisp=2-4-#)
+
+![Linux Mag France](img/linux_mag_france.jpg "Linux Mag France") 
+
 * [Clean Code in Android Applications](http://blog.springsource.com/2011/08/26/clean-code-with-android/) on **SpringSource** blog
 * A Russian [blog article](http://habrahabr.ru/blogs/android_development/123966), introducing **AndroidAnnotations**.
 * A French [blog article](http://labs.excilys.com/2011/03/14/androidannotations-ou-comment-simplifier-le-dev-android), introducing **AndroidAnnotations**.
@@ -21,3 +26,8 @@
 * Quick [reference](http://ttlnews.blogspot.com/2011/08/using-dependency-injection-and.html) to **AndroidAnnotations** and **RoboGuice**.
 * [Article](http://mdbsoftwares.blogspot.com/2011/07/android-annotations.html) describing **AndroidAnnotations**.
 * The author of ActiveAndroid [suggest](http://tracker.activeandroid.com/boards/2/topics/307) to someone that he should use **AndroidAnnotations**.
+
+## Tweets
+
+[Amro Mousa](https://twitter.com/#!/amdev/status/183194090140205056)
+> I freaking live by @AndAnnotations these days. Makes Android development a breeze.
