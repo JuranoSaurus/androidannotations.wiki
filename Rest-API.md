@@ -32,6 +32,18 @@ public interface MyRestClient {
 }
 ```
 
+If you need different ROOT_URL values, you can add a `void setRootUrl(String rootUrl)` method to the interface.
+
+```java
+@Rest
+public interface MyRestClient {
+    @Get("/events")
+    EventList getEvents();
+    void setRootUrl(String rootUrl);
+}
+```
+> This can be useful if you need to create builds for different environments.
+
 ## Placeholders
 You can add URL parameters (except for the ROOT_URL in `@Rest`).
 You need to write the parameter names in brackets and you **must** define them all as parameters of your method.
@@ -304,5 +316,4 @@ public interface MyService {
 	void setRestTemplate(RestTemplate restTemplate);
 }
 ```
-
 
