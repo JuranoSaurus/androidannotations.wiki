@@ -32,6 +32,8 @@ public interface MyRestClient {
 }
 ```
 
+> Since AndroidAnnotations **2.6**
+
 If you need different ROOT_URL values, you can add a `void setRootUrl(String rootUrl)` method to the interface.
 
 ```java
@@ -316,4 +318,3 @@ public interface MyService {
 	void setRestTemplate(RestTemplate restTemplate);
 }
 ```
-
