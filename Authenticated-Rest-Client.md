@@ -4,7 +4,7 @@ AndroidAnnotations `@Rest` annotation generates an implementation that uses [Spr
 
 > Please start by reading the [[Rest API]] documentation.
 
-**Spring Android Rest Template** already provides everything needed for request authentication, so let's use it!
+**Spring Android Rest Template** already provides everything we need for request authentication, so let's use it!
 
 Let's say we have the following rest client:
 ```java
