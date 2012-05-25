@@ -31,6 +31,7 @@ AndroidAnnotations overrides `setIntent()`, and automatically reinjects the extr
 This allows you to automatically reinject the extras by calling `setIntent()` from `onNewIntent()`.
 
 ```java
+@EActivity
 public class MyActivity extends Activity {
 
     @Extra("my_string_extra")
