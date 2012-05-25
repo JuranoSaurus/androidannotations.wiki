@@ -40,17 +40,63 @@ public class PersonItemView extends LinearLayout {
 		super(context);
 	}
 
-	public PersonItemView(Context context, AttributeSet attrs) {
-		super(context, attrs);
-	}
-
-	public PersonItemView(Context context, AttributeSet attrs, int defStyle) {
-		super(context, attrs, defStyle);
-	}
-
 	public void bind(Person person) {
 		firstNameView.setText(person.firstName);
 		lastNameView.setText(person.lastName);
 	}
 }
 ```
+
+There's a `PersonFinder` implementation, let's say `InMemoryPersonFinder`, that is annotated with `@EBean`. We won't describe this implementation.
+
+The adapter directly manipulates it to bind its data and create the corresponding views:
+
+```java
+@EBean
+public class PersonListAdapter extends BaseAdapter {
+
+	List<Person> persons;
+	
+	@Bean(InMemoryPersonFinder.class)
+	PersonFinder personFinder;
+	
+	@RootContext
+	Context context;
+
+	@AfterInject
+	void initAdapter() {
+		persons = personFinder.findAll();
+	}
+
+	@Override
+	public View getView(int position, View convertView, ViewGroup parent) {
+		
+		PersonItemView personItemView;
+		if (convertView == null) {
+			personItemView = PersonItemView_.build(context);
+		} else {
+			personItemView = (PersonItemView) convertView;
+		}
+		
+		personItemView.bind(getItem(position));
+
+		return personItemView;
+	}
+	
+	@Override
+	public int getCount() {
+		return persons.size();
+	}
+
+	@Override
+	public Person getItem(int position) {
+		return persons.get(position);
+	}
+
+	@Override
+	public long getItemId(int position) {
+		return position;
+	}
+}
+```
+
