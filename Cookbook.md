@@ -53,11 +53,11 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 
 ### Other goodies
 
-* [[Authenticated Rest Client]]
 * [[Adapters and lists|adapters and lists]], the AA way
 * How to add callbacks to execute code [after injection](After Injection)
 * How to save your activity [instance state](Save-instance-state)
 * How to use the simple [Rest API](Rest API)
+* [[Authenticated Rest Client]]
 * How to [trace the execution of your code](Trace-Method-Execution)
 * Easily setting your activity to [[no title / fullscreen|NoTitleAndFullscreen]]
 * How to use typesafe [SharedPreferences](SharedPreferencesHelpers) 
