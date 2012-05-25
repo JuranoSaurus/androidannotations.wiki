@@ -47,6 +47,8 @@ public class PersonItemView extends LinearLayout {
 }
 ```
 
+> Notice that creating a custom view group that has its child views injected removes the need to use a [View Holder Pattern](http://developer.android.com/resources/samples/ApiDemos/src/com/example/android/apis/view/List14.html).
+
 There's a `PersonFinder` implementation, let's say `InMemoryPersonFinder`, that is annotated with `@EBean`. We won't describe this implementation.
 
 The adapter directly manipulates it to bind its data and create the corresponding views:
