@@ -27,7 +27,7 @@ You want to create a `PersonListActivity` that lists all the available persons. 
 The `PersonItemView` will use one `TextView` for the first name, and one `TextView` for the last name:
 
 ```java
-@EViewGroup(R.layout.prez_list_item)
+@EViewGroup(R.layout.person_item)
 public class PersonItemView extends LinearLayout {
 
 	@ViewById
