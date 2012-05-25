@@ -53,7 +53,8 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 
 ### Other goodies
 
-* A simple recipe for [[adapters and lists|adapters and lists]]
+* [[Authenticated Rest Client]]
+* [[Adapters and lists|adapters and lists]], the AA way
 * How to add callbacks to execute code [after injection](After Injection)
 * How to save your activity [instance state](Save-instance-state)
 * How to use the simple [Rest API](Rest API)
