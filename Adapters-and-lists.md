@@ -105,11 +105,11 @@ The `PersonListActivity` binds the `PersonListAdapter` to a `ListView`, and disp
 ```java
 @EActivity(R.layout.person_list)
 public class PersonListActivity extends Activity {
-    @Bean
-    PersonListAdapter adapter;
-
     @ViewById
     ListView personList;
+
+    @Bean
+    PersonListAdapter adapter;
 
     @AfterViews
     void bindAdapter() {
