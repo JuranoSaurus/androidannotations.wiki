@@ -21,3 +21,24 @@ public class MyActivity extends Activity {
 
 }
 ```
+
+## Handling `onNewIntent()`
+
+> Since AndroidAnnotations **2.6**
+
+AndroidAnnotations overrides `setIntent()`, and automatically reinjects the extras based on the given `Intent` when you call `setIntent()`.
+
+This allows you to automatically reinject the extras by calling `setIntent()` from `onNewIntent()`.
+
+```java
+public class MyActivity extends Activity {
+
+    @Extra("my_string_extra")
+    String myMessage;
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        setIntent(intent);
+    }
+}
+```
