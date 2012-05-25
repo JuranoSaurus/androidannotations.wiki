@@ -1,10 +1,8 @@
 > Since AndroidAnnotations **2.2**
 
-## Authentication with `@Rest`
+AndroidAnnotations `@Rest` annotation generates an implementation that uses [Spring Android Rest Template](http://static.springsource.org/spring-android/docs/1.0.x/reference/htmlsingle/).
 
 > Please start by reading the [[Rest API]] documentation.
-
-AndroidAnnotations `@Rest` annotation generates an implementation that uses [Spring Android Rest Template](http://static.springsource.org/spring-android/docs/1.0.x/reference/htmlsingle/).
 
 **Spring Android Rest Template** already provides everything needed for request authentication, so let's use it!
 
