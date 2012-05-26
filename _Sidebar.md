@@ -14,10 +14,10 @@
 * Join the [Mailing list](http://groups.google.com/group/androidannotations)
 * Create [an issue](https://github.com/excilys/androidannotations/issues)
 
-### AA love
+### Enjoying AndroidAnnotations
 
-* [[References]]
 * [[Apps using AndroidAnnotations]]
+* [[References]]
 
 ### Developing AndroidAnnotations
 
