@@ -14,7 +14,9 @@
 * **Looking for recipes?** Read [[the cookbook|Cookbook]]
 
 ## Code sample
-Is your Android code easy to **write**, read, and **maintain**? Here is how clear it will be with AndroidAnnotations:
+Is your Android code easy to **write**, read, and **maintain**?
+
+Here is how clear it will be with AndroidAnnotations:
 
 ```java
 @EActivity(R.layout.translate) // Sets content view to R.layout.translate
