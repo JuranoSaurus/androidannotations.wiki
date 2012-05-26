@@ -34,7 +34,7 @@ Using **Java annotations**, developers can show their **intent** and let Android
 ## Code sample
 Is your Android code easy to **write**, read, and **maintain**?
 
-Here is how clear it will be with AndroidAnnotations:
+Look at that:
 
 ```java
 @EActivity(R.layout.translate) // Sets content view to R.layout.translate
