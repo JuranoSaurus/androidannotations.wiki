@@ -18,6 +18,7 @@
 
 * [[Apps using AndroidAnnotations]]
 * [[References]]
+* [[Sponsors]]
 
 ### Developing AndroidAnnotations
 
