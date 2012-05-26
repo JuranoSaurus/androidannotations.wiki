@@ -47,3 +47,6 @@
 * funk78 in [an issue](https://github.com/excilys/androidannotations/issues/26#issuecomment-4612034)
 
     > That was one point when i started AA where i said WOW that it wouldnt let me make mistakes and brainfuck myself like a jboss installation does
+
+* Matteo Panella [on Twitter](https://twitter.com/rfc1459/status/206098716136980482)
+    > @AndAnnotations is perhaps the most clever use case for the Java APT I ever saw. Great job, guys :-)
