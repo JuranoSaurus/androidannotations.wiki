@@ -6,14 +6,15 @@
 * **Rest client**: define a client interface with a few annotations, and AndroidAnnotations takes care of the implementation details.
 * AndroidAnnotations provide those good things and even more for **less than 50kb**, without any runtime [perf impact](https://github.com/excilys/androidannotations/wiki/FAQ#wiki-perf-impact)!
 
-
 ## Next step
 
 * **Convinced?** [[Get started!|GettingStarted]]
 * **Curious?** Read [[how it works|HowItWorks]]
 * **Need proofs?** See the [[apps already using AndroidAnnotations|Apps using AndroidAnnotations]]
 * **Looking for recipes?** Read [[the cookbook|Cookbook]]
-* Quick **example** of how clear your code will be:
+
+## Code sample
+Is your Android code easy to **write**, read, and **maintain**? Here is how clear it will be with AndroidAnnotations:
 
 ```java
 @EActivity(R.layout.translate) // Sets content view to R.layout.translate
@@ -48,3 +49,9 @@ public class TranslateActivity extends Activity {
     // [...]
 }
 ```
+
+
+***
+The project logo is based on the [Android logo](http://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg), created and [shared by Google](http://code.google.com/policies.html) and used according to terms described in the [Creative Commons 3.0 Attribution License](http://creativecommons.org/licenses/by/3.0/).
+
+Android is a trademark of Google Inc. Use of this trademark is subject to [Google Permissions](http://www.google.com/permissions/index.html). 
