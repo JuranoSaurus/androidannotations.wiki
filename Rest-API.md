@@ -241,26 +241,8 @@ You can directly annotate the `@Rest` interface but only `@Get` and `@Post` will
 @Rest("http://company.com/ajax/services")
 @Accept(MediaType.APPLICATION_XML)
 public interface MyService {
-	RestTemplate getRestTemplate();
-	void setRestTemplate(RestTemplate restTemplate);
 }
 ```
-
-Prior to the Spring Android 1.0 release, some `MessageConverter`s were included by default when creating a new `RestTemplate` instance. It is not the case any more, for performance reasons. This means that you need to add those manually.
-
-You can replace the RestTemplate with an instance that has the default `MessageConverter`s:
-
-```java
-restClient.setRestTemplate(new RestTemplate(true));
-```
-
-Or you can manually add the needed ones:
-
-```java
-restClient.getRestTemplate().getMessageConverters().add(new MappingJacksonHttpMessageConverter());
-```
-
-> We are working on [a feature](https://github.com/excilys/androidannotations/issues/206) that will let you define the converters directly on the interface.
 
 # Using your REST client
 ## @RestService
@@ -287,8 +269,26 @@ The generated implementation of your annotated interface uses String Android Res
 ```java
 @Rest("http://company.com/ajax/services")
 public interface MyService {
-
+	RestTemplate getRestTemplate();
+	void setRestTemplate(RestTemplate restTemplate);
 }
+```
+
+Prior to the Spring Android 1.0 release, some `MessageConverter`s were included by default when creating a new `RestTemplate` instance. It is not the case any more, for performance reasons. This means that you need to add those manually.
+
+You can replace the RestTemplate with an instance that has the default `MessageConverter`s:
+
+```java
+restClient.setRestTemplate(new RestTemplate(true));
+```
+
+Or you can manually add the needed ones:
+
+```java
+restClient.getRestTemplate().getMessageConverters().add(new MappingJacksonHttpMessageConverter());
+```
+
+> We are working on [a feature](https://github.com/excilys/androidannotations/issues/206) that will let you define the converters directly on the interface.
 
 # A Full REST API example
 
