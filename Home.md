@@ -12,11 +12,7 @@
 * Curious? Read [[how it works|HowItWorks]]
 * Need proofs? See the [[apps already using AndroidAnnotations|Apps using AndroidAnnotations]]
 * Looking for recipes? Read [[the cookbook|Cookbook]]
-
-
-#Is your Android code easy to write, read, and maintain?
-
-## What do you think of this?
+* Quick example of how clear your code will be:
 
 ```java
 @EActivity(R.layout.translate) // Sets content view to R.layout.translate
