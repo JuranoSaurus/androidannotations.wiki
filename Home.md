@@ -1,4 +1,19 @@
-"_The ratio of time spent reading [code] versus writing is well over 10 to 1 [therefore] making it easy to read makes it easier to write._" - **Robert C. Martin**
+## Goals
+
+We want to facilitate the **writing** and the **maintenance** of Android applications.
+
+### How?
+
+We believe that simple code with clear intents is the best way to achieve those goals. As **Robert C. Martin** said:
+
+> _The ratio of time spent reading [code] versus writing is well over 10 to 1 [therefore] making it easy to read makes it easier to write._
+
+simplify the Android development model, and
+
+Our goal is to simplify the Android development model, and get rid of the unneeded complexity 
+
+Using Java annotations, developers can show their intent 
+
 
 
 
