@@ -62,6 +62,7 @@ ant release
 
 Potential issues
 ---------------
+* If you have just upgraded your SDK, the content of __$ANDROID_SDK_ROOT$/tools/ant/build.xml__ may be changed. The result is your ant build could be broken. The solution is to replace the content of the `-compile` target into the **build.xml** of your project by the new `-compile` target content defined into __$ANDROID_SDK_ROOT$/tools/ant/build.xml__ 
 * If you put the two AndroidAnnotations jars in the __$PROJECT_ROOT$/libs__ you will encounter the following error: 
 ```
 java.lang.IllegalArgumentException: already added: Lcom/googlecode/androidannotations/annotations/AfterViews;
