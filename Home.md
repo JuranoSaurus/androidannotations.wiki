@@ -8,5 +8,5 @@
 
 ### Convinced? [[Get started!|GettingStarted]]
 ### Curious? Read [[how it works|HowItWorks]]
-### Need proofs? See the [[apps already using AndroidAnnotations]]
+### Need proofs? See the [[apps already using AndroidAnnotations|Apps using AndroidAnnotations]]
 ### Looking for recipes? Read [[the cookbook|Cookbook]]
