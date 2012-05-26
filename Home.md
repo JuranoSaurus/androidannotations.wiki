@@ -4,8 +4,6 @@
 
 We want to facilitate the **writing** and the **maintenance** of Android applications.
 
-### How?
-
 We believe that simple code with **clear intents** is the best way to achieve those goals.
 
 **Robert C. Martin** wrote:
@@ -13,6 +11,8 @@ We believe that simple code with **clear intents** is the best way to achieve th
 > _The ratio of time spent reading [code] versus writing is well over 10 to 1 [therefore] making it easy to read makes it easier to write._
 
 While we all enjoy developing Android applications, we often wonder: Why do we always need to write the same code over and over? Why are our apps harder and harder to maintain?  `Context` and `Activity` **god objects**, complexity of juggling with **threads**, hard to discover API, loads of **anonymous listener classes**, tons of unneeded **casts**... can't we improve that?
+
+### How?
 
 Using **Java annotations**, developers can show their **intent** and let AndroidAnnotations generate the **plumbing** code at **compile time**.
 
