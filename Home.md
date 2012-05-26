@@ -1,3 +1,7 @@
+"_The ratio of time spent reading [code] versus writing is well over 10 to 1 [therefore] making it easy to read makes it easier to write._" - **Robert C. Martin**
+
+
+
 ## Features
 
 * **Simplified threading model**: annotate your methods to ensure they'll be executed on the UI thread or on a background thread.
