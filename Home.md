@@ -6,5 +6,7 @@
 * **Rest client**: define a client interface with a few annotations, and AndroidAnnotations takes care of the implementation details.
 * AndroidAnnotations provides those good things and even more for less than 50kb, without any runtime perf impact!
 
-### [[Get started!|GettingStarted]]
-### Feeling curious? 
+### Convinced? [[Get started!|GettingStarted]]
+### Curious? Read [[how it works|HowItWorks]]
+### Need proofs? See the [[apps already using AndroidAnnotations]]
+### Looking for recipes? Read [[the cookbook|Cookbook]]
