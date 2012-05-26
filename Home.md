@@ -8,11 +8,11 @@
 
 ## Next step
 
-* Convinced? [[Get started!|GettingStarted]]
-* Curious? Read [[how it works|HowItWorks]]
-* Need proofs? See the [[apps already using AndroidAnnotations|Apps using AndroidAnnotations]]
-* Looking for recipes? Read [[the cookbook|Cookbook]]
-* Quick example of how clear your code will be:
+* **Convinced?** [[Get started!|GettingStarted]]
+* **Curious?** Read [[how it works|HowItWorks]]
+* **Need proofs?** See the [[apps already using AndroidAnnotations|Apps using AndroidAnnotations]]
+* **Looking for recipes?** Read [[the cookbook|Cookbook]]
+* Quick **example** of how clear your code will be:
 
 ```java
 @EActivity(R.layout.translate) // Sets content view to R.layout.translate
