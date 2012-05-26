@@ -62,7 +62,6 @@ ant release
 
 Potential issues
 ---------------
-* If you have just upgraded your SDK, the content of __$ANDROID_SDK_ROOT$/tools/ant/build.xml__ may be changed. The result is your ant build could be broken. The solution is to replace the content of the `-compile` target into the **build.xml** of your project by the new `-compile` target content defined into __$ANDROID_SDK_ROOT$/tools/ant/build.xml__ 
 * If you put the two AndroidAnnotations jars in the __$PROJECT_ROOT$/libs__ you will encounter the following error: 
 ```
 java.lang.IllegalArgumentException: already added: Lcom/googlecode/androidannotations/annotations/AfterViews;
@@ -72,3 +71,5 @@ _androidannotations-X.Y-api.jar_ is a subset of _androidannotations-X.Y.jar_. So
 This error is thrown when the dx command is invoked and two classes with the same name and package name are detected. To prevent this error you have to move *androidannotations-X.Y.jar* file away from the *$PROJECT_ROOT$/libs* folder. 
 
 * Anything else ? Contact us on the [mailing list](http://groups.google.com/group/androidannotations), or [create an issue](https://github.com/excilys/androidannotations/issues), and we'll try to help you.
+
+* After upgrading the Android SDK, the content of __$ANDROID_SDK_ROOT$/tools/ant/build.xml__ may have changed. Therefore, your ant build may be broken. The solution is to replace the content of the `-compile` target into the **build.xml** of your project by the new `-compile` target content defined into __$ANDROID_SDK_ROOT$/tools/ant/build.xml__ 
