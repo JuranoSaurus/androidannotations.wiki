@@ -1,28 +1,27 @@
-## Goals
+## Introduction
+
+### Goals
 
 We want to facilitate the **writing** and the **maintenance** of Android applications.
 
 ### How?
 
-We believe that simple code with clear intents is the best way to achieve those goals. As **Robert C. Martin** said:
+We believe that simple code with **clear intents** is the best way to achieve those goals.
+
+**Robert C. Martin** wrote:
 
 > _The ratio of time spent reading [code] versus writing is well over 10 to 1 [therefore] making it easy to read makes it easier to write._
 
-simplify the Android development model, and
+While we all enjoy developing Android applications, we often wonder: Why do we always need to write the same code over and over? Why are our apps harder and harder to maintain?  `Context` and `Activity` **god objects**, complexity of juggling with **threads**, hard to discover API, loads of **anonymous listener classes**, tons of unneeded **casts**... can't we improve that?
 
-Our goal is to simplify the Android development model, and get rid of the unneeded complexity 
-
-Using Java annotations, developers can show their intent 
-
-
-
+Using **Java annotations**, developers can show their **intent** and let AndroidAnnotations generate the **plumbing** code at **compile time**.
 
 ## Features
 
-* **Simplified threading model**: annotate your methods to ensure they'll be executed on the UI thread or on a background thread.
-* **Event binding**: annotate methods to handle events on views, no more ugly anonymous listener classes!
-* **Dependency injection**: inject views, extras, system services, resources, and even custom objects and let AndroidAnnotations take care of the details.
-* **Rest client**: define a client interface with a few annotations, and AndroidAnnotations takes care of the implementation details.
+* **Dependency injection**: inject views, extras, system services, resources, ...
+* **Simplified threading model**: annotate your methods so that they execute on the UI thread or on a background thread.
+* **Event binding**: annotate methods to handle events on views, **no more ugly anonymous listener classes**!
+* **Rest client**: create a client interface, AndroidAnnotations generates the implementation.
 * AndroidAnnotations provide those good things and even more for **less than 50kb**, without any runtime [perf impact](https://github.com/excilys/androidannotations/wiki/FAQ#wiki-perf-impact)!
 
 ## Next step
