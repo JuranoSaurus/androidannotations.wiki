@@ -5,6 +5,7 @@
 * [[Get started!|GettingStarted]]
 * [[Cookbook]], full of recipes
 * List of all [[available annotations|AvailableAnnotations]]
+* [[Release Notes|ReleaseNotes]]
 * [[Examples]]
 
 ### Questions?
@@ -13,10 +14,11 @@
 * Join the [Mailing list](http://groups.google.com/group/androidannotations)
 * Create [an issue](https://github.com/excilys/androidannotations/issues)
 
+### AA love
+
+* [[References]]
+* [[Apps using AndroidAnnotations]]
+
 ### Developing AndroidAnnotations
 
 * [[Contributing]]
-
-### Misc
-* [[Release Notes|ReleaseNotes]]
-* [[References]]
