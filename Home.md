@@ -7,3 +7,4 @@
 * AndroidAnnotations provides those good things and even more for less than 50kb, without any runtime perf impact!
 
 ### [[Get started!|GettingStarted]]
+### Feeling curious? 
