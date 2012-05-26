@@ -4,7 +4,8 @@
 * **Event binding**: annotate methods to handle events on views, no more ugly anonymous listener classes!
 * **Dependency injection**: inject views, extras, system services, resources, and even custom objects and let AndroidAnnotations take care of the details.
 * **Rest client**: define a client interface with a few annotations, and AndroidAnnotations takes care of the implementation details.
-* AndroidAnnotations provides those good things and even more for less than 50kb, without any runtime perf impact!
+* AndroidAnnotations provide those good things and even more for **less than 50kb**, without any runtime [perf impact](https://github.com/excilys/androidannotations/wiki/FAQ#wiki-perf-impact)!
+
 
 ## Next step
 
