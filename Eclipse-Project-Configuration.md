@@ -27,7 +27,7 @@ Do the following to use `AndroidAnnotations` within the Eclipse IDE:
 
 ## Troubleshooting
 
-* When AndroidAnnotations is activcated, You should now see any annotation problem as a regular error marker within the editor and in the _**Problem**_ view.
+* When AndroidAnnotations is activated, You should now see any annotation problem as a regular error marker within the editor and in the _**Problem**_ view.
 
 * If you get a `java.lang.IllegalArgumentException: already added: Lcom/googlecode/androidannotations/annotations/AfterInject;` when compiling, please check that you did **not** put the processor jar `androidannotations-X.X.X.jar` in the `libs` folder.
 
