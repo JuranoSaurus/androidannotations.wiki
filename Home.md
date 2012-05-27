@@ -21,7 +21,7 @@ Using **Java annotations**, developers can show their **intent** and let Android
 * **Dependency injection**: inject views, extras, system services, resources, ...
 * **Simplified threading model**: annotate your methods so that they execute on the UI thread or on a background thread.
 * **Event binding**: annotate methods to handle events on views, **no more ugly anonymous listener classes**!
-* **Rest client**: create a client interface, AndroidAnnotations generates the implementation.
+* **REST client**: create a client interface, AndroidAnnotations generates the implementation.
 * AndroidAnnotations provide those good things and even more for **less than 50kb**, without any runtime [perf impact](https://github.com/excilys/androidannotations/wiki/FAQ#wiki-perf-impact)!
 
 ## Next step
