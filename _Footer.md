@@ -1,1 +1,1 @@
-Simple and powerful Android code!
+Fast Android Development. Easy maintainance.
