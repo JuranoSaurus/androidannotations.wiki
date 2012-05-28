@@ -102,16 +102,16 @@ Please be aware that `@FragmentById` and `@FragmentByTag` can only **inject** fr
 ```java
 @EActivity(R.layout.fragments)
 public class MyFragmentActivity extends FragmentActivity {
-	@FragmentById
-	public MyFragment myFragment;
+  @FragmentById
+  MyFragment myFragment;
 	
-	@FragmentById(R.id.myFragment)
-	public MyFragment myFragment2;
+  @FragmentById(R.id.myFragment)
+  MyFragment myFragment2;
 	
-	@FragmentByTag
-	public MyFragment myFragmentTag;
+  @FragmentByTag
+  MyFragment myFragmentTag;
 	
-	@FragmentByTag("myFragmentTag")
-	public MyFragment myFragmentTag2;
+  @FragmentByTag("myFragmentTag")
+  MyFragment myFragmentTag2;
 }
 ```
