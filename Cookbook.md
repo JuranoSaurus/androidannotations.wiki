@@ -14,6 +14,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 ### Enhanced components
 
 * How to enhance [Activities](Enhance Activities)
+* How to enhance [[Fragments|Enhance Fragments]]
 * How to enhance [custom classes](Enhance custom classes)
 * How to enhance [custom views](Enhance custom views)
 * How to enhance your [Application class](Enhancing-the-Application-class)
