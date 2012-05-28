@@ -89,3 +89,29 @@ public class MyFragment extends Fragment {
 
 > View injection and event listener binding will only be based on views contained inside the fragment. Note, however, that it's isn't currently the case for `@EBean` injected inside fragments: they have access to the activity views.
 
+### Injecting Fragments
+
+You may inject fragments in classes annotated with `@EActivity`, `@EFragment`, `@EView`, `@EViewGroup`, `@EBean`, using `@FragmentById` or `@FragmentByTag`. If you don't specify any value on the annotation, the field name is used.
+
+> We recommend using `@FragmentById` rather then `@FragmentByTag`, because no compile time validation is performed for the latter.
+
+Please be aware that `@FragmentById` and `@FragmentByTag` can only **inject** fragments, not create them, so they must already exist in the activity (either by defining them in the layout or by creating them programmatically in `onCreate()`.
+
+> You can inject fragments even if they are not annotated with `@EFragment`.
+
+```java
+@EActivity(R.layout.fragments)
+public class MyFragmentActivity extends FragmentActivity {
+	@FragmentById
+	public MyFragment myFragment;
+	
+	@FragmentById(R.id.myFragment)
+	public MyFragment myFragment2;
+	
+	@FragmentByTag
+	public MyFragment myFragmentTag;
+	
+	@FragmentByTag("myFragmentTag")
+	public MyFragment myFragmentTag2;
+}
+```
