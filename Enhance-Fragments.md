@@ -89,6 +89,38 @@ public class MyFragment extends Fragment {
 
 > View injection and event listener binding will only be based on views contained inside the fragment. Note, however, that it's isn't currently the case for `@EBean` injected inside fragments: they have access to the activity views.
 
+### Fragment Layout
+
+The standard way to associate a view with a fragment is to override `onCreate()` view:
+
+```java
+@EFragment
+public class MyFragment extends Fragment {
+    public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
+        View view = inflater.inflate(R.layout.my_fragment_layout, container, false);
+        return view;
+    }
+}
+```
+
+You can let AndroidAnnotations handle that for you by setting the `value` param of the `@EFragment` annotation:
+
+```java
+@EFragment(R.layout.my_fragment_layout)
+public class MyFragment extends Fragment {
+}
+```
+
+If you need to override `onCreateView()` (for example because you need to access `savedInstanceState`), you can still let AndroidAnnotations handle the layout creation by returning `null`:
+
+@EFragment(R.layout.my_fragment_layout)
+public class MyFragment extends Fragment {
+    public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
+        return null;
+    }
+}
+```
+
 ### Injecting Fragments
 
 You may inject fragments in classes annotated with `@EActivity`, `@EFragment`, `@EView`, `@EViewGroup`, `@EBean`, using `@FragmentById` or `@FragmentByTag`. If you don't specify any value on the annotation, the field name is used.
