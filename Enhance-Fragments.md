@@ -111,7 +111,7 @@ public class MyFragment extends Fragment {
 }
 ```
 
-If you need to override `onCreateView()` (for example because you need to access `savedInstanceState`), you can still let AndroidAnnotations handle the layout creation by returning `null`:
+If you need to override `onCreateView()`, e.g. because you need to access `savedInstanceState`, you can still let AndroidAnnotations handle the layout creation by returning `null`:
 
 ```java
 @EFragment(R.layout.my_fragment_layout)
