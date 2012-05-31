@@ -42,24 +42,4 @@ void doInUiThread(String aParam, long anotherParam) {
 }
 ```
 
-## @UiThreadDelayed
-
-> ```@UiThreadDelayed``` is **deprecated** as of version **2.5**. You should use ```@UiThread(delay="2000")``` instead.
-
-The `@UiThreadDelayed` annotation indicates that an activity **method** will run in the [ui thread](http://developer.android.com/guide/topics/fundamentals.html#threads), **after** the specified amount of time elapses.
-
-The method must not be private and must not declare throwing any exception.
-
-Usage example:
-```java
-void myMethod() {
-    doInUiThreadDelayed("hello", 42);
-}
-
-@UiThreadDelayed(2000)
-void doInUiThreadDelayed(String aParam, long anotherParam) {
-    [...]
-}
-```
-
 No more `AsyncTask<Param, Progress, Result>`!!
