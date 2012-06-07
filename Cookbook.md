@@ -30,6 +30,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * How to inject [Android System Services](SystemServices)
 * How to inject [Html text](Injecting Html) in TextViews
 * How to reinject [[NonConfiguration instances|NonConfigurationInstance]]
+* [[Simple HTTPS|Simple-HTTPS]] with HttpClient
 
 ### Clear event handling
 
