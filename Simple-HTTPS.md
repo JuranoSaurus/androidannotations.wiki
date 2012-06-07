@@ -31,7 +31,7 @@ Usually your private key (client certificate)
 
 * _keyStorePwd_: Your KeyStore password (default is changeit)
 
-* allowAllHostnames: boolean, if true, authorizes any TLS/SSL hostname (default `true`) If false, Hostname in certificate (DN) must match the URL
+* _allowAllHostnames_: boolean, if true, authorizes any TLS/SSL hostname (default `true`) If false, Hostname in certificate (DN) must match the URL
 
 > Note: Prior to ICS, Android accept [Key|Trust]store only in BKS format (Bouncycastle Key Store)
 
