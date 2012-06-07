@@ -24,7 +24,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@FragmentById|Enhance-Fragments]]
 * [[@FragmentByTag|Enhance-Fragments]]
 * [[@FromHtml|Injecting Html]]
-* [[@@HttpsClient|Simple-HTTPS]]
+* [[@HttpsClient|Simple-HTTPS]]
 * [[@NonConfigurationInstance|NonConfigurationInstance]]
 * [[@RootContext|Enhance custom classes]]
 * [[@SystemService|SystemServices]]
