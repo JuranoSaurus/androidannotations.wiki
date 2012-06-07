@@ -2,9 +2,9 @@
 
 ## @HttpsClient
 
-The `@HttpsClient` simplifies HTTPS requests by configuring the KeyStore, TrustStore and Hostname Verification on the `HttpClient` instance.
+The `@HttpsClient` simplifies HTTPS requests by injecting a `HttpClient` instance with a configured KeyStore, TrustStore and Hostname Verification.
  
-All the parameters are optionals.
+All parameters are optionals.
 
 ### Usage examples
 
