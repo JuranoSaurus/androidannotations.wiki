@@ -7,7 +7,7 @@ Now that your project is [configured](Eclipse-Project-Configuration) to use **An
 @EActivity(R.layout.main)
 public class MyActivity extends Activity {
 
-    @ViewById
+    @ViewById(R.id.myInput)
     EditText myInput;
         
     @ViewById(R.id.myTextView)
