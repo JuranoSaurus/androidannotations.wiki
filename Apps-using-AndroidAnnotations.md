@@ -1,5 +1,6 @@
 >If you release on the market an application that uses AndroidAnnotations, [let us know](http://groups.google.com/group/androidannotations) and we'll add it to this list.
 
+[Your app here](http://groups.google.com/group/androidannotations) | VuzZz | App EasyShare | Capico | Magic 8 Ball |
 -------------------------------------------------------------------|----------|---------------|--------|--------------|
 [Your app here](http://groups.google.com/group/androidannotations) | [![VuzZz](https://lh3.ggpht.com/P6lH2rtUnKFqZhQbEvV48sr67hqtZ69rGe1mV45swwyhxbyRNk_8r0zRsIUJNAEiJQ=w124)](https://market.android.com/details?id=com.vuzzz.android) | [![App EasyShare Logo](https://github.com/excilys/androidannotations/wiki/img/app-easyshare.png)](https://market.android.com/details?id=info.piwai.marketappshare) | [![Capico Logo](https://github.com/excilys/androidannotations/wiki/img/capico.png)](https://market.android.com/details?id=com.excilys.condor.android.application)| [![Magic 8 Ball Logo](https://github.com/excilys/androidannotations/wiki/img/magic-8-ball.png)](https://market.android.com/details?id=com.mdb.android.magicball) |
 Light Saber Jedi | Electric Shaver | SMS Scheduler | Coin Flip | Screen broken |
