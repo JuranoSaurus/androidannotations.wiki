@@ -20,14 +20,14 @@ Released on March 30, 2012
 
 ### Main changes
 
-* #110 **`@UiThreadDelayed` has been removed, use `@UiThread(delay=2000)` instead.**
-* #3 [Fragment support](https://github.com/excilys/androidannotations/wiki/Enhance-Fragments), yeah!
-* #188 In `@Extra`, the String parameter for the extra name is now [optional](https://github.com/excilys/androidannotations/wiki/Extras), it uses the annotated field name.
-* #219 [Simple HTTPS](https://github.com/excilys/androidannotations/wiki/Simple-HTTPS) with `@HttpsClient`.
-* #177 [Integration with ActionBarSherlock](https://github.com/excilys/androidannotations/wiki/ActionBarSherlockIntegration) and support for `@OptionsItem` and `OptionsMenu`.
-* #120 Support for [text change events](https://github.com/excilys/androidannotations/wiki/TextChangeEvents), with `@BeforeTextChanged`, `@TextChanged`, `@AfterTextChanged`.
-* #166 `@Extra` fields are reinjected every time you call `setIntent()`
-* #171 You can define a `void setRootUrl(String rootUrl);` method on your `@Rest` interfaces to set the root url at runtime.
+* [#110](https://github.com/excilys/androidannotations/issues/110) **`@UiThreadDelayed` has been removed, use `@UiThread(delay=2000)` instead.**
+* [#3](https://github.com/excilys/androidannotations/issues/3) [Fragment support](https://github.com/excilys/androidannotations/wiki/Enhance-Fragments), yeah!
+* [#188](https://github.com/excilys/androidannotations/issues/188) In `@Extra`, the String parameter for the extra name is now [optional](https://github.com/excilys/androidannotations/wiki/Extras), it uses the annotated field name.
+* [#219](https://github.com/excilys/androidannotations/issues/219) [Simple HTTPS](https://github.com/excilys/androidannotations/wiki/Simple-HTTPS) with `@HttpsClient`.
+* [#177](https://github.com/excilys/androidannotations/issues/177) [Integration with ActionBarSherlock](https://github.com/excilys/androidannotations/wiki/ActionBarSherlockIntegration) and support for `@OptionsItem` and `OptionsMenu`.
+* [#120](https://github.com/excilys/androidannotations/issues/120) Support for [text change events](https://github.com/excilys/androidannotations/wiki/TextChangeEvents), with `@BeforeTextChanged`, `@TextChanged`, `@AfterTextChanged`.
+* [#166](https://github.com/excilys/androidannotations/issues/166) `@Extra` fields are reinjected every time you call `setIntent()`
+* [#171](https://github.com/excilys/androidannotations/issues/171) You can define a `void setRootUrl(String rootUrl);` method on your `@Rest` interfaces to set the root url at runtime.
 
 By the way, have you noticed the new [androidannotations.org](http://androidannotations.org) website?
 
