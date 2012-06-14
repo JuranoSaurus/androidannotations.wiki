@@ -4,15 +4,19 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 >Note: Items in **bold** are not backward compatible.
 
-## Upcoming release: 2.6
+## Upcoming release: 2.7
 
 >Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
 
-See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=3) for the **2.6** milestone.
+See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=5) for the **2.7** milestone.
 
-<h2>Latest release: 2.5.1 <a href="#wiki-2.5.1" name="2.5.1">#</a></h2>
+<h2>Latest release: 2.6 <a href="#wiki-2.6" name="2.6">#</a></h2>
+
+Released on Juin 14, 2012
 
 [Download it](Download) or update your [Maven configuration](Building-Project-Maven-Eclipse).
+
+<h2>2.5.1 <a href="#wiki-2.5.1" name="2.5.1">#</a></h2>
 
 Released on March 30, 2012
 
