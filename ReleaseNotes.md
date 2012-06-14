@@ -26,7 +26,7 @@ Released on March 30, 2012
 * [#177](https://github.com/excilys/androidannotations/issues/177) Integration with [ActionBarSherlock](https://github.com/excilys/androidannotations/wiki/ActionBarSherlockIntegration).
 * [#120](https://github.com/excilys/androidannotations/issues/120) Support for [text change](https://github.com/excilys/androidannotations/wiki/TextChangeEvents) events.
 * [#166](https://github.com/excilys/androidannotations/issues/166) `@Extra` fields are reinjected every time you call `setIntent()`
-* [#171](https://github.com/excilys/androidannotations/issues/171) You can define a `void setRootUrl(String rootUrl);` method on your `@Rest` interfaces to set the root url at runtime.
+* [#171](https://github.com/excilys/androidannotations/issues/171) Set the root url of your `@Rest` interfaces at runtime with `setRootUrl(String rootUrl);`.
 * [#219](https://github.com/excilys/androidannotations/issues/219) [Simple HTTPS](https://github.com/excilys/androidannotations/wiki/Simple-HTTPS).
 
 By the way, have you noticed the new [androidannotations.org](http://androidannotations.org) website?
