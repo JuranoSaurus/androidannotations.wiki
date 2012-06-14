@@ -4,9 +4,7 @@
 
 ## @Background
 
-The `@Background` annotation indicates that an activity **method** will run in **a thread** other than the [ui thread](http://developer.android.com/guide/topics/fundamentals.html#threads).
-
-The method must not be private and must not declare throwing any exception.
+The `@Background` annotation indicates that a **method** will run in **a thread** other than the [ui thread](http://developer.android.com/guide/topics/fundamentals.html#threads).
 
 Usage example:
 ```java
@@ -26,9 +24,7 @@ void someBackgroundWork(String aParam, long anotherParam) {
 
 ## @UiThread
 
-The `@UiThread` annotation indicates that an activity **method** will run in the [ui thread](http://developer.android.com/guide/topics/fundamentals.html#threads).
-
-The method must not be private and must not declare throwing any exception.
+The `@UiThread` annotation indicates that a **method** will run in the [ui thread](http://developer.android.com/guide/topics/fundamentals.html#threads).
 
 Usage example:
 ```java
@@ -43,3 +39,12 @@ void doInUiThread(String aParam, long anotherParam) {
 ```
 
 No more `AsyncTask<Param, Progress, Result>`!!
+
+### Delay
+
+If you need to add a delay before a method is run on the UI Thread, you can use the `delay` parameter:
+```java
+@UiThread(delay=2000)
+void doInUiThreadAfterTwoSeconds() {
+}
+```
