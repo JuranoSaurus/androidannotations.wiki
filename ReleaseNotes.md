@@ -16,10 +16,6 @@ Released on June 14, 2012
 
 [Download it](Download) or update your [Maven configuration](Building-Project-Maven-Eclipse).
 
-### Bu
-
-<h2>2.5.1 <a href="#wiki-2.5.1" name="2.5.1">#</a></h2>
-
 Released on March 30, 2012
 
 ### Main changes
@@ -30,6 +26,10 @@ Released on March 30, 2012
 We fixed **29 issues** in this release.
 
 You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=3&state=closed) for the **2.6 Release** to see all the changes.
+
+<h2>2.5.1 <a href="#wiki-2.5.1" name="2.5.1">#</a></h2>
+
+### Bugfixes
 
 * `@InstanceState` mades AA crash due to a wrong compile time Android dependency.
 
