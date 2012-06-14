@@ -20,7 +20,12 @@ Released on March 30, 2012
 
 ### Main changes
 
-* #219: [Simple HTTPS](https://github.com/excilys/androidannotations/wiki/Simple-HTTPS) with `@HttpsClient`
+* #3 [Fragment support](https://github.com/excilys/androidannotations/wiki/Enhance-Fragments), yeah!
+* #188 `@Extra` String parameter for the extra name is now [optional](https://github.com/excilys/androidannotations/wiki/Extras), it uses the annotated field name.
+* #219 [Simple HTTPS](https://github.com/excilys/androidannotations/wiki/Simple-HTTPS) with `@HttpsClient`
+* #177 [Integration with ActionBarSherlock](https://github.com/excilys/androidannotations/wiki/ActionBarSherlockIntegration) and support for `@OptionsItem` and `OptionsMenu`
+
+By the way, have you noticed the new [androidannotations.org](http://androidannotations.org) website?
 
 ### Other changes
 
