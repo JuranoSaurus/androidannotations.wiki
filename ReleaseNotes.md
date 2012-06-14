@@ -20,6 +20,7 @@ Released on March 30, 2012
 
 ### Main changes
 
+* #219: [Simple HTTPS](https://github.com/excilys/androidannotations/wiki/Simple-HTTPS) with `@HttpsClient`
 
 ### Other changes
 
