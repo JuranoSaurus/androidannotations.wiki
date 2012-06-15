@@ -1,4 +1,4 @@
-## [Download AndroidAnnotations 2.5.1](http://search.maven.org/remotecontent?filepath=com/googlecode/androidannotations/androidannotations/2.5.1/androidannotations-2.5.1.zip)
+## [Download AndroidAnnotations 2.6](http://search.maven.org/remotecontent?filepath=com/googlecode/androidannotations/androidannotations/2.6/androidannotations-2.6.zip)
 
 If you are upgrading, please read the [release notes](ReleaseNotes).
 
