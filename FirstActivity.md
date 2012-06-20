@@ -4,6 +4,14 @@ Now that your project is [configured](Eclipse-Project-Configuration) to use **An
 * Use `@EActivity`, `@ViewById` and `@Click` on the activity, following this example :
 
 ```java
+import android.app.Activity;
+import android.widget.EditText;
+import android.widget.TextView;
+
+import com.googlecode.androidannotations.annotations.Click;
+import com.googlecode.androidannotations.annotations.EActivity;
+import com.googlecode.androidannotations.annotations.ViewById;
+
 @EActivity(R.layout.main)
 public class MyActivity extends Activity {
 
@@ -20,6 +28,7 @@ public class MyActivity extends Activity {
     }
 }
 ```
+
 The main.xml layout works as usual :
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
