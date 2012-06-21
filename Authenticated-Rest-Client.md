@@ -39,7 +39,7 @@ public class MyAuthInterceptor implements ClientHttpRequestInterceptor {
     @Bean
     MyAuthStore authStore;
 
-    public void ClientHttpResponse intercept(HttpRequest request, byte[] body, ClientHttpRequestExecution execution) throws IOException {
+    public ClientHttpResponse intercept(HttpRequest request, byte[] body, ClientHttpRequestExecution execution) throws IOException {
         HttpHeaders headers = request.getHeaders();
         HttpAuthentication auth = new HttpBasicAuthentication(authStore.getUsername(), authStore.getPassword());
         headers.setAuthorization(auth);
