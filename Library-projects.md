@@ -2,6 +2,14 @@ The id fields of the R inner classes of an Android project, such as `R.id.someId
 
 To solve problems related to library projects, the Android team decided that the R inner classes fields of a library project would not be `static final` anymore. Which means we can't use them in annotations in library projects any more.
 
+Prior to AndroidAnnotations `2.7`, you can still use it in a library project but with a few limitations :
+
+* View injection and event binding can be done through "convention naming" instead of specifying the R id in the annotation (eg, if you have a `R.id.my_view` id, name your `@ViewById` annotated field `myView` or your `@Click` annotated method "myViewClicked").
+
+* Specifying the layout will have to be done in the good old way, using setContentView in onCreate. View injection and other good stuff still work even if you inject the layout manually.
+
 See this [thread](https://groups.google.com/d/topic/roboguice/qvY_GmZXtdg/discussion), this [ACRA issue](http://code.google.com/p/acra/issues/detail?id=85) and this [AA issue](https://github.com/excilys/androidannotations/issues/20) for more information.
+
+
 
 > Since AndroidAnnotations 2.7
