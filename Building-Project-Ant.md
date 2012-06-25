@@ -56,7 +56,7 @@ How to
 
 * You should now be able to build you project using ant:
 ```bash
-ant release
+ant clean release
 ```
 
 Potential issues
