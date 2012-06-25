@@ -10,6 +10,20 @@ Prior to AndroidAnnotations `2.7`, you can still use it in a library project but
 
 See this [thread](https://groups.google.com/d/topic/roboguice/qvY_GmZXtdg/discussion), this [ACRA issue](http://code.google.com/p/acra/issues/detail?id=85) and this [AA issue](https://github.com/excilys/androidannotations/issues/20) for more information.
 
-
+## Referencing ids by name
 
 > Since AndroidAnnotations 2.7
+
+To enable full AndroidAnnotations support in library projects, we added a new `resName` attribute on all annotations that accept an Android resource id. This enables you to specify the resource id name as a String. Please note that **AndroidAnnotations checks that the name exists at compile time**.
+
+A simple example:
+
+```java
+@EActivity(resName="myLayout")
+public class MyActivity extends Activity {
+	
+  @Click(resName={"myButton1", "myButton2"})
+  public void someButtonClicked() {
+  }
+}
+```
