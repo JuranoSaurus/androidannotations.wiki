@@ -5,6 +5,15 @@
 ![Devoxx France](img/devoxx_france.jpg "Devoxx France") 
 > Photo by **Claude Falguière** 
 
+<object width="395" height="395">
+  <param name="movie" value="http://www.parleys.com/dist/share/parleysshare.swf"/>
+  <param name="allowFullScreen" value="true"/>
+  <param name="wmode" value="direct"/>
+  <param name="bgcolor" value="#222222"/>
+  <param name="flashVars" value="sv=true&amp;pageId=3259"/>
+  <embed src="http://www.parleys.com/dist/share/parleysshare.swf" type="application/x-shockwave-flash" flashVars="sv=true&amp;pageId=3259" allowfullscreen="true" bgcolor="#222222" width="395" height="395"/>
+</object>
+
 * **Alexandre Thomas** and **Pierre-Yves Ricau** presented AndroidAnnotations [at PAUG](http://www.paug.fr/conference-paug/prochaine-session-jeudi-8-mars-frameworks-android/).
 
 ![PAUG](img/paug.jpg "PAUG") 
