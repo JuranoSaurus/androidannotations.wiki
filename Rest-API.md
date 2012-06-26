@@ -12,7 +12,7 @@ You should also read the Spring Android [RestTemplate Module Documentation](http
 ## @Rest
 The Rest API works with an `@Rest` annotated interface. It's the entry point.
 
-You will usually define a ROOT_URL in @Rest annotation,
+You will usually define a ROOT_URL in a @Rest annotation,
  
 ```java
 @Rest("http://company.com/ajax/services") // ROOT_URL
@@ -22,7 +22,7 @@ public interface MyRestClient {
 }
 ```
 
-but you can omit the ROOT_URL and define a complete URL on each methods.
+but you can omit the ROOT_URL and define a complete URL on each method.
 
 ```java
 @Rest
