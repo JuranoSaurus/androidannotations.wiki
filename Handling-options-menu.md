@@ -43,3 +43,17 @@ public class MyActivity extends Activity {
 	}
 }
 ```
+
+## Multiple Options Menu
+
+> Since AndroidAnnotations **2.7**
+
+You can combine multiple xml menus with `@OptionsMenu`:
+
+```java
+@EActivity
+@OptionsMenu({R.menu.my_menu1, R.menu.my_menu2})
+public class MyActivity extends Activity {
+
+}
+```
