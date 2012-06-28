@@ -57,3 +57,21 @@ public class MyActivity extends Activity {
 
 }
 ```
+
+## Fragment support
+
+> Since AndroidAnnotations **2.7**
+
+You can also use `@OptionsMenu` and `@OptionsItem` in Fragments:
+
+```java
+@EFragment
+@OptionsMenu(R.menu.my_fragment_menu)
+public class MyFragment extends Fragment {
+
+	@OptionsItem
+	void menuRefreshSelected() {
+	}
+	
+}
+```
