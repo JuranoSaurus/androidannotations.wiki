@@ -64,7 +64,7 @@ public interface MyRestClient {
 
   // WRONG
   @Get("/events/{year}/{location}")
-  EventList getEventsByLocation(String location); // Wrong, "year" must be define.
+  EventList getEventsByLocation(String location); // Wrong, "year" must be defined.
 }
 ```
 
