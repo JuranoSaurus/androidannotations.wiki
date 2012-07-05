@@ -14,6 +14,8 @@
 
 ## Articles
 
+* A comprehensive French [article](http://pullrequest.org/2012/06/06/androidannotations.html)
+
 * **Adam Giemza** wrote an article in the German monthly magazine [Android360](http://android360.de/inhalte)
 ![Android 360](img/android360.jpg "Android 360")
 * **Matthieu Boniface** wrote an article in [GNU/Linux Magazine France](http://www.ed-diamond.com/produit.php?ref=lmhs60&id_rubrique=2&caracteristique=1-2-&caracdisp=2-4-#)
