@@ -9,7 +9,7 @@
 
 ![PAUG](img/paug.jpg "PAUG") 
 
-* **Pierre-Yves Ricau** presented AndroidAnnotations [at FOSDEM 2012](http://www.fosdem.org/2012/schedule/event/androidannotations).
+* **Pierre-Yves Ricau** presented AndroidAnnotations [at FOSDEM 2012](https://archive.fosdem.org/2012/schedule/event/androidannotations.html).
 * **Matthias Kaeppler** from *Qype* [talked about AndroidAnnotations](http://uk.droidcon.com/programme/day-2#kaeppler-development) at **DroidCon London 2011**.
 
 ## Articles
