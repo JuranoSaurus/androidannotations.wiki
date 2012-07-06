@@ -71,4 +71,4 @@ This error is thrown when the dx command is invoked and two classes with the sam
 
 * Anything else? Contact us on the [mailing list](http://groups.google.com/group/androidannotations), or [create an issue](https://github.com/excilys/androidannotations/issues), and we'll try to help you.
 
-* After upgrading the Android SDK, the content of __$ANDROID_SDK_ROOT$/tools/ant/build.xml__ may have changed. Therefore, your ant build may be broken. The solution is to replace the content of the `-compile` target in `custom_rules.xml` with the new `-compile` target content defined into `$ANDROID_SDK_ROOT$/tools/ant/build.xml`
+* After upgrading the Android SDK, the content of __$ANDROID_SDK_ROOT$/tools/ant/build.xml__ may have changed. Therefore, your ant build may be broken. The solution is to replace the content of the `-compile` target in `custom_rules.xml` with the new `-compile` target content defined in `$ANDROID_SDK_ROOT$/tools/ant/build.xml`
