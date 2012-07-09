@@ -102,7 +102,7 @@ public class PersonListAdapter extends BaseAdapter {
 }
 ```
 
-The `PersonListActivity` binds the `PersonListAdapter` to a `ListView`, and display a toast when a `PersonItemView` is clicked.
+The `PersonListActivity` binds the `PersonListAdapter` to a `ListView`, and displays a toast when a `PersonItemView` is clicked.
 
 ```java
 @EActivity(R.layout.person_list)
