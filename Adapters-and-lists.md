@@ -22,7 +22,7 @@ public interface PersonFinder {
 }
 ```
 
-We want to create a `PersonListActivity` that lists all the available persons. For that, we'll need a `PersonListAdapter` that creates the binds the data to the views, and a `PersonItemView` that is the view for one item in the list.
+We want to create a `PersonListActivity` that lists all the available persons. For that, we'll need a `PersonListAdapter` that binds the data to the views, and a `PersonItemView` that is the view for one item in the list.
 
 The `PersonItemView` will use one `TextView` for the first name, and one `TextView` for the last name:
 
