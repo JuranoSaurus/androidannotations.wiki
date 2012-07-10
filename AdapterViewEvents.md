@@ -1,5 +1,4 @@
 
-
 > Since AndroidAnnotations **1.0**
 
 You can bind methods to handle events on items in an AdapterView: 
@@ -8,7 +7,7 @@ You can bind methods to handle events on items in an AdapterView:
  * [Long item clicks](http://developer.android.com/reference/android/widget/AdapterView.OnItemLongClickListener.html) with `@LongItemClick`
  * [Item selection](http://developer.android.com/reference/android/widget/AdapterView.OnItemSelectedListener.html) with `@ItemSelect`
 
-`@ItemClick` and `@LongItemClick` may have one parameter. This parameter can be of any type, it's the object retrieved when calling `adapter.getItem(position)`.
+Methods annotated with `@ItemClick` or `@LongItemClick` must have one parameter. This parameter can be of any type, it's the object retrieved when calling `adapter.getItem(position)`.
 
 `@ItemSelect` may have one or two parameters. The first parameter must be a boolean, and the second is the object from the adapter, at the selected position.
 
