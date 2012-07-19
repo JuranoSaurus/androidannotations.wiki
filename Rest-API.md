@@ -264,7 +264,7 @@ public class MyActivity extends Activity {
 
 # RestTemplate
 
-The generated implementation of your annotated interface uses String Android RestTemplate. If you want to configure the RestTemplate to your needs, you can add `getRestTemplate()` and `setRestTemplate()` methods:
+The generated implementation of your annotated interface uses Spring Android RestTemplate. If you want to configure the RestTemplate to your needs, you can add `getRestTemplate()` and `setRestTemplate()` methods:
 
 ```java
 @Rest("http://company.com/ajax/services")
