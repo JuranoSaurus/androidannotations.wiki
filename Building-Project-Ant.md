@@ -42,16 +42,19 @@ How to
 
   * Copy the target and its content into `custom_rules.xml`
 
-  * Modify the classpath when `javac` is invoked by adding a fileset: 
+  * Modify the classpath when `javac` is invoked by adding a `<fileset>` node : 
 ```xml
-<javac ... >
-  ...
-  <classpath>
-    ...
-    <fileset dir="compile-libs" includes="*.jar"/>
-  </classpath>
-  ...
-</javac>
+<target name="-compile" ...>
+...
+            <path id="project.javac.classpath">
+                ...
+                <fileset dir="compile-libs" includes="*.jar"/>
+            </path>
+            <javac ...>
+                 ...            
+            </javac>
+...
+</target>
 ```
 
 * You should now be able to build you project using ant:
