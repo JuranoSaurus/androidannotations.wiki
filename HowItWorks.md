@@ -41,6 +41,8 @@ However, with **AndroidAnnotations**, the real activity that must be started is 
 startActivity(this, MyListActivity_.class);
 ```
 
+### Intent Builders
+
 > Since AndroidAnnotations **2.4**
 
 We provide static helpers to let you start the generated activities:
