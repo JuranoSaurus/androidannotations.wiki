@@ -59,6 +59,14 @@ MyListActivity_.intent(context).flags(FLAG_ACTIVITY_CLEAR_TOP).start();
 MyListActivity_.intent(context).myDateExtra(someDate).start();
 ```
 
+> Since AndroidAnnotations **2.7**
+
+You can also use the `startActivityForResult()` equivalent:
+
+```java
+MyListActivity_.intent(context).startForResult();
+```
+
 ## Is there any performance impact?
 The short answer is **no**. More on this subject in the [FAQ](FAQ#wiki-perf-impact).
 
