@@ -41,11 +41,11 @@ However, with **AndroidAnnotations**, the real activity that must be started is 
 startActivity(this, MyListActivity_.class);
 ```
 
-### Intent Builders
+### Intent Builder
 
 > Since AndroidAnnotations **2.4**
 
-We provide static helpers to let you start the generated activities:
+We provide a static helper to let you start the generated activity:
 
 ```java
 // Starting the activity
@@ -67,6 +67,35 @@ You can also use the `startActivityForResult()` equivalent:
 
 ```java
 MyListActivity_.intent(context).startForResult();
+```
+
+## Starting an annotated Service
+
+In Android, you usually start a service this way:
+```java
+startService(this, MyService.class);
+```
+
+However, with **AndroidAnnotations**, the real Service that must be started is `MyService_`:
+```java
+startService(this, MyService_.class);
+```
+
+### Intent Builder
+
+> Since AndroidAnnotations **2.7**
+
+We provide a static helper to let you start the generated service:
+
+```java
+// Starting the service
+MyService_.intent(context).start();
+
+// Building an intent from the activity
+Intent intent = MyService_.intent(context).build();
+
+// You can provide flags
+MyService_.intent(context).flags(Intent.FLAG_GRANT_READ_URI_PERMISSION).start();
 ```
 
 ## Is there any performance impact?
