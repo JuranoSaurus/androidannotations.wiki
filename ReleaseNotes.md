@@ -12,7 +12,6 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 
 ### Main changes
 
-
 * [#246](https://github.com/excilys/androidannotations/issues/246) [@OptionsMenu](https://github.com/excilys/androidannotations/wiki/Handling-options-menu) can have multiple attributes.
 * [#270](https://github.com/excilys/androidannotations/issues/270) `startForResult()` was added to the activity [Intent Builders](https://github.com/excilys/androidannotations/wiki/HowItWorks).
 * [#245](https://github.com/excilys/androidannotations/issues/245) [@OptionsMenu](https://github.com/excilys/androidannotations/wiki/Handling-options-menu) and `@OptionsItem` support in fragments annotated with `@EFragment`
@@ -51,6 +50,18 @@ By the way, have you noticed the new [androidannotations.org](http://androidanno
 We fixed **29 issues** in this release.
 
 You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=3&state=closed) for the **2.6 Release** to see all the changes.
+
+### Contributors
+* Alexandre Thomas: [@athomas](https://github.com/athomas)
+* Eric Kok: [@erickok](https://github.com/erickok)
+* Joan Zapata: [@shuya-inc](https://github.com/shuya-inc)
+* Linus Brimstedt: [@Brimstedt](https://github.com/Brimstedt)
+* Mathieu Boniface: [@matboniface](https://github.com/matboniface)
+* Nabil Hachicha: [@nhachicha](https://github.com/nhachicha)
+* Nachiket Apte: [@nachowski](https://github.com/nachowski)
+* Pierre-Yves Ricau: [@pyricau](https://github.com/pyricau)
+
+You can also see GitHub [contributors graph](https://github.com/excilys/androidannotations/graphs/contributors).
 
 <h2>2.5.1 <a href="#wiki-2.5.1" name="2.5.1">#</a></h2>
 
