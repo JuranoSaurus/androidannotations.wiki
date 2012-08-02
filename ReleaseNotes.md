@@ -8,12 +8,17 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 >Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
 
+[Contributors](https://github.com/excilys/androidannotations/graphs/contributors): @pyricau, @naixx, @athomas
+
 See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=5) for the **2.7** milestone.
 
 ### Main changes
 
-* [#270](https://github.com/excilys/androidannotations/issues/270) `startForResult()` was added to the activity [Intent Builders](https://github.com/excilys/androidannotations/wiki/HowItWorks)
-* [#277](https://github.com/excilys/androidannotations/pull/277) [@InstanceState](https://github.com/excilys/androidannotations/wiki/Save-instance-state) can be used in fragments annotated with `@EFragment`
+
+* [#246](https://github.com/excilys/androidannotations/issues/246) [@OptionsMenu](https://github.com/excilys/androidannotations/wiki/Handling-options-menu) can have multiple attributes.
+* [#270](https://github.com/excilys/androidannotations/issues/270) `startForResult()` was added to the activity [Intent Builders](https://github.com/excilys/androidannotations/wiki/HowItWorks).
+* [#245](https://github.com/excilys/androidannotations/issues/245) [@OptionsMenu](https://github.com/excilys/androidannotations/wiki/Handling-options-menu) and `@OptionsItem` support in fragments annotated with `@EFragment`
+* [#277](https://github.com/excilys/androidannotations/pull/277) [@InstanceState](https://github.com/excilys/androidannotations/wiki/Save-instance-state) can be used in fragments annotated with `@EFragment`.
 
 <h2>Latest stable release: 2.6 <a href="#wiki-2.6" name="2.6">#</a></h2>
 
