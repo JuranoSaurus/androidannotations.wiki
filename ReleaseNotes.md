@@ -1,5 +1,7 @@
 [![Supported by eBusiness Information](img/supportedbylogo.png)](http://www.ebusinessinformation.fr)
 
+Thanks a lot to all the [contributors](https://github.com/excilys/androidannotations/graphs/contributors)!
+
 Releases are available as [standalone jars](Download) or via [Maven](Building-Project-Maven-Eclipse).
 
 >Note: Items in **bold** are not backward compatible.
@@ -21,8 +23,6 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 * [Pierre-Yves Ricau](https://github.com/pyricau)
 * [naixx](https://github.com/naixx)
 * [Alexandre Thomas](https://github.com/athomas)
-
-You can also see GitHub [contributors graph](https://github.com/excilys/androidannotations/graphs/contributors).
 
 <h2>Latest stable release: 2.6 <a href="#wiki-2.6" name="2.6">#</a></h2>
 
@@ -52,16 +52,14 @@ We fixed **29 issues** in this release.
 You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=3&state=closed) for the **2.6 Release** to see all the changes.
 
 ### Contributors
-* Alexandre Thomas: [@athomas](https://github.com/athomas)
-* Eric Kok: [@erickok](https://github.com/erickok)
-* Joan Zapata: [@shuya-inc](https://github.com/shuya-inc)
-* Linus Brimstedt: [@Brimstedt](https://github.com/Brimstedt)
-* Mathieu Boniface: [@matboniface](https://github.com/matboniface)
-* Nabil Hachicha: [@nhachicha](https://github.com/nhachicha)
-* Nachiket Apte: [@nachowski](https://github.com/nachowski)
-* Pierre-Yves Ricau: [@pyricau](https://github.com/pyricau)
-
-You can also see GitHub [contributors graph](https://github.com/excilys/androidannotations/graphs/contributors).
+* Alexandre Thomas: [@athomas](https://github.com/excilys/androidannotations/commits?author=athomas)
+* Eric Kok: [@erickok](https://github.com/excilys/androidannotations/commits?author=erickok)
+* Joan Zapata: [@shuya-inc](https://github.com/excilys/androidannotations/commits?author=shuya-inc)
+* Linus Brimstedt: [@Brimstedt](https://github.com/excilys/androidannotations/commits?author=Brimstedt)
+* Mathieu Boniface: [@matboniface](https://github.com/excilys/androidannotations/commits?author=matboniface)
+* Nabil Hachicha: [@nhachicha](https://github.com/excilys/androidannotations/commits?author=nhachicha)
+* Nachiket Apte: [@nachowski](https://github.com/excilys/androidannotations/commits?author=nachowski)
+* Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
 
 <h2>2.5.1 <a href="#wiki-2.5.1" name="2.5.1">#</a></h2>
 
@@ -70,6 +68,9 @@ You can also see GitHub [contributors graph](https://github.com/excilys/androida
 * `@InstanceState` mades AA crash due to a wrong compile time Android dependency.
 
 See the [closed issue](https://github.com/excilys/androidannotations/issues?milestone=4&state=closed) for the **2.5.1 Release** for details.
+
+### Contributor
+* Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
 
 <h2>2.5 <a href="#wiki-2.5" name="2.5">#</a></h2>
 
@@ -89,6 +90,13 @@ Released on March 26, 2012 after a great skiing day :)
 We fixed **19 issues** in this release.
 
 You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=2&state=closed) for the **2.5 Release** to see all the changes.
+
+### Contributors
+* Alexandre Thomas: [@athomas](https://github.com/excilys/androidannotations/commits?author=athomas)
+* Joan Zapata: [@shuya-inc](https://github.com/excilys/androidannotations/commits?author=shuya-inc)
+* Nycholas de Oliveira e Oliveira: [@nycholas](https://github.com/excilys/androidannotations/commits?author=nycholas)
+* Mathieu Boniface: [@matboniface](https://github.com/excilys/androidannotations/commits?author=matboniface)
+* Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
 
 ## 2.4
 
