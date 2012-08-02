@@ -15,7 +15,7 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 * [#270](https://github.com/excilys/androidannotations/issues/270) `startForResult()` was added to the activity [Intent Builders](https://github.com/excilys/androidannotations/wiki/HowItWorks)
 * [#277](https://github.com/excilys/androidannotations/pull/277) [@InstanceState](https://github.com/excilys/androidannotations/wiki/Save-instance-state) can be used in fragments annotated with `@EFragment`
 
-<h2>Latest release: 2.6 <a href="#wiki-2.6" name="2.6">#</a></h2>
+<h2>Latest stable release: 2.6 <a href="#wiki-2.6" name="2.6">#</a></h2>
 
 Released on June 14, 2012
 
