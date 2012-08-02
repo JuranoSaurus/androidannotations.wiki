@@ -20,9 +20,10 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 * [#277](https://github.com/excilys/androidannotations/pull/277) [@InstanceState](https://github.com/excilys/androidannotations/wiki/Save-instance-state) can be used in fragments annotated with `@EFragment`.
 
 ### Contributors
-* [Pierre-Yves Ricau](https://github.com/pyricau)
-* [naixx](https://github.com/naixx)
-* [Alexandre Thomas](https://github.com/athomas)
+
+* Alexandre Thomas: [@athomas](https://github.com/excilys/androidannotations/commits?author=athomas)
+* naixx: [@erickok](https://github.com/excilys/androidannotations/commits?author=naixx)
+* Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
 
 <h2>Latest stable release: 2.6 <a href="#wiki-2.6" name="2.6">#</a></h2>
 
