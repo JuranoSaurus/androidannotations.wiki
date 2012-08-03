@@ -17,7 +17,7 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 * [#246](https://github.com/excilys/androidannotations/issues/246) [@OptionsMenu](https://github.com/excilys/androidannotations/wiki/Handling-options-menu) can have multiple attributes.
 * [#270](https://github.com/excilys/androidannotations/issues/270) `startForResult()` was added to the activity [Intent Builders](https://github.com/excilys/androidannotations/wiki/HowItWorks).
 * [#245](https://github.com/excilys/androidannotations/issues/245) [@OptionsMenu](https://github.com/excilys/androidannotations/wiki/Handling-options-menu) and `@OptionsItem` support in fragments annotated with `@EFragment`
-* [#277](https://github.com/excilys/androidannotations/pull/277) [@InstanceState](https://github.com/excilys/androidannotations/wiki/Save-instance-state) can be used in fragments annotated with `@EFragment`.
+* [#276](https://github.com/excilys/androidannotations/issues/276) [@InstanceState](https://github.com/excilys/androidannotations/wiki/Save-instance-state) can be used in fragments annotated with `@EFragment`.
 * [#266](https://github.com/excilys/androidannotations/issues/266) [Intent builders](https://github.com/excilys/androidannotations/wiki/HowItWorks) can be used to start services
 
 ### Contributors
