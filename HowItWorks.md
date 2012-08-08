@@ -29,7 +29,7 @@ That is the reason why you must add `_` to your activity names in `AndroidManife
 <activity android:name=".MyListActivity_" />
 ```
 
-## Starting an annotated activity
+## <a id="StartingAnAnnotatedActivity"></a>Starting an annotated activity
 
 In Android, you usually start an activity this way:
 ```java
