@@ -53,10 +53,12 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@Fullscreen|NoTitleAndFullscreen]]
 * [[@InstanceState|Save-instance-state]]
 * [[@NoTitle|NoTitleAndFullscreen]]
+* [[@OptionsMenu|Handling Options Menu]]
+* [[@OrmLiteDao|OrmLite]]
 * [[@RoboGuice|RoboGuiceIntegration]]
 * [[@Trace|Trace-Method-Execution]]
 * [[@Transactional|SQLiteTransactions]]
-* [[@OptionsMenu|Handling Options Menu]]
+
 
 ## Resource injection
 
