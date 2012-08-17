@@ -1,0 +1,24 @@
+> Since AndroidAnnotations 2.7
+
+Thanks to [Johan Poirier](https://github.com/johanpoirier), you may inject your [OrmLite](http://ormlite.com/) DAOs with the `@OrmLiteDao` annotation.
+
+The `@OrmLiteDao` has two mandatory attributes :
+
+* `helper` should hold the class of your database helper (which should extend `android.database.sqlite.SQLiteOpenHelper`)
+* `model` should point to the model class that the DAO relates to. It should match the type of the first generic parameter of your [Dao](http://ormlite.com/javadoc/ormlite-core/com/j256/ormlite/dao/Dao.html)
+
+Usage:
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+	// UserDao is a Dao<User, Long>
+	@OrmLiteDao(helper = DatabaseHelper.class, model = User.class)
+	UserDao userDao;
+
+	@OrmLiteDao(helper = DatabaseHelper.class, model = Car.class)
+	Dao<Car, Long> carDao;
+
+}
+```
