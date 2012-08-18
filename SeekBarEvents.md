@@ -1,6 +1,6 @@
 > Since AndroidAnnotations **2.7**
 
-You can bind methods to handle specific events from SeekBar view.  
+You can bind methods to handle specific events from `SeekBar` view.  
 
 
 ## @ProgressChange
