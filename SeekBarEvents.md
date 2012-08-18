@@ -32,4 +32,10 @@ Some usage examples of @ProgressChange annotation:
  void onProgressChangeOnSeekBar(SeekBar seekBar) {
  	// Something Here
  }
+
+ @ProgressChange({R.id.seekBar1, R.id.seekBar2})
+ void onProgressChangeOnSeekBar() {
+ 	// Something Here
+ }
+
 ```
