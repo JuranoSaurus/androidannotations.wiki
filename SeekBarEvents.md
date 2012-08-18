@@ -11,8 +11,8 @@ If not set, the method name will be used as the R.id.* field name.
 The method may have multiple parameter :
 
 * A `android.widget.SeekBar` parameter to determine which view has targeted this event
-* An int parameter named progress to get the progress level of the SeekBar
-* A boolean parameter named fromUser to determine if this event is triggered by the user
+* An `int` parameter named progress to get the progress level of the SeekBar
+* A `boolean` parameter named fromUser to determine if this event is triggered by the user
 
 All of those parameters are parameter are optional.
 
