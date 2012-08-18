@@ -36,6 +36,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 
 * Listening to [click, touch & long click](ClickEvents) events
 * Listening to [AdapterView](AdapterViewEvents) events
+* Listening to [SeekBar events](SeekBarEvents) 
 * Listening to [text changes](TextChangeEvents) 
 * How to simplify handling of [Options Menu](Handling Options Menu)
 
