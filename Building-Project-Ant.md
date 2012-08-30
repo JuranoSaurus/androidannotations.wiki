@@ -48,14 +48,14 @@ How to
 ...
             <path id="project.javac.classpath">
                 ...
-+                <fileset dir="compile-libs" includes="*.jar"/>
++               <fileset dir="compile-libs" includes="*.jar"/>
             </path>
 
-+            <mkdir dir="${out.absolute.dir}/generated_sources"/>
++           <mkdir dir="${out.absolute.dir}/generated_sources"/>
 
             <javac ...>
-                 ...
-+                <compilerarg line="-s ${out.dir}/generated_sources"/>
+                ...
++               <compilerarg line="-s ${out.dir}/generated_sources"/>
             </javac>
 ...
 </target>
