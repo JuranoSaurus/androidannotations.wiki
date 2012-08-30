@@ -42,16 +42,20 @@ How to
 
   * Copy the target and its content into `custom_rules.xml`
 
-  * Modify the classpath when `javac` is invoked by adding a `<fileset>` node : 
-```xml
+  * Modify the classpath when `javac` is invoked by adding a `<fileset>` node, and configure javac to generates the sources in a dedicated folder: 
+```diff
 <target name="-compile" ...>
 ...
             <path id="project.javac.classpath">
                 ...
-                <fileset dir="compile-libs" includes="*.jar"/>
++                <fileset dir="compile-libs" includes="*.jar"/>
             </path>
+
++            <mkdir dir="${out.absolute.dir}/generated_sources"/>
+
             <javac ...>
-                 ...            
+                 ...
++                <compilerarg line="-s ${out.dir}/generated_sources"/>
             </javac>
 ...
 </target>
