@@ -12,6 +12,8 @@
 
 **AndroidAnnotations** not working? See the [Troubleshooting](Troubleshooting) guide.
 
+  *  "The import XX_ cannot be resolved" after a "Project > Clean" in Eclipse
+
   * [Warning / error related to AndroidManifest.xml, won't disappear?](#wiki-androidmanifest-persistent-error)
 
   * ["XXX cannot be resolved or is not a field" error in the generated code](#wiki-cannot-be-resolved-error)
