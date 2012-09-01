@@ -102,7 +102,7 @@ AndroidAnnotations is a Java annotation processor, and Scala does not seem to su
 
 > In Eclipse, when I open my project or when a do a "Project > Clean", I always get a "The import XX_ cannot be resolved" error in some classes.
 
-This is a [known Eclipse bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=387956), and we hope it will be fixed at some point. It's also been reported in AndroidAnnotations issues ([#257](https://github.com/excilys/androidannotations/issues/257)).
+This is a [known Eclipse bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=387956), and we hope it will be fixed at some point. It has also been reported in AndroidAnnotations issues ([#257](https://github.com/excilys/androidannotations/issues/257)).
 
 The source of the problem lies in the import of the generated class. An error shows up if you use annotations with imported constants in the same class. E.g. `@EActivity(R.layout.someLayout)` or `@ViewById(R.id.someId)`.
 
