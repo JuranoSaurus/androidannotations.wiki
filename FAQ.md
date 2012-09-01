@@ -12,7 +12,7 @@
 
 **AndroidAnnotations** not working? See the [Troubleshooting](Troubleshooting) guide.
 
-  *  "The import XX_ cannot be resolved" after a "Project > Clean" in Eclipse
+  *  ["The import XX_ cannot be resolved" after a "Project > Clean" in Eclipse](#wiki-import)
 
   * [Warning / error related to AndroidManifest.xml, won't disappear?](#wiki-androidmanifest-persistent-error)
 
@@ -95,5 +95,39 @@ See [old issue #89](http://code.google.com/p/androidannotations/issues/detail?id
 ### <a href="#wiki-androidannotations-and-scala" name="androidannotations-and-scala">Q</a>  Can I use AndroidAnnotations in a Scala Android Project?
 
 AndroidAnnotations is a Java annotation processor, and Scala does not seem to support the Java annotation processing tool. However, AndroidAnnotations may still be used in the Java source code of a Scala mixed-source project. See this [question](http://stackoverflow.com/questions/7454018/using-androidannotations-with-scala-and-gradle Stack Overflow) for more details.
+
+↑[Back to top](#wiki-general-questions)
+
+### <a href="#wiki-import" name="import">Q</a> "The import XX_ cannot be resolved" after a "Project > Clean" in Eclipse
+
+> In Eclipse, when I open my project or when a do a "Project > Clean", I always get a "The import XX_ cannot be resolved" error in some classes.
+
+This is a [known Eclipse bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=387956), and we hope it will be fixed at some point. It's also been reported in AndroidAnnotations issues ([#257](https://github.com/excilys/androidannotations/issues/257)).
+
+The source of the problem lies in the import of the generated class. An error shows up if you use annotations with imported constants in the same class. E.g. `@EActivity(R.layout.someLayout)` or `@ViewById(R.id.someId)`.
+
+The current way to avoid this bug is to find a way to remove the import. Let's say we have this :
+
+```java
+// ...
+import com.company.MyPref_;
+
+@EBean
+public class MyBean {
+  @ViewById(R.id.someId)
+  View someView;
+
+  @SharedPref
+  MyPref_ myPref;
+}
+```
+
+You'll get a compile time error on `import com.company.MyPref_;`.
+
+You can fix it by :
+
+* Importing the whole package: `import com.company.*;`
+* Using a fully qualified name : `@SharedPref com.company.MyPref_ myPref;`
+* Having `MyBean` and `MyPref_` in the same package.
 
 ↑[Back to top](#wiki-general-questions)
