@@ -3,6 +3,7 @@
 ### Using AndroidAnnotations
 
 * [[Get started!|GettingStarted]]
+* [[Download|Download]]
 * [[Cookbook]], full of recipes
 * List of all [[available annotations|AvailableAnnotations]]
 * [[Release Notes|ReleaseNotes]]
