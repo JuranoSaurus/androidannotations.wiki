@@ -33,11 +33,21 @@ git clone git@github.com:YOUR_USERNAME/androidannotations.git
   * In the **androidannotations** project, open the `src/main` folder, right click on **eclipse** and select **Build Path > Use as source folder**.
   * Right click on the **androidannotations** project, select **Build Path > Add Libraries...**. Select **Plug-in Dependencies**, select **org.eclipse.core.runtime_XXX.jar** and click **Finish**.
 
+## Running the dev Eclipse instance
+
   * Go to **Run > Run Configurations...** and double click on **Eclipse Application**, and click Run. 
 >Note : I encountered a problem with running Eclipse on a 32bits JVM [with a 64bits Mac](http://ysasaki600.wordpress.com/2009/09/19/week2-tutorial-for-eclipse-wtp/), which was simply solved by adding **-D32** to the VM arguments of the run configuration.
   * This new eclipse is launched on a new workspace.
+
+> You may also start this new Eclipse instance in Debug, put breakpoints in AndroidAnnotations code and benefit from hot code swapping.
+
+## Importing the test projects
+
   * Go to **File > Import > Maven > Existing Maven Projects**, click **Browse**, select the **AndroidAnnotations/functional-test-1-5** folder and click **Open** and then **Finish**.
-  * The generated classes are not there yet, so do a **Project > Clean...** to let **AndroidAnnotations** generate them.
+
+  * Go to **File > Import > Maven > Existing Maven Projects**, click **Browse**, select the **AndroidAnnotations/functional-test-1-5-tests** folder and click **Open** and then **Finish**.
+
+  * The generated classes may not be there yet, so do a **Project > Clean...** to let **AndroidAnnotations** generate them.
   * If you still have compilation errors on a project, claiming that the generated classes are missing, open the project **Properties > Java compiler > Annotation Processing** and change the name of the Generated source directory. Click Apply, then change it back to **.apt_generated** and apply again. You should be good to go, if not, then let us know ;-) .
 
 ## Running the functional tests
@@ -48,7 +58,5 @@ git clone git@github.com:YOUR_USERNAME/androidannotations.git
 >Notes:
 
 >To start the tests, just run the previously created Run Configuration
-
->You can start the "Eclipse application" in debug mode, and put breakpoints in your code. You will also benefit from hot replace of code (only inside methods)
 
 >To see your changes in the code, you have to restart the 2nd eclipse. We didn't find any better solution, but tell us if you do!
