@@ -27,10 +27,13 @@ Do the following to use `AndroidAnnotations` within the Eclipse IDE:
 
 ## Troubleshooting
 
+* To check that AndroidAnnotations is activated, you should see AndroidAnnotations logs in the Eclipse **Error Log** (`Window > Show View > Error Log`) as soon as you save a file. If you do not see any log here, then it means AndroidAnnotations isn't activated yet.
+
+* If AndroidAnnotations isn't activated, this may be a Java version problem. You should check that `eclipse.ini` doesn't contain `-Dosgi.requiredJavaVersion=1.5`, and otherwise change it to `-Dosgi.requiredJavaVersion=1.6`.
+
 * When AndroidAnnotations is activated, You should now see any annotation problem as a regular error marker within the editor and in the _**Problem**_ view.
 
 * Your project name should be identical to the name of the folder containing the project. When importing a project in Eclipse, the project name used is the name of the folder. Since the annotation jar is referenced by `projectName/lib/androidannotations-X.X.X.jar`, you may otherwise encounter errors when coworkers import your project.
-
 
 * If you get a `java.lang.IllegalArgumentException: already added: Lcom/googlecode/androidannotations/annotations/AfterInject;` when compiling, please check that you did **not** put the processor jar `androidannotations-X.X.X.jar` in the `libs` folder.
 
