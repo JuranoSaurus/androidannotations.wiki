@@ -8,8 +8,14 @@ Developing an AnnotationProcessor is not something very common, but hopefully we
   * Install [Maven](http://maven.apache.org/download.html)
   * Install [Eclipse Juno](http://www.eclipse.org/downloads/)
   * Install the [latest version](http://developer.android.com/sdk/installing.html) of the **Android SDK** and the **Android Eclipse Plugin** (ADT)
-  * In Eclipse, go to **Help > Install New Software**, in **Work with** select **Indigo**, and tick **Collaboration > m2e - Maven Integration for Eclipse**, click **Next**, **Accept** and **Finish**. Restart Eclipse.
-  * In Eclipse, go to **Help > Eclipse Marketplace**, search for **m2e-android** and install **Android Configurator for M2E**
+  * Install the latest version of the **m2e-android** and **m2e** plugins:
+    * Start Eclipse, then select **Help > Install New Software**.
+    * Click **Add**, in the top-right corner.
+    * In the Add Repository dialog that appears, enter "m2e-android" for the Name and the following URL for the Location: `http://rgladwell.github.com/m2e-android/updates/`
+    * In the **Available Software** dialog, select the checkbox next to **Android Connector for M2E** and click **Next**.
+    * In the next window, you'll see a list of the tools to be downloaded. Click **Next**.
+    * Read and accept the license agreements, then click **Finish**. If you get a security warning saying that the authenticity or validity of the software can't be established, click OK.
+    * When the installation completes, restart Eclipse.
 
 ## Getting the sources
 
