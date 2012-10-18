@@ -20,7 +20,10 @@ Developing an AnnotationProcessor is not something very common, but hopefully we
 ## Getting the sources
 
   * [Fork](https://github.com/excilys/androidannotations/fork) the repository
-  * Clone the repository to your computer: `git clone git@github.com:YOUR_USERNAME/androidannotations.git`
+  * Clone the repository to your computer:
+```bash
+git clone git@github.com:YOUR_USERNAME/androidannotations.git
+```
 
 ## Importing in Eclipse
 
