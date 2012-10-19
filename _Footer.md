@@ -1,1 +1,1 @@
-Fast Android Development. Easy maintainance.
+AndroidAnnotations was created by [Pierre-Yves Ricau](http://piwai.info) and is sponsored by [eBusinessInformations](http://www.ebusinessinformation.fr).
