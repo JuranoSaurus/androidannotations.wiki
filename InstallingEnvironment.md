@@ -35,7 +35,7 @@ git clone git@github.com:YOUR_USERNAME/androidannotations.git
 
 ## Running the dev Eclipse instance
 
-  * Go to **Run > Run Configurations...** and double click on **Eclipse Application**, and click Run. 
+  * Go to **Run > Run Configurations...** and double click on **Eclipse Application**. Go to the **Arguments** tab and add `-XX:MaxPermSize=256m` in **VM arguments**. Then click Run.
 >Note : I encountered a problem with running Eclipse on a 32bits JVM [with a 64bits Mac](http://ysasaki600.wordpress.com/2009/09/19/week2-tutorial-for-eclipse-wtp/), which was simply solved by adding **-D32** to the VM arguments of the run configuration.
   * This new eclipse is launched on a new workspace.
 
