@@ -17,7 +17,7 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 * [#221](https://github.com/excilys/androidannotations/issues/221) `@Accept` on Rest clients now takes a `String` instead of a `MediaType` DOC UPDATE NEEDED
 * [#239](https://github.com/excilys/androidannotations/issues/239) In previous releases, the generated rest clients had three constructors, two of which were never used. These two are not generated any more.
 
-* Inheritance : #25 #258 #278
+* [#25](https://github.com/excilys/androidannotations/issues/25) [#258](https://github.com/excilys/androidannotations/issues/258) [#278](https://github.com/excilys/androidannotations/issues/278) [#294](https://github.com/excilys/androidannotations/issues/294). The generated classes are always final, and you cannot extend from a generated class any more. That's because AndroidAnnotations now takes into account annotations used in superclasses. Also note that component annotations such as `@EFragment` can now be used on abstract classes. DOC UPDATE NEEDED
 
 ### Main changes
 
