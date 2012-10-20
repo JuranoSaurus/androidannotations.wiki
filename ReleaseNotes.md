@@ -1,5 +1,3 @@
-[![Supported by eBusiness Information](img/supportedbylogo.png)](http://www.ebusinessinformation.fr)
-
 Thanks a lot to all the [contributors](https://github.com/excilys/androidannotations/graphs/contributors)!
 
 Releases are available as [standalone jars](Download) or via [Maven](Building-Project-Maven-Eclipse).
