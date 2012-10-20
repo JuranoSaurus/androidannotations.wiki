@@ -4,7 +4,7 @@ Thanks a lot to all the [contributors](https://github.com/excilys/androidannotat
 
 Releases are available as [standalone jars](Download) or via [Maven](Building-Project-Maven-Eclipse).
 
->Note: Items in **bold** are not backward compatible.
+
 
 ## Upcoming release: 2.7
 
@@ -12,25 +12,35 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=5) for the **2.7** milestone.
 
+### Non backward compatible changes
+
+* [#221](https://github.com/excilys/androidannotations/issues/221) `@Accept` on Rest clients now takes a `String` instead of a `MediaType` DOC UPDATE NEEDED
+* [#239](https://github.com/excilys/androidannotations/issues/239) In previous releases, the generated rest clients had three constructors, two of which were never used. These two are not generated any more.
+
+* Inheritance : #25 #258 #278
+
 ### Main changes
 
-* Inheritance : #25
-
+* [#226](https://github.com/excilys/androidannotations/issues/226) Support for ORMLite DAOs DOC NEEDED
 * [#183](https://github.com/excilys/androidannotations/issues/183) `SeekBar` events binding with `@SeekBarProgressChange`, `@SeekBarTouchStart` and `@SeekBarTouchStop` DOC NEEDED
 * [#164](https://github.com/excilys/androidannotations/issues/164) `androidManifestFile` processor parameter can be used to set the absolute path to the manifest. DOC NEEDED
 * [#28](https://github.com/excilys/androidannotations/issues/28) [@OnActivityResult]() to handle activity results. DOC NEEDED
 * [#237](https://github.com/excilys/androidannotations/issues/237) **Library projects** can reference `R.*` fields using a `resName` annotation parameter. DOC NEEDED
 * [#246](https://github.com/excilys/androidannotations/issues/246) [@OptionsMenu](https://github.com/excilys/androidannotations/wiki/Handling-options-menu) can have multiple attributes.
 * [#270](https://github.com/excilys/androidannotations/issues/270) `startForResult()` was added to the activity [Intent Builders](https://github.com/excilys/androidannotations/wiki/HowItWorks).
-* [#245](https://github.com/excilys/androidannotations/issues/245) [@OptionsMenu](https://github.com/excilys/androidannotations/wiki/Handling-options-menu) and `@OptionsItem` support in fragments annotated with `@EFragment`
+* [#245](https://github.com/excilys/androidannotations/issues/245) [@OptionsMenu] (https://github.com/excilys/androidannotations/wiki/Handling-options-menu) and `@OptionsItem` support in fragments annotated with `@EFragment`
 * [#276](https://github.com/excilys/androidannotations/issues/276) [@InstanceState](https://github.com/excilys/androidannotations/wiki/Save-instance-state) can be used in fragments annotated with `@EFragment`.
 * [#266](https://github.com/excilys/androidannotations/issues/266) [Intent builders](https://github.com/excilys/androidannotations/wiki/HowItWorks) can be used to start services
 
 ### Contributors
 
-* Alexandre Thomas: [@athomas](https://github.com/excilys/androidannotations/commits?author=athomas)
-* naixx: [@erickok](https://github.com/excilys/androidannotations/commits?author=naixx)
 * Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
+* Mathieu Boniface: [@matboniface](https://github.com/excilys/androidannotations/commits?author=matboniface)
+* Rostislav Chekan: [@naixx](https://github.com/excilys/androidannotations/commits?author=naixx)
+* Johan Poirier: [@johanpoirier](https://github.com/excilys/androidannotations/commits?author=johanpoirier)
+* Pierre-Jean Vardanéga:[@pvardanega](https://github.com/excilys/androidannotations/commits?author=pvardanega)
+* Alexandre Thomas: [@athomas](https://github.com/excilys/androidannotations/commits?author=athomas)
+
 
 <h2>Latest stable release: 2.6 <a href="#wiki-2.6" name="2.6">#</a></h2>
 
@@ -41,6 +51,8 @@ Released on June 14, 2012
 Released on March 30, 2012
 
 ### Main changes
+
+>Note: Items in **bold** are not backward compatible.
 
 * [#110](https://github.com/excilys/androidannotations/issues/110) **`@UiThreadDelayed` has been removed, use `@UiThread(delay=2000)` instead.**
 * [#3](https://github.com/excilys/androidannotations/issues/3) [Fragment](https://github.com/excilys/androidannotations/wiki/Enhance-Fragments) support, yeah!
