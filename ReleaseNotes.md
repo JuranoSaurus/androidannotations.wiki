@@ -36,7 +36,7 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 
 We fixed **29 issues** in this release.
 
-You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=5&state=closed) for the **2.7 Release** to see all the changes.
+You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=5&state=closed) for the **2.7** release to see all the changes.
 
 ### Contributors
 
