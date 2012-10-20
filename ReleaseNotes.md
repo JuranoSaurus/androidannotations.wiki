@@ -14,6 +14,12 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 
 ### Main changes
 
+* Inheritance : #25
+
+* [#183](https://github.com/excilys/androidannotations/issues/183) `SeekBar` events binding with `@SeekBarProgressChange`, `@SeekBarTouchStart` and `@SeekBarTouchStop` DOC NEEDED
+* [#164](https://github.com/excilys/androidannotations/issues/164) `androidManifestFile` processor parameter can be used to set the absolute path to the manifest. DOC NEEDED
+* [#28](https://github.com/excilys/androidannotations/issues/28) [@OnActivityResult]() to handle activity results. DOC NEEDED
+* [#237](https://github.com/excilys/androidannotations/issues/237) **Library projects** can reference `R.*` fields using a `resName` annotation parameter. DOC NEEDED
 * [#246](https://github.com/excilys/androidannotations/issues/246) [@OptionsMenu](https://github.com/excilys/androidannotations/wiki/Handling-options-menu) can have multiple attributes.
 * [#270](https://github.com/excilys/androidannotations/issues/270) `startForResult()` was added to the activity [Intent Builders](https://github.com/excilys/androidannotations/wiki/HowItWorks).
 * [#245](https://github.com/excilys/androidannotations/issues/245) [@OptionsMenu](https://github.com/excilys/androidannotations/wiki/Handling-options-menu) and `@OptionsItem` support in fragments annotated with `@EFragment`
