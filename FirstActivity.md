@@ -17,10 +17,7 @@ public class MyActivity extends Activity {
 
     @ViewById(R.id.myInput)
     EditText myInput;
-
-    @ViewById(R.id.myButton)
-    Button myButton;
-        
+       
     @ViewById(R.id.myTextView)
     TextView textView;
         
