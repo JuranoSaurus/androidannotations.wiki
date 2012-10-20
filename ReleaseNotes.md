@@ -6,7 +6,7 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 
 
-## Upcoming release: 2.7
+<h2>Upcoming release: 2.7 <a href="#wiki-2.7" name="2.7">#</a></h2>
 
 >Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
 
@@ -32,6 +32,12 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 * [#276](https://github.com/excilys/androidannotations/issues/276) [@InstanceState](https://github.com/excilys/androidannotations/wiki/Save-instance-state) can be used in fragments annotated with `@EFragment`.
 * [#266](https://github.com/excilys/androidannotations/issues/266) [Intent builders](https://github.com/excilys/androidannotations/wiki/HowItWorks) can be used to start services
 
+### Other changes
+
+We fixed **29 issues** in this release.
+
+You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=5&state=closed) for the **2.7 Release** to see all the changes.
+
 ### Contributors
 
 * Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
@@ -41,14 +47,11 @@ See the [list of issues](https://github.com/excilys/androidannotations/issues?mi
 * Pierre-Jean Vardanéga:[@pvardanega](https://github.com/excilys/androidannotations/commits?author=pvardanega)
 * Alexandre Thomas: [@athomas](https://github.com/excilys/androidannotations/commits?author=athomas)
 
-
 <h2>Latest stable release: 2.6 <a href="#wiki-2.6" name="2.6">#</a></h2>
 
 Released on June 14, 2012
 
 [Download it](Download) or update your [Maven configuration](Building-Project-Maven-Eclipse).
-
-Released on March 30, 2012
 
 ### Main changes
 
@@ -82,6 +85,8 @@ You can browse the [closed issues](https://github.com/excilys/androidannotations
 * Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
 
 <h2>2.5.1 <a href="#wiki-2.5.1" name="2.5.1">#</a></h2>
+
+Released on March 30, 2012
 
 ### Bugfixes
 
