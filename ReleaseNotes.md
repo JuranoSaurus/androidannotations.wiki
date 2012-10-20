@@ -4,11 +4,9 @@ Thanks a lot to all the [contributors](https://github.com/excilys/androidannotat
 
 Releases are available as [standalone jars](Download) or via [Maven](Building-Project-Maven-Eclipse).
 
-
-
 <h2>Upcoming release: 2.7 <a href="#wiki-2.7" name="2.7">#</a></h2>
 
->Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
+>Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots), [here](https://oss.sonatype.org/content/repositories/snapshots/com/googlecode/androidannotations/androidannotations/2.7-SNAPSHOT/).
 
 See the [list of issues](https://github.com/excilys/androidannotations/issues?milestone=5) for the **2.7** milestone.
 
