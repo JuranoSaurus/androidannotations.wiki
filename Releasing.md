@@ -57,6 +57,10 @@ Then you need to close and release the staging repository on [Sonatype Nexus OSS
   * Update the [Download](Download) wiki page with the latest version number (2 places)
   * Update the [Maven + Eclipse](Building-Project-Maven-Eclipse) wiki page (maven conf + factory path)
   * Update the [Release Notes](ReleaseNotes) wiki page with this release notes (new features, bug fixes, etc)
+  * Listing the contributors on a release:
+```bash
+git log --format='%aN <%aE>' androidannotations-2.6...develop | awk '{arr[$0]++} END{for (i in arr){print arr[i], i;}}' | sort -rn
+```
   * Update the welcome page if necessary
 
 ## Deploying a snapshot
