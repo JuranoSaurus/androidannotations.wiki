@@ -68,6 +68,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * How to use typesafe [SharedPreferences](SharedPreferencesHelpers) 
 * How to handle [SQLite Transactions](SQLiteTransactions)
 * How to handle [Android backward compatibility](Android-Backward-Compatibility)
+* How to handle [Activity results](OnActivityResult)
 
 ## Build and IDE Recipes
 
