@@ -42,6 +42,9 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@OptionsItem|Handling Options Menu]]
 * [[@TextChange|TextChangeEvents]]
 * [[@Touch|ClickEvents]]
+* [[@SeekBarProgressChange|SeekBarEvents]]
+* [[@SeekBarTouchStart|SeekBarEvents]]
+* [[@SeekBarTouchStop|SeekBarEvents]]
 
 ## Threading
 
