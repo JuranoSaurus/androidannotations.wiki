@@ -16,7 +16,7 @@ The method may have multiple parameter :
 
 All of those parameters are parameter are optional.
 
-Some usage examples of @ProgressChange annotation:
+Some usage examples of `@SeekBarProgressChange` annotation:
 ```java
  @SeekBarProgressChange(R.id.seekBar)
  void onProgressChangeOnSeekBar(SeekBar seekBar, int progress, boolean fromUser) {
