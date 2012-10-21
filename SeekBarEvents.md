@@ -3,7 +3,7 @@
 You can bind methods to handle specific events from `SeekBar` view.  
 
 
-## @ProgressChange
+## @SeekBarProgressChange
 This annotation is intended to be used on methods to receive events defined by `SeekBar.OnSeekBarChangeListener.onProgressChanged(SeekBar, int, boolean)` when the progress level of a `SeekBar` view has changed. 
 
 The annotation value should be one or several `R.id.*` fields that refers to an `android.widget.SeekBar`. If not set, the method name will be used as the `R.id.*` field name. 
@@ -18,29 +18,29 @@ All of those parameters are parameter are optional.
 
 Some usage examples of @ProgressChange annotation:
 ```java
- @ProgressChange(R.id.seekBar)
+ @SeekBarProgressChange(R.id.seekBar)
  void onProgressChangeOnSeekBar(SeekBar seekBar, int progress, boolean fromUser) {
  	// Something Here
  }
  
- @ProgressChange(R.id.seekBar)
+ @SeekBarProgressChange(R.id.seekBar)
  void onProgressChangeOnSeekBar(SeekBar seekBar, int progress) {
  	// Something Here
  }
  
- @ProgressChange({R.id.seekBar1, R.id.seekBar2})
+ @SeekBarProgressChange({R.id.seekBar1, R.id.seekBar2})
  void onProgressChangeOnSeekBar(SeekBar seekBar) {
  	// Something Here
  }
 
- @ProgressChange({R.id.seekBar1, R.id.seekBar2})
+ @SeekBarProgressChange({R.id.seekBar1, R.id.seekBar2})
  void onProgressChangeOnSeekBar() {
  	// Something Here
  }
 
 ```
 
-## @TrackingTouchStart and @TrackingTouchStop
+## @SeekBarTouchStart and @SeekBarTouchStop
 Those annotations are intended to be used on methods to receive events defined by `SeekBar.OnSeekBarChangeListener.onStartTrackingTouch(SeekBar seekBar)` and `SeekBar.OnSeekBarChangeListener.onStopTrackingTouch(SeekBar seekBar)` when the user has started or finished to move the cursor of the targeted `SeekBar`. 
 
 The annotation value should be one or several `R.id.*` fields that refers to an android.widget.SeekBar. If not set, the method name will be used as the `R.id.*` field name. 
