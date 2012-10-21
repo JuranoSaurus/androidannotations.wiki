@@ -61,6 +61,8 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@RoboGuice|RoboGuiceIntegration]]
 * [[@Trace|Trace-Method-Execution]]
 * [[@Transactional|SQLiteTransactions]]
+* [[@OnActivityResult|OnActivityResult]]
+
 
 
 ## Resource injection
