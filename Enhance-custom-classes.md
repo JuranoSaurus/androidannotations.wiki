@@ -13,7 +13,7 @@ public class MyClass {
 }
 ```
 
-An `@EBean` annotated class must have only one constructor. This constructor must either have no parameters, or, as of `AndroidAnnotations 2.7`, it may have one parameter of type `Context`.
+> An `@EBean` annotated class must have only one constructor. This constructor must either have no parameters, or, as of `AndroidAnnotations 2.7`, it may have one parameter of type `Context`.
 
 ## Injecting enhanced classes
 
