@@ -2,7 +2,7 @@
 
 This annotation is intended to be used on a method to receive results from a previously started activity using [[android.app.Activity.startActivityForResult(Intent, int)|http://developer.android.com/reference/android/app/Activity.html#startActivityForResult(android.content.Intent, int)]]
 
-The annotation value must be a resource id that represents the `requestCode` associated with the given result. This id can be declared into xml values as follows : <item type="id" name="myRequest"/>
+The annotation value must be a resource id that represents the `requestCode` associated with the given result. This id can be declared into xml values as follows : `<item type="id" name="myRequest"/>`
 
 The method may have multiple parameters :
 * A `android.content.Intent` that contains data returned by the previously launched activity
