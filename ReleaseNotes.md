@@ -17,6 +17,7 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 
 ### Main changes
 
+* [#348](https://github.com/excilys/androidannotations/pull/348) `@EBean` annotated classes can now have a constructor with a `Context` param
 * [#303](https://github.com/excilys/androidannotations/issues/303) Improved incremental compilation support: renaming or removing an annotated file will now delete the corresponding generated file
 * [#226](https://github.com/excilys/androidannotations/issues/226) Support for ORMLite DAOs DOC NEEDED
 * [#183](https://github.com/excilys/androidannotations/issues/183) [[SeekBar events binding|SeekBarEvents]] with `@SeekBarProgressChange`, `@SeekBarTouchStart` and `@SeekBarTouchStop` 
