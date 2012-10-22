@@ -13,6 +13,8 @@ public class MyClass {
 }
 ```
 
+An `@EBean` annotated class must have only one constructor. This constructor must either have no parameters, or, as of `AndroidAnnotations 2.7`, it may have one parameter of type `Context`.
+
 ## Injecting enhanced classes
 
 To use this enhanced class in another enhanced class or in an enhanced Android component, use `@Bean`:
