@@ -29,6 +29,7 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 * [#245](https://github.com/excilys/androidannotations/issues/245) [@OptionsMenu] (https://github.com/excilys/androidannotations/wiki/Handling-options-menu) and `@OptionsItem` support in fragments annotated with `@EFragment`
 * [#276](https://github.com/excilys/androidannotations/issues/276) [@InstanceState](https://github.com/excilys/androidannotations/wiki/Save-instance-state) can be used in fragments annotated with `@EFragment`.
 * [#266](https://github.com/excilys/androidannotations/issues/266) [Intent builders](https://github.com/excilys/androidannotations/wiki/HowItWorks) can be used to start services
+* [#210](https://github.com/excilys/androidannotations/issues/210) Fragment arguments with `@FragmentArg` DOC NEEDED
 
 ### Other changes
 
