@@ -27,7 +27,7 @@ git clone git@github.com:YOUR_USERNAME/androidannotations.git
 
 ## Importing in Eclipse
 
-  * Go to **File > Import > General > Existing Projects into Workspace**, click **Browse**, select the **androidannotations-dependencies** folder and click **Open**. Click **Finish**.
+  * Go to **File > Import > General > Existing Projects into Workspace**, click **Browse**, select the **eclipse-dependencies** folder and click **Open**. Click **Finish**.
   * Go to **File > Import > Maven > Existing Maven Projects**, click **Browse**, select the **AndroidAnnotations** folder and click **Open** then uncheck the last two to keep only `/pom.xml` and `androidannotations/pom.xml` checked. Click **Finish**.
 
   * In the **androidannotations** project, open the `src/main` folder, right click on **eclipse** and select **Build Path > Use as source folder**.
