@@ -10,6 +10,7 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 
 ### Non backward compatible changes
 
+* [#353](https://github.com/excilys/androidannotations/issues/353) **Maven users**: the API jar is now a separate artifact, `androidannotations-api`. We do not use the `api` classifier any more.
 * [#221](https://github.com/excilys/androidannotations/issues/221) `@Accept` on Rest clients now takes a `String` instead of a `MediaType` DOC UPDATE NEEDED
 * [#239](https://github.com/excilys/androidannotations/issues/239) In previous releases, the generated rest clients had three constructors, two of which were never used. These two are not generated any more.
 
