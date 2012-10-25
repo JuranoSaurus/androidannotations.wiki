@@ -43,7 +43,7 @@ public class MyAuthInterceptor implements ClientHttpRequestInterceptor {
         HttpHeaders headers = request.getHeaders();
         HttpAuthentication auth = new HttpBasicAuthentication(authStore.getUsername(), authStore.getPassword());
         headers.setAuthorization(auth);
-        execution.execute(request, body);
+        return execution.execute(request, body);
     }
 }
 ```
@@ -63,7 +63,9 @@ public class MyActivity extends Activity {
     @AfterInject 
     void initAuth() {
         RestTemplate template = client.getRestTemplate();
-        template.setInterceptors(Arrays.asList(authInterceptor));
+        List<ClientHttpRequestInterceptor> interceptors = new ArrayList<ClientHttpRequestInterceptor>();
+        interceptors.add(authInterceptor);
+        template.setInterceptors(interceptors);
     }
 }
 ```
