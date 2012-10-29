@@ -4,7 +4,7 @@ This annotation is intended to be used on methods to receive results from a prev
 
 The annotation value must be an integer constant that represents the requestCode associated with the given result.
 
-The method may have multiple parameter :
+The method may have multiple parameters :
 * A `android.content.Intent` that contains data returned by the previously launched activity
 * An `int` or a `java.lang.Integer` to get the `resultCode`. 
 
