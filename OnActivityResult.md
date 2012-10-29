@@ -1,6 +1,6 @@
 > Since AndroidAnnotations **2.7**
 
-This annotation is intended to be used on methods to receive results from a previously started activity using [[android.app.Activity.startActivityForResult(Intent, int)|http://developer.android.com/reference/android/app/Activity.html#startActivityForResult(android.content.Intent, int)]]
+This annotation is intended to be used on methods to receive results from an activity started with [[android.app.Activity.startActivityForResult(Intent, int)|http://developer.android.com/reference/android/app/Activity.html#startActivityForResult(android.content.Intent, int)]]
 
 The annotation value must be an integer constant that represents the requestCode associated with the given result.
 
