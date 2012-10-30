@@ -2,7 +2,7 @@
 
 ## @FragmentArg
 
-The `@FragmentArg` annotation indicates that a fragment _field_ should be injected with the corresponding [Fragment Argument](http://developer.android.com/reference/android/app/Fragment.html#getArguments()).
+The `@FragmentArg` annotation indicates that a fragment _field_ should be injected with the corresponding [Fragment Argument](http://developer.android.com/reference/android/app/Fragment.html).
 
 If you do not provide any value for the `@FragmentArg` annotation, the name of the field will be used.
 
