@@ -237,6 +237,10 @@ public interface MyRestClient {
 ```
 You can directly annotate the `@Rest` interface but only `@Get` and `@Post` will use it.
 
+> Since AndroidAnnotations **2.7**
+
+`@Accept` accepts any String, so you can use custom formats e.g. `@Accept("foo/bar")`.
+
 ```java
 @Rest("http://company.com/ajax/services")
 @Accept(MediaType.APPLICATION_XML)
