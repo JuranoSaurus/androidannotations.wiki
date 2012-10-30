@@ -64,8 +64,21 @@ The main.xml layout works as usual :
 <activity android:name=".MyActivity_" />
 ```
 
+## The AndroidManifest.xml
+
 You should **always** register your activity with a `_` suffix in the Android Manifest. This is because **AndroidAnnotations** generates a **subclass** for each annotated activity. It has the same package and name, plus a `_` suffix.
 
-Don't worry too much though, **AndroidAnnotations** will tell you if you forget to register your activities in the `AndroidManifest.xml`.
+**AndroidAnnotations** will tell you if you forget to register your activities in the `AndroidManifest.xml`.
+
+### Finding the AndroidManifest.xml
+
+AndroidAnnotations finds the `AndroidManifest.xml` file by recursively going up from the generated source folder.
+
+> Since AndroidAnnotations **2.7**
+
+If this doesn't fit your project structure, you can specify the absolute path to the `AndroidManifest.xml` by giving an `androidManifestFile` option to the processor.
+
+* With **javac**, just pass the following option: `-AandroidManifestFile=/path/to/AndroidManifest.xml`
+* With **Eclipse**, go to `Properties > Java Compiler > Annotation Processing` and add an entry to `Processor options`.
 
 >To learn more about what you can do with **AndroidAnnotations**, read the [[Cookbook|Cookbook]] and the list of [[available annotations|AvailableAnnotations]]
