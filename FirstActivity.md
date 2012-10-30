@@ -66,7 +66,9 @@ The main.xml layout works as usual :
 
 ## The AndroidManifest.xml
 
-You should **always** register your activity with a `_` suffix in the Android Manifest. This is because **AndroidAnnotations** generates a **subclass** for each annotated activity. It has the same package and name, plus a `_` suffix.
+You should **always** register your activity with an `_` suffix in the Android Manifest.
+
+This is because **AndroidAnnotations** generates a **subclass** for each annotated activity. It has the same package and name, plus an `_` suffix.
 
 **AndroidAnnotations** will tell you if you forget to register your activities in the `AndroidManifest.xml`.
 
