@@ -27,5 +27,8 @@ public class MyFragment extends Fragment {
 The fragment builder will hold dedicated methods for these arguments:
 
 ```java
-MyFragment myFragment = MyFragment_.builder().myStringArgument("Hello").anotherStringArgument("World").build();
+MyFragment myFragment = MyFragment_.builder()
+  .myStringArgument("Hello")
+  .anotherStringArgument("World")
+  .build();
 ```
