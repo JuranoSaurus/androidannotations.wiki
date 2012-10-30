@@ -21,6 +21,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@App|Enhancing-the-Application-class]]
 * [[@Bean|Enhance custom classes]]
 * [[@Extra|Extras]]
+* [[@FragmentArg|FragmentArg]]
 * [[@FragmentById|Enhance-Fragments]]
 * [[@FragmentByTag|Enhance-Fragments]]
 * [[@FromHtml|Injecting Html]]
