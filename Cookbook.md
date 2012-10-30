@@ -31,6 +31,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * How to inject [Html text](Injecting Html) in TextViews
 * How to reinject [[NonConfiguration instances|NonConfigurationInstance]]
 * [[Simple HTTPS|Simple-HTTPS]] with HttpClient
+* How to inject [[Fragment arguments|FragmentArg]]
 
 ### Clear event handling
 
