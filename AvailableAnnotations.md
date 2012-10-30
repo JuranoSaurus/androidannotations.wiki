@@ -63,8 +63,6 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@Transactional|SQLiteTransactions]]
 * [[@OnActivityResult|OnActivityResult]]
 
-
-
 ## Resource injection
 
 * [[@AnimationRes|Resources]]
