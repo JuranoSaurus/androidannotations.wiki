@@ -11,20 +11,20 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 ### Non backward compatible changes
 
 * [#353](https://github.com/excilys/androidannotations/issues/353) **Maven users**: the API jar is now a separate artifact, `androidannotations-api`. We do not use the `api` classifier any more. DOC UPDATE NEEDED
-* [#221](https://github.com/excilys/androidannotations/issues/221) `@Accept` on Rest clients now takes a `String` instead of a `MediaType` DOC UPDATE NEEDED
+* [#221](https://github.com/excilys/androidannotations/issues/221) `@Accept` on Rest clients now takes a `String` instead of a `MediaType`
 * [#239](https://github.com/excilys/androidannotations/issues/239) In previous releases, the generated rest clients had three constructors, two of which were never used. These two are not generated any more.
 
-* [#25](https://github.com/excilys/androidannotations/issues/25) [#258](https://github.com/excilys/androidannotations/issues/258) [#278](https://github.com/excilys/androidannotations/issues/278) [#294](https://github.com/excilys/androidannotations/issues/294). The generated classes are always final, and you cannot extend from a generated class any more. That's because AndroidAnnotations now takes into account annotations used in superclasses. Also note that component annotations such as `@EFragment` can now be used on abstract classes. DOC UPDATE NEEDED
+* [#25](https://github.com/excilys/androidannotations/issues/25) [#258](https://github.com/excilys/androidannotations/issues/258) [#278](https://github.com/excilys/androidannotations/issues/278) [#294](https://github.com/excilys/androidannotations/issues/294). The generated classes are always final, and you cannot extend from a generated class any more. That's because AndroidAnnotations now takes into account annotations used in superclasses. Also note that component annotations such as `@EFragment` can now be used on abstract classes.
 
 ### Main changes
 
 * [#348](https://github.com/excilys/androidannotations/pull/348) `@EBean` annotated classes can now have a constructor with a `Context` param
 * [#303](https://github.com/excilys/androidannotations/issues/303) Improved incremental compilation support: renaming or removing an annotated file will now delete the corresponding generated file
-* [#226](https://github.com/excilys/androidannotations/issues/226) Support for ORMLite DAOs DOC NEEDED
+* [#226](https://github.com/excilys/androidannotations/issues/226) Support for [[ORMLite DAOs|Ormlite]]
 * [#183](https://github.com/excilys/androidannotations/issues/183) [[SeekBar events binding|SeekBarEvents]] with `@SeekBarProgressChange`, `@SeekBarTouchStart` and `@SeekBarTouchStop` 
-* [#164](https://github.com/excilys/androidannotations/issues/164) & [#360](https://github.com/excilys/androidannotations/issues/360) `androidManifestFile` processor parameter can be used to set the absolute path to the manifest. DOC NEEDED
+* [#164](https://github.com/excilys/androidannotations/issues/164) & [#360](https://github.com/excilys/androidannotations/issues/360) `androidManifestFile` processor parameter can be used to set the absolute path to the manifest.
 * [#28](https://github.com/excilys/androidannotations/issues/28) & [#349](https://github.com/excilys/androidannotations/issues/349) [[@OnActivityResult|OnActivityResult]] to handle activity results.
-* [#237](https://github.com/excilys/androidannotations/issues/237) **Library projects** can reference `R.*` fields using a `resName` annotation parameter. DOC NEEDED
+* [#237](https://github.com/excilys/androidannotations/issues/237) [[Library projects|Library-projects]] can reference `R.*` fields using a `resName` annotation parameter.
 * [#246](https://github.com/excilys/androidannotations/issues/246) [@OptionsMenu](https://github.com/excilys/androidannotations/wiki/Handling-options-menu) can have multiple attributes.
 * [#270](https://github.com/excilys/androidannotations/issues/270) `startForResult()` was added to the activity [Intent Builders](https://github.com/excilys/androidannotations/wiki/HowItWorks).
 * [#245](https://github.com/excilys/androidannotations/issues/245) [@OptionsMenu] (https://github.com/excilys/androidannotations/wiki/Handling-options-menu) and `@OptionsItem` support in fragments annotated with `@EFragment`
