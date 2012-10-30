@@ -9,10 +9,10 @@ Usage example:
 @EActivity
 public class MyActivity extends Activity {
 
-  @Extra("my_string_extra")
+  @Extra("myStringExtra")
   String myMessage;
 	
-  @Extra("my_date_extra")
+  @Extra("myDateExtra")
   Date myDateExtraWithDefaultValue = new Date();
 
 }
@@ -44,7 +44,7 @@ This allows you to automatically reinject the extras by calling `setIntent()` fr
 @EActivity
 public class MyActivity extends Activity {
 
-    @Extra("my_string_extra")
+    @Extra("myStringExtra")
     String myMessage;
 
     @Override
