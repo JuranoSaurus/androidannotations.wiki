@@ -24,7 +24,7 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 * [#303](https://github.com/excilys/androidannotations/issues/303) Improved incremental compilation support: renaming or removing an annotated file will now delete the corresponding generated file
 * [#266](https://github.com/excilys/androidannotations/issues/266) [Intent builders](https://github.com/excilys/androidannotations/wiki/HowItWorks) can be used to start services
 * [#210](https://github.com/excilys/androidannotations/issues/210) Fragment arguments with [[@FragmentArg|FragmentArg]]
-* [#164](https://github.com/excilys/androidannotations/issues/164) & [#360](https://github.com/excilys/androidannotations/issues/360) `androidManifestFile` processor parameter can be used to set the absolute path to the manifest.
+* [#164](https://github.com/excilys/androidannotations/issues/164) & [#360](https://github.com/excilys/androidannotations/issues/360) [[androidManifestFile|FirstActivity]] processor parameter can be used to set the absolute path to the `AndroidManifest.xml`.
 * [#348](https://github.com/excilys/androidannotations/pull/348) `@EBean` annotated classes can now have a constructor with a `Context` param
 * [#183](https://github.com/excilys/androidannotations/issues/183) [[SeekBar events binding|SeekBarEvents]] with `@SeekBarProgressChange`, `@SeekBarTouchStart` and `@SeekBarTouchStop` 
 * [#28](https://github.com/excilys/androidannotations/issues/28) & [#349](https://github.com/excilys/androidannotations/issues/349) [[@OnActivityResult|OnActivityResult]] to handle activity results.
