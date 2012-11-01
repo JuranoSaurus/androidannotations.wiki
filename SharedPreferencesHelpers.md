@@ -1,6 +1,6 @@
 > Since AndroidAnnotations **2.1**
 
-SharedPreferences helpers allow you to use Android SharedPreferences, but in a typesafe manner, instead of using strings.
+SharedPreferences helpers allow you to use Android [SharedPreferences](http://developer.android.com/guide/topics/data/data-storage.html#pref), but in a typesafe manner, instead of using strings.
 
 ## Defining the preferences
 
