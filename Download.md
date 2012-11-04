@@ -1,4 +1,4 @@
-### [Download AndroidAnnotations 2.6](http://search.maven.org/remotecontent?filepath=com/googlecode/androidannotations/androidannotations/2.6/androidannotations-2.6.zip) or [configure Maven](Building-Project-Maven-Eclipse) to use it.
+### [Download AndroidAnnotations 2.7](http://search.maven.org/remotecontent?filepath=com/googlecode/androidannotations/androidannotations-bundle/2.7/androidannotations-bundle-2.7.zip) or [configure Maven](Building-Project-Maven-Eclipse) to use it.
 
 > If you are upgrading, please read the [release notes](ReleaseNotes).
 
