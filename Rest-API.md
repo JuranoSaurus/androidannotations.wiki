@@ -12,10 +12,12 @@ You should also read the Spring Android [RestTemplate Module Documentation](http
 ## @Rest
 The Rest API works with an `@Rest` annotated interface. It's the entry point.
 
-You will usually define a ROOT_URL in a @Rest annotation,
+You must define `converters` on this `@Rest` annotation, which corresponds to the Spring `HttpMessageConverter`s that will be provided to the `RestTemplate`.
+
+You will usually define a ROOT_URL in a `@Rest` annotation,
  
 ```java
-@Rest("http://company.com/ajax/services") // ROOT_URL
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
 public interface MyRestClient {
     @Get("/events")
     EventList getEvents();
@@ -37,7 +39,7 @@ public interface MyRestClient {
 If you need different ROOT_URL values, you can add a `void setRootUrl(String rootUrl)` method to the interface.
 
 ```java
-@Rest
+@Rest(converters = { MappingJacksonHttpMessageConverter.class })
 public interface MyRestClient {
     @Get("/events")
     EventList getEvents();
@@ -51,7 +53,7 @@ You can add URL parameters (except for the ROOT_URL in `@Rest`).
 You need to write the parameter names in brackets and you **must** define them all as parameters of your method.
 
 ```java
-@Rest("http://company.com/ajax/services")
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
 public interface MyRestClient {
 
   // OK
@@ -115,7 +117,7 @@ Send a request with POST HTTP method.
 The POST HTTP method is used to add objects to a REST resource. You only need to add a parameter representing the object to your annotated method. The allowed return types are the same as `@Get`.
 
 ```java
-@Rest("http://company.com/ajax/services")
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
 public interface MyRestClient {
 
   @Post("/events")
@@ -147,7 +149,7 @@ Send a PUT HTTP Method request.
 `@Put` annotated methods **must** return void.
 
 ```java
-@Rest("http://company.com/ajax/services")
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
 public interface MyRestClient {
 
   @Put("/events")
@@ -171,7 +173,7 @@ Send a DELETE HTTP Method request. Quite similar to the @Put annotation.
 `@Delete` annotated methods **must** return void.
 
 ```java
-@Rest("http://company.com/ajax/services")
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
 public interface MyRestClient {
 
   @Delete("/events")
@@ -188,7 +190,7 @@ public interface MyRestClient {
 Send a OPTIONS HTTP Method request. Your method **must** return a set of HttpMethod.
 
 ```java
-@Rest("http://company.com/ajax/services")
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
 public interface MyRestClient {
 
   @Options("/events")
@@ -204,7 +206,7 @@ Send a HEAD HTTP Method request.
 `@Head` annotated methods **must** return `HttpHeaders`.
 
 ```java
-@Rest("http://company.com/ajax/services")
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
 public interface MyRestClient {
 
   @Head("/events")
@@ -222,7 +224,7 @@ You can negotiate the response format expected by your REST client (JSON, XML, T
 `@Accept` can **only** be used on `@Get` and `@Post` methods.
 
 ```java
-@Rest("http://company.com/ajax/services")
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
 public interface MyRestClient {
 
   @Get("/events/{id}")
@@ -238,7 +240,7 @@ public interface MyRestClient {
 You can directly annotate the `@Rest` interface but only `@Get` and `@Post` will use it.
 
 ```java
-@Rest("http://company.com/ajax/services")
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
 @Accept(MediaType.APPLICATION_XML)
 public interface MyService {
 }
@@ -278,26 +280,10 @@ public interface MyService {
 }
 ```
 
-Prior to the Spring Android 1.0 release, some `MessageConverter`s were included by default when creating a new `RestTemplate` instance. It is not the case any more, for performance reasons. This means that you need to add those manually.
-
-You can replace the RestTemplate with an instance that has the default `MessageConverter`s:
-
-```java
-restClient.setRestTemplate(new RestTemplate(true));
-```
-
-Or you can manually add the needed ones:
-
-```java
-restClient.getRestTemplate().getMessageConverters().add(new MappingJacksonHttpMessageConverter());
-```
-
-> We are working on [a feature](https://github.com/excilys/androidannotations/issues/206) that will let you define the converters directly on the interface.
-
 # A Full REST API example
 
 ```java
-@Rest("http://company.com/ajax/services")
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
 // if defined, the url will be added as a prefix to every request
 public interface MyService {
 
