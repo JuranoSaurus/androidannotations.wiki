@@ -2,15 +2,21 @@ Thanks a lot to all the [contributors](https://github.com/excilys/androidannotat
 
 Releases are available as [standalone jars](Download) or via [Maven](Building-Project-Maven-Eclipse).
 
-<h2>Upcoming release: 2.7 <a href="#wiki-2.7" name="2.7">#</a></h2>
+<h2>Upcoming release: 3.0 <a href="#wiki-3.0" name="3.0">#</a></h2>
 
->Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots). Bundle [available here](https://oss.sonatype.org/content/repositories/snapshots/com/googlecode/androidannotations/androidannotations-bundle/2.7-SNAPSHOT/).
+**No changes yet**.
 
-See the list of [open issues](https://github.com/excilys/androidannotations/issues?milestone=5) for the **2.7** milestone.
+See the list of [open issues](https://github.com/excilys/androidannotations/issues?milestone=7) for the **2.7** milestone.
+
+>Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots). Bundle [available here](https://oss.sonatype.org/content/repositories/snapshots/com/googlecode/androidannotations/androidannotations-bundle/3.0-SNAPSHOT/).
+
+<h2>Latest stable release: 2.7 <a href="#wiki-2.7" name="2.7">#</a></h2>
+
+Released on November 4, 2012
 
 ### Non backward compatible changes
 
-* [#353](https://github.com/excilys/androidannotations/issues/353) **Maven users**: the API jar is now a separate artifact, `androidannotations-api`. We do not use the `api` classifier any more. **Non Maven users**: you should now download the [zip bundle](https://oss.sonatype.org/content/repositories/snapshots/com/googlecode/androidannotations/androidannotations-bundle/2.7-SNAPSHOT/), the processor jar on the repository doesn't contain its dependencies anymore. DOC UPDATE NEEDED
+* [#353](https://github.com/excilys/androidannotations/issues/353) **Maven users**: the API jar is now a separate artifact, `androidannotations-api`. We do not use the `api` classifier any more. **Non Maven users**: you should now download the [zip bundle](https://oss.sonatype.org/content/repositories/snapshots/com/googlecode/androidannotations/androidannotations-bundle/2.7-SNAPSHOT/), the processor jar on the repository doesn't contain its dependencies anymore
 * [#25](https://github.com/excilys/androidannotations/issues/25) [#258](https://github.com/excilys/androidannotations/issues/258) [#278](https://github.com/excilys/androidannotations/issues/278) [#294](https://github.com/excilys/androidannotations/issues/294). The **generated classes are always final**, and you cannot extend from a generated class any more. That's because AndroidAnnotations now takes into account **annotations used in superclasses**. Also note that component annotations such as `@EFragment` can now be used on abstract classes.
 * [#377](https://github.com/excilys/androidannotations/pull/377) [@Rest](https://github.com/excilys/androidannotations/wiki/Rest-API) now has a mandatory `converters()` parameter and its `value()` parameter has been renamed to `rootUrl`, to adapt to Spring Android RestTemplate `1.0.0.RELEASE`. Usage example:
 ```java
@@ -53,7 +59,7 @@ You can browse the [closed issues](https://github.com/excilys/androidannotations
 * Pierre-Jean Vardanéga:[@pvardanega](https://github.com/excilys/androidannotations/commits?author=pvardanega)
 * Alexandre Thomas: [@athomas](https://github.com/excilys/androidannotations/commits?author=athomas)
 
-<h2>Latest stable release: 2.6 <a href="#wiki-2.6" name="2.6">#</a></h2>
+<h2>2.6 <a href="#wiki-2.6" name="2.6">#</a></h2>
 
 Released on June 14, 2012
 
