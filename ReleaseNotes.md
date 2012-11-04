@@ -12,7 +12,12 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 
 * [#353](https://github.com/excilys/androidannotations/issues/353) **Maven users**: the API jar is now a separate artifact, `androidannotations-api`. We do not use the `api` classifier any more. **Non Maven users**: you should now download the [zip bundle](https://oss.sonatype.org/content/repositories/snapshots/com/googlecode/androidannotations/androidannotations-bundle/2.7-SNAPSHOT/), the processor jar on the repository doesn't contain its dependencies anymore. DOC UPDATE NEEDED
 * [#25](https://github.com/excilys/androidannotations/issues/25) [#258](https://github.com/excilys/androidannotations/issues/258) [#278](https://github.com/excilys/androidannotations/issues/278) [#294](https://github.com/excilys/androidannotations/issues/294). The **generated classes are always final**, and you cannot extend from a generated class any more. That's because AndroidAnnotations now takes into account **annotations used in superclasses**. Also note that component annotations such as `@EFragment` can now be used on abstract classes.
-* [#377](https://github.com/excilys/androidannotations/pull/377) [@Rest](https://github.com/excilys/androidannotations/wiki/Rest-API) now has a mandatory `converters()` parameter and its `value()` parameter has been renamed to `rootUrl`, to adapt to Spring Android RestTemplate `1.0.0.RELEASE`. Usage example: `@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })`.
+* [#377](https://github.com/excilys/androidannotations/pull/377) [@Rest](https://github.com/excilys/androidannotations/wiki/Rest-API) now has a mandatory `converters()` parameter and its `value()` parameter has been renamed to `rootUrl`, to adapt to Spring Android RestTemplate `1.0.0.RELEASE`. Usage example:
+```java
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+public interface MyService {
+}
+```
 * [#239](https://github.com/excilys/androidannotations/issues/239) In previous releases, the generated rest clients had three constructors, two of which were never used. These two are not generated any more.
 
 ### Main changes
