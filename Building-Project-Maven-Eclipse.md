@@ -15,7 +15,7 @@ As well as the following dependencies:
 	<dependency>
 		<groupId>com.googlecode.androidannotations</groupId>
 		<artifactId>androidannotations</artifactId>
-		<version>2.7/version>
+		<version>2.7</version>
 		<scope>provided</scope>
 	</dependency>
 	<dependency>
