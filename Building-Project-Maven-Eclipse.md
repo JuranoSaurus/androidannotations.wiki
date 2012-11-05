@@ -51,7 +51,10 @@ The steps are quite simple though:
 
 1. Right-click your project, choose **Properties**
 2. Go to **Java Compiler > Annotation Processing** and choose **Enable annotation processing**
-3. Go to **Java Compiler > Annotation Processing > Factory Path**, click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `com/googlecode/androidannotations/androidannotations/2.7/androidannotations-2.7.jar`
+3. Go to **Java Compiler > Annotation Processing > Factory Path**
+4. Click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `com/googlecode/androidannotations/androidannotations-api/2.7/androidannotations-api-2.7.jar`
+5. Click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `com/sun/codemodel/codemodel/2.4.1/codemodel-2.4.1.jar`
+6. Click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `com/googlecode/androidannotations/androidannotations/2.7/androidannotations-2.7.jar`
 4. Confirm the workspace rebuild
 5. Done!
 
