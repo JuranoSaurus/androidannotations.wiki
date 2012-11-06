@@ -25,6 +25,13 @@ Do the following to use `AndroidAnnotations` within the Eclipse IDE:
   8. Go to `Java Build Path > Libraries` and add the API JAR : `androidannotations-X.X.X-api.jar`, unless it's already in the build path (ADT 17 automatically adds JARs that are in the libs folder).
   9. You can [start using](FirstActivity) **AndroidAnnotations**
 
+### UPDATE
+codemodel, androidannotations-api, androidannotations all need to be on the APT classpath.
+
+See: http://stackoverflow.com/questions/13233631/java-lang-arraystoreexception-sun-reflect-annotation-typenotpresentexceptionpro
+
+
+
 ## Troubleshooting
 
 * To check that AndroidAnnotations is activated, you should see AndroidAnnotations logs in the Eclipse **Error Log** (`Window > Show View > Error Log`) as soon as you save a file. If you do not see any log here, then it means AndroidAnnotations isn't activated yet.
