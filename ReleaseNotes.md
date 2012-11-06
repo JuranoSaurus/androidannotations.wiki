@@ -4,11 +4,17 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 <h2>Upcoming release: 3.0 <a href="#wiki-3.0" name="3.0">#</a></h2>
 
-**No changes yet**.
+### Main changes
 
-See the list of [open issues](https://github.com/excilys/androidannotations/issues?milestone=7) for the **2.7** milestone.
+* [#382](https://github.com/excilys/androidannotations/pull/382) `@OnActivityResult` can be used within fragments
+
+See the list of [open issues](https://github.com/excilys/androidannotations/issues?milestone=7) for the **3.0** milestone.
 
 >Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots). Bundle [available here](https://oss.sonatype.org/content/repositories/snapshots/com/googlecode/androidannotations/androidannotations-bundle/3.0-SNAPSHOT/).
+
+### Contributors
+
+* Mathieu Boniface: [@matboniface](https://github.com/excilys/androidannotations/commits?author=matboniface)
 
 <h2>Latest stable release: 2.7 <a href="#wiki-2.7" name="2.7">#</a></h2>
 
