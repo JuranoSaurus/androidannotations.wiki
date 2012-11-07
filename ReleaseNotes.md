@@ -10,7 +10,7 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 See the list of [open issues](https://github.com/excilys/androidannotations/issues?milestone=7) for the **3.0** milestone.
 
->Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots). Bundle [available here](https://oss.sonatype.org/content/repositories/snapshots/com/googlecode/androidannotations/androidannotations-bundle/3.0-SNAPSHOT/).
+>Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots). Bundle [available here](https://oss.sonatype.org/content/repositories/snapshots/org/androidannotations/androidannotations-bundle/3.0-SNAPSHOT/).
 
 ### Contributors
 
