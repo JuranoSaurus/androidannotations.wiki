@@ -83,6 +83,23 @@ org.eclipse.jdt.apt.reconcileEnabled=true
 If you want to use snapshot versions of **AndroidAnnotations**, you should configure your project with the snapshot repository:
 
 ```xml
+
+```xml
+<dependencies>
+        <!-- [...] -->
+	<dependency>
+		<groupId>org.androidannotations</groupId>
+		<artifactId>androidannotations</artifactId>
+		<version>3.0-SNAPSHOT</version>
+		<scope>provided</scope>
+	</dependency>
+	<dependency>
+		<groupId>org.androidannotations</groupId>
+		<artifactId>androidannotations-api</artifactId>
+		<version>3.0-SNAPSHOT</version>
+	</dependency>
+</dependencies>
+<!-- [...] -->
 <repositories>
 	<repository>
 		<id>snapshots-repository</id>
