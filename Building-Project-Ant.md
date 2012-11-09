@@ -62,7 +62,7 @@ How to
 
             <javac ...>
                 ...
-+               <compilerarg line="-s ${generated.absolute.dir}"/>
++               <compilerarg line="-s '${generated.absolute.dir}'"/>
             </javac>
 ...
 </target>
