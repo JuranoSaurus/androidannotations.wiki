@@ -53,7 +53,7 @@ We provide a static helper to let you start the generated activity:
 MyListActivity_.intent(context).start();
 
 // Building an intent from the activity
-Intent intent = MyListActivity_.intent(context).build();
+Intent intent = MyListActivity_.intent(context).get();
 
 // You can provide flags
 MyListActivity_.intent(context).flags(FLAG_ACTIVITY_CLEAR_TOP).start();
