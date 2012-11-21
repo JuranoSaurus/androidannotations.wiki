@@ -91,7 +91,7 @@ public class MyFragment extends Fragment {
 
 ### Fragment Layout
 
-The standard way to associate a view with a fragment is to override `onCreate()` view:
+The standard way to associate a view with a fragment is to override `onCreateView()`:
 
 ```java
 @EFragment
