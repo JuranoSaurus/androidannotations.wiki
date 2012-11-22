@@ -9,7 +9,7 @@ Follow the [Getting Started](http://code.google.com/a/eclipselabs.org/p/m2eclips
 ## Eclipse configuration
 The [[Maven configuration|Maven]] enables **AndroidAnnotations** usage from the command line (e.g using `mvn package`). However, since Eclipse uses its own compiler, you also need to configure it.
 
-You can configure Eclipse in three different ways
+You can configure Eclipse in three different ways:
 
 ### Option 1: Manual configuration pointing to your local Maven Repo
 
@@ -21,27 +21,14 @@ You can configure Eclipse in three different ways
 * Click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `com/googlecode/androidannotations/androidannotations/X.X/androidannotations-X.X.jar`
 * Confirm the workspace rebuild
 
-### Option2: Manual configuration pointing to a downloaded Jar
-
-> This configuration is similar to the [[configuration|Eclipse-Project-Configuration]] of the processor in Eclipse without Maven
-
-* [[Download the zip bundle|download]]
-* Put `androidannotations-X.X.X.jar` in a specific folder, such as `compile-libs`
-* Right-click your project, choose **Properties**
-Go to `Java Compiler > Annotation Processing` and choose `Enable annotation processing`
-* Go to `Java Compiler > Annotation Processing > Factory Path` and add the processor JAR : `androidannotations-X.X.X.jar`.
-* Confirm the workspace rebuild
-
-> A simpler process would be to [[download the zip bundle|download]] and add only the `androidannotations-2.7.jar` found in that bundle. This jar already contains `androidannotations-api-2.7.jar` and `codemodel-2.4.1.jar`
-
 The previous manual configuration can also be created by adding the following files at the root of your project:
 
 * _.factorypath_
 ```xml
 <factorypath>
     <factorypathentry kind="PLUGIN" id="org.eclipse.jst.ws.annotations.core" enabled="true" runInBatchMode="false"/>
-    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations/2.7/androidannotations-2.7.jar" enabled="true" runInBatchMode="false"/>
-    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations-api/2.7/androidannotations-api-2.7.jar" enabled="true" runInBatchMode="false"/>
+    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations/X.X/androidannotations-X.X.jar" enabled="true" runInBatchMode="false"/>
+    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations-api/X.X/androidannotations-api-X.X.jar" enabled="true" runInBatchMode="false"/>
     <factorypathentry kind="VARJAR" id="M2_REPO/com/sun/codemodel/codemodel/2.4.1/codemodel-2.4.1.jar" enabled="true" runInBatchMode="false"/>
 </factorypath>
 ```
@@ -53,3 +40,16 @@ org.eclipse.jdt.apt.aptEnabled=true
 org.eclipse.jdt.apt.genSrcDir=.apt_generated
 org.eclipse.jdt.apt.reconcileEnabled=true
 ```
+
+### Option 2: Manual configuration pointing to a downloaded Jar
+
+> This configuration is similar to the [[configuration|Eclipse-Project-Configuration]] of the processor in Eclipse without Maven. The `androidannotations-X.X.jar` jar in the bundle already contains `androidannotations-api-X.X.jar` and `codemodel-2.4.1.jar`
+
+* [[Download the zip bundle|download]]
+* Put `androidannotations-X.X.X.jar` in a specific folder, such as `compile-libs`
+* Right-click your project, choose **Properties**
+Go to `Java Compiler > Annotation Processing` and choose `Enable annotation processing`
+* Go to `Java Compiler > Annotation Processing > Factory Path` and add the processor JAR : `androidannotations-X.X.X.jar`.
+* Confirm the workspace rebuild
+
+## Option 3: Using Eclipse plugins
