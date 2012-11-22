@@ -65,3 +65,6 @@ org.eclipse.jdt.apt.reconcileEnabled=true
 Go to `Java Compiler > Annotation Processing` and choose `Enable annotation processing`
 * Go to `Java Compiler > Annotation Processing > Factory Path` and add the processor JAR : `androidannotations-X.X.X.jar`.
 * Confirm the workspace rebuild
+
+## Next step
+* [[Start using|FirstActivity]] AndroidAnnotations
