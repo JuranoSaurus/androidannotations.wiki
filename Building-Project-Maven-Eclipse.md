@@ -68,3 +68,7 @@ Go to `Java Compiler > Annotation Processing` and choose `Enable annotation proc
 
 ## Next step
 * [[Start using|FirstActivity]] AndroidAnnotations
+
+## Troubleshooting
+
+Please read the **Troubleshooting** section of the [[Eclipse configuration|Eclipse-Project-Configuration]] page.
