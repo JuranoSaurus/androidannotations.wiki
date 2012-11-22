@@ -23,7 +23,7 @@ Depending on your IDE and build tool, the configuration instructions may change.
 
 ## Others
 
-* Building with [[AndroidAnnotations and Gradle|Building-Project-Gradle]]
-* Using [[AndroidAnnotations within NetBeans|NetBeans]]
+* Building with AndroidAnnotations and [[Gradle|Building-Project-Gradle]]
+* Using AndroidAnnotations within [[NetBeans|NetBeans]]
 
 [![Supported by eBusiness Information](img/supportedbylogo.png)](http://www.ebusinessinformation.fr)
