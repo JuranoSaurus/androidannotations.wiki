@@ -1,5 +1,7 @@
 Depending on your IDE and build tool, the configuration instructions may change.
 
+> If you are upgrading, please read the [release notes](ReleaseNotes).
+
 ## No build tool
 
 * [[Download]] AndroidAnnotations
