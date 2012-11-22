@@ -45,7 +45,7 @@ public class AstroListener {
 ```
 
 ## What are the advantages of using RoboGuice?
-[RoboGuice](http://code.google.com/p/roboguice/) brings the power of the [Guice framework](http://code.google.com/p/google-guice/) to your Android application. It means that you can benefit from dependency injection advantages : low coupling, higher maintainability. Furthermore, **RoboGuice** allow injection of Android components in any class (whereas **AndroidAnnotations** only works on activities).
+[RoboGuice](http://code.google.com/p/roboguice/) brings the power of the [Guice framework](http://code.google.com/p/google-guice/) to your Android application. It means that you can benefit from dependency injection advantages : low coupling, higher maintainability.
 
 ## What are the advantages of using AndroidAnnotations?
   * Compile time injection of Android components (=> no perf impact)
