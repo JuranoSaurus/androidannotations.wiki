@@ -21,8 +21,9 @@ Depending on your IDE and build tool, the configuration instructions may change.
 * Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
 * [[Start using|FirstActivity]] AndroidAnnotations
 
-## Gradle
+## Others
 
-* Please read [[this page|Building-Project-Gradle]]
+* Building with [[AndroidAnnotations and Gradle|Building-Project-Gradle]]
+* Using [[AndroidAnnotations within NetBeans|Netbeans]
 
 [![Supported by eBusiness Information](img/supportedbylogo.png)](http://www.ebusinessinformation.fr)
