@@ -1,10 +1,8 @@
-Once you have [downloaded](Download) `AndroidAnnotations`, you may add it to your projects.
-
 > **Notes:**
 
+> * Please read the [[Configuration]] page first
 > * Make sure executing ```java -version``` in a prompt shows at least **version 1.6.X**.
 > * Please use at least Eclipse **3.5**. Annotation processing is not well implemented on Eclipse **3.4.X**.
-> * If you use **Maven** in your Android projects, please follow the [Maven + Eclipse](Building-Project-Maven-Eclipse) instructions instead.
 
 ## Configuring Eclipse
 
@@ -13,7 +11,7 @@ Please note that there are two important JARs in AndroidAnnotations:
 * `androidannotations-X.X.X-api.jar` is the API JAR, it must be in your build path and will be part of the final APK
 * `androidannotations-X.X.X.jar` is the processor JAR, it is only needed at compile time, and must be in the compiler classpath.
 
-Do the following to use `AndroidAnnotations` within the Eclipse IDE:
+### Steps
 
   1. Put `androidannotations-X.X.X-api.jar` in the `libs` folder
   2. Put `androidannotations-X.X.X.jar` in another folder, for instance `ext-libs`. `androidannotations-X.X.X.jar` **must not go in the `libs` folder**.
