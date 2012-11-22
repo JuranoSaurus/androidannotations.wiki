@@ -49,7 +49,7 @@ org.eclipse.jdt.apt.reconcileEnabled=true
 
 > This configuration is similar to the [[configuration|Eclipse-Project-Configuration]] of the processor in Eclipse without Maven. The `androidannotations-X.X.jar` jar in the bundle already contains `androidannotations-api-X.X.jar` and `codemodel-2.4.1.jar`
 
-* [[Download the zip bundle|download]]
+* Download the [[zip bundle|download]]
 * Put `androidannotations-X.X.X.jar` in a specific folder, such as `compile-libs`
 * Right-click your project, choose **Properties**
 Go to `Java Compiler > Annotation Processing` and choose `Enable annotation processing`
