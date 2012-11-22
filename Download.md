@@ -5,5 +5,3 @@
 Next steps:
 * If you use Ant, update your [[Ant configuration|Building-Project-Ant]]
 * Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
-
-[![Supported by eBusiness Information](img/supportedbylogo.png)](http://www.ebusinessinformation.fr)
