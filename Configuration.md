@@ -21,4 +21,8 @@ Depending on your IDE and build tool, the configuration instructions may change.
 * Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
 * [[Start using|FirstActivity]] AndroidAnnotations
 
+## Gradle
+
+* Please read [[this page|Building-Project-Gradle]]
+
 [![Supported by eBusiness Information](img/supportedbylogo.png)](http://www.ebusinessinformation.fr)
