@@ -24,6 +24,7 @@ The [m2e-apt](https://github.com/jbosstools/m2e-apt/) handles Eclipse configurat
 * Go to **Maven > Annotation Processing**
 * Check **Enable project specific settings**
 * Select **Automatically configure JDT APT**
+* Select **Project > Clean...** and run a clean build of your project
 
 ### Option 2: Manual configuration pointing to your local Maven Repo
 
