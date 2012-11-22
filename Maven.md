@@ -40,7 +40,6 @@ Make sure your project is built with Java 1.6:
 </build>
 ```
 
-
 ## Snapshots
 
 If you want to use snapshot versions of **AndroidAnnotations**, you should configure your project with the snapshot repository:
@@ -70,7 +69,7 @@ If you want to use snapshot versions of **AndroidAnnotations**, you should confi
 </repositories>
 ```
 
-## When using a central company repository
+### Snapshots when using a central company repository
 
 Some companies use a central nexus repository that works as a cache, so that all artifacts are downloaded from this repository to accelerate artifact download. Usually, you will find the following configuration in settings.xml :
 
