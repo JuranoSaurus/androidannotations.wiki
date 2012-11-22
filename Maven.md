@@ -1,5 +1,7 @@
 This page teaches you how to configure AndroidAnnotations on an Android project that uses Maven.
 
+Please first read the [GettingStarted](http://code.google.com/p/maven-android-plugin/wiki/GettingStarted) page of the **android-maven-plugin**.
+
 ## POM configuration
 The **pom.xml** configuration is quite straightforward.
 
@@ -39,6 +41,11 @@ Make sure your project is built with Java 1.6:
 	</plugins>
 </build>
 ```
+
+## Next steps
+
+* Configure [[Eclipse + Maven|Building-Project-Maven-Eclipse]] or [[IntelliJ + Maven|Maven-IntelliJIDEA]]
+* [[Start using|FirstActivity]] AndroidAnnotations
 
 ## Snapshots
 
