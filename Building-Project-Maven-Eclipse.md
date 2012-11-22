@@ -2,7 +2,7 @@
 * Please read the [[Configuration]] page first
 * Looking for a working example? See [this project](http://code.google.com/p/androidannotations/source/browse/maveneclipse).
 
-## Create/Import a project
+## Creating / importing a project
 
 Follow the [Getting Started](http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/wiki/GettingStarted) page of the **m2eclipse-android-integration plugin** to create/import your project as a Maven+Android project.
 
