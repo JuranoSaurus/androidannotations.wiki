@@ -20,3 +20,5 @@ Depending on your IDE and build tool, the configuration instructions may change.
 * Update your [[Ant configuration|Building-Project-Ant]]
 * Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
 * [[Start using|FirstActivity]] AndroidAnnotations
+
+[![Supported by eBusiness Information](img/supportedbylogo.png)](http://www.ebusinessinformation.fr)
