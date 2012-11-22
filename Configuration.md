@@ -12,5 +12,6 @@ Depending on your IDE and build tool, the configuration instructions may change.
 
 ## Ant
 
+* [[Download]] AndroidAnnotations
 * Update your [[Ant configuration|Building-Project-Ant]]
 * Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
