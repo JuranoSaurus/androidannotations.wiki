@@ -26,7 +26,7 @@ Using **Java annotations**, developers can show their **intent** and let Android
 
 ## Next step
 
-* **Convinced?** [[Get started!|GettingStarted]]
+* **Convinced?** [[Get started!|Configuration]]
 * **Curious?** Read [[how it works|HowItWorks]]
 * **Need proofs?** See the [[apps already using AndroidAnnotations|Apps using AndroidAnnotations]]
 * **Looking for recipes?** Read [[the cookbook|Cookbook]]
