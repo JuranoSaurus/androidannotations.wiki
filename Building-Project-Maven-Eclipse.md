@@ -1,4 +1,4 @@
-## Notes
+## Note
 * Please read the [[Configuration]] page first
 * Looking for an example? See [this project](http://code.google.com/p/androidannotations/source/browse/maveneclipse).
 
