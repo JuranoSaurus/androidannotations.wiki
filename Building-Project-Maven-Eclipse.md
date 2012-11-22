@@ -11,6 +11,10 @@ The [[Maven configuration|Maven]] enables **AndroidAnnotations** usage from the 
 
 You can configure Eclipse in three different ways:
 
+* Manual configuration pointing to your local Maven Repo
+* Manual configuration pointing to a downloaded Jar with dependencies
+* Using Eclipse plugins
+
 ### Option 1: Manual configuration pointing to your local Maven Repo
 
 * Right-click your project, choose **Properties**
@@ -41,7 +45,7 @@ org.eclipse.jdt.apt.genSrcDir=.apt_generated
 org.eclipse.jdt.apt.reconcileEnabled=true
 ```
 
-### Option 2: Manual configuration pointing to a downloaded Jar
+### Option 2: Manual configuration pointing to a downloaded Jar with dependencies
 
 > This configuration is similar to the [[configuration|Eclipse-Project-Configuration]] of the processor in Eclipse without Maven. The `androidannotations-X.X.jar` jar in the bundle already contains `androidannotations-api-X.X.jar` and `codemodel-2.4.1.jar`
 
