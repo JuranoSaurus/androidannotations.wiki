@@ -4,12 +4,12 @@
 
 ## Creating / importing a project
 
-Follow the [Getting Started](http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/wiki/GettingStarted) page of the **m2eclipse-android-integration plugin** to create/import your project as a Maven+Android project.
+Follow the [Getting Started](http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/wiki/GettingStarted) page of the **m2eclipse-android-integration plugin** to create / import your project as a **Maven + Android** project.
 
 ## Eclipse configuration
-The previous configuration enables **AndroidAnnotations** usage from the command line (e.g using `mvn package`). However, since Eclipse uses its own compiler, you'll also need to configure it.
+The [[Maven configuration|Maven]] enables **AndroidAnnotations** usage from the command line (e.g using `mvn package`). However, since Eclipse uses its own compiler, you also need to configure it.
 
-The steps are quite simple though:
+Here are the manual steps needed to enable annotation processing with AndroidAnnotations without having to install extra plugins:
 
 1. Right-click your project, choose **Properties**
 2. Go to **Java Compiler > Annotation Processing** and choose **Enable annotation processing**
@@ -19,6 +19,8 @@ The steps are quite simple though:
 6. Click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `com/googlecode/androidannotations/androidannotations/2.7/androidannotations-2.7.jar`
 4. Confirm the workspace rebuild
 5. Done!
+
+> A simpler process would be to [[download the zip bundle|download]] and add only the `androidannotations-2.7.jar` found in that bundle. This jar already contains `androidannotations-api-2.7.jar` and `codemodel-2.4.1.jar`
 
 The previous manual configuration can also be created by adding the following files at the root of your project:
 
@@ -39,4 +41,3 @@ org.eclipse.jdt.apt.aptEnabled=true
 org.eclipse.jdt.apt.genSrcDir=.apt_generated
 org.eclipse.jdt.apt.reconcileEnabled=true
 ```
-
