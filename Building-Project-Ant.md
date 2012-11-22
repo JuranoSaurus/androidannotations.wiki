@@ -70,7 +70,7 @@ android update project --path "$PROJECT_ROOT$"
 ant clean release
 ```
 
-## Next step
+## Next steps
 * Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
 * [[Start using|FirstActivity]] AndroidAnnotations
 
