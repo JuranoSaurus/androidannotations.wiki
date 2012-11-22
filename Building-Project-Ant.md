@@ -73,6 +73,9 @@ How to
 ant clean release
 ```
 
+### Next step
+* Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
+
 Potential issues
 ---------------
 
