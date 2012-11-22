@@ -36,6 +36,3 @@ Please note that there are two important JARs in AndroidAnnotations:
 * If you get a `java.lang.IllegalArgumentException: already added: Lcom/googlecode/androidannotations/annotations/AfterInject;` when compiling, please check that you did **not** put the processor jar `androidannotations-X.X.X.jar` in the `libs` folder.
 
 * If you get a `java.lang.NoClassDefFoundError` at runtime, please verify in `project properties > Java Build Path > Order and Export` that `androidannotations-xxx-api.jar` is checked.
-
-***
-This documentation is highly inspired (not to say c&p) from the [Hibernate Validation Annotation Processor Documentation](http://docs.jboss.org/hibernate/validator/4.1/reference/en-US/html/ch08.html). If you do not use Eclipse, you will find it quite helpful.
