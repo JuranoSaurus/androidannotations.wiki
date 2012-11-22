@@ -1,7 +1,7 @@
-> **Notes:**
+## Notes
 
-> * Please read the [[Configuration]] page first
-> * Make sure executing ```java -version``` in a prompt shows at least **version 1.6.X**.
+* Please read the [[Configuration]] page first
+* Make sure executing ```java -version``` in a prompt shows at least **version 1.6.X**.
 
 ## Configuring Eclipse
 
