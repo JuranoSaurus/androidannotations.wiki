@@ -1,6 +1,6 @@
 ## Notes
 * Please read the [[Configuration]] page first
-* Looking for a working example? See [this project](http://code.google.com/p/androidannotations/source/browse/maveneclipse).
+* Looking for an example? See [this project](http://code.google.com/p/androidannotations/source/browse/maveneclipse).
 
 ## Creating / importing a project
 
