@@ -13,7 +13,7 @@ Please note that there are two important JARs in AndroidAnnotations:
 ### Steps
 
   1. Put `androidannotations-X.X.X-api.jar` in the `libs` folder
-  2. Put `androidannotations-X.X.X.jar` in another folder, for instance `ext-libs`. `androidannotations-X.X.X.jar` **must not go in the `libs` folder**.
+  2. Put `androidannotations-X.X.X.jar` in a different folder, such as `compile-libs`. `androidannotations-X.X.X.jar` **must not go in the `libs` folder**.
   3. Right-click on your project, choose "Properties"
   4. Go to `Java Compiler` and make sure that `Compiler compliance level` is set to *1.6*, otherwise the processor won't be activated
   5. Go to `Java Compiler > Annotation Processing` and choose `Enable annotation processing`
