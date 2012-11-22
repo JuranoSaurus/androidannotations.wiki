@@ -72,6 +72,7 @@ ant clean release
 
 ## Next step
 * Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
+* [[Start using|FirstActivity]] AndroidAnnotations
 
 ## Potential issues
 
