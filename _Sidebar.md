@@ -2,7 +2,7 @@
 
 ### Using AndroidAnnotations
 
-* [[Get started!|GettingStarted]]
+* [[Get started!|Configuration]]
 * [[Download|Download]]
 * [[Cookbook]], full of recipes
 * List of all [[available annotations|AvailableAnnotations]]
