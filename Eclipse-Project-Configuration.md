@@ -2,7 +2,6 @@
 
 > * Please read the [[Configuration]] page first
 > * Make sure executing ```java -version``` in a prompt shows at least **version 1.6.X**.
-> * Please use at least Eclipse **3.5** (Galileo). Annotation processing is not well implemented on Eclipse **3.4.X**.
 
 ## Configuring Eclipse
 
