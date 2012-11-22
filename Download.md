@@ -2,6 +2,6 @@
 
 > Before downloading AndroidAnnotations, please read the [[Configuration]] page.
 
-#### Next steps
+## Next steps
 * If you use Ant, update your [[Ant configuration|Building-Project-Ant]]
 * Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
