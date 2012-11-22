@@ -15,7 +15,7 @@ You can configure Eclipse in three different ways:
 * Manual configuration pointing to your local Maven Repo
 * Manual configuration pointing to a downloaded Jar with dependencies
 
-## Option 1: Using the m2e-apt eclipse plugin
+### Option 1: Using the m2e-apt eclipse plugin
 
 The [m2e-apt](https://github.com/jbosstools/m2e-apt/) handles Eclipse configuration for you. We know it works fine with Eclipse Juno, however you may run into troubles with previous Eclipse versions.
 
