@@ -1,7 +1,9 @@
-### [Download AndroidAnnotations 2.7](http://search.maven.org/remotecontent?filepath=com/googlecode/androidannotations/androidannotations-bundle/2.7/androidannotations-bundle-2.7.zip) or [configure Maven](Building-Project-Maven-Eclipse) to use it.
+### [Download AndroidAnnotations 2.7](http://search.maven.org/remotecontent?filepath=com/googlecode/androidannotations/androidannotations-bundle/2.7/androidannotations-bundle-2.7.zip)
 
-> If you are upgrading, please read the [release notes](ReleaseNotes).
+> Before downloading AndroidAnnotations, please read the [[Configuration]] page.
 
-Next step: [configure](Eclipse-Project-Configuration) your Android project.
+Next steps:
+* If you use Ant, update your [[Ant configuration|Building-Project-Ant]]
+* Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
 
 [![Supported by eBusiness Information](img/supportedbylogo.png)](http://www.ebusinessinformation.fr)
