@@ -1,5 +1,4 @@
-What you should know before starting
--------------------------------------
+## What you should know before starting
 
 AndroidAnnotations works by generating code at __compile time__. 
 
@@ -10,8 +9,7 @@ AndroidAnnotations provides two **jar**s:
   * It makes your **APK** size bigger than needed.
 * _androidannotations-X.Y-api.jar_ only contains the code you need at runtime.
 
-Prerequisites
-------------
+## Prerequisites
 
 * This tutorial is based on the SDK v19. If you use another version, you may need to adapt this tutorial.
 
@@ -20,8 +18,7 @@ Prerequisites
 android update project --path "$PROJECT_ROOT$"
 ```
 
-How to
-------
+## How to
 
 * Create a new folder at the root of your project (`compile-libs` would be a good candidate) and put `androidannotations-X.Y.jar` in this folder.
 
@@ -73,11 +70,10 @@ How to
 ant clean release
 ```
 
-### Next step
+## Next step
 * Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
 
-Potential issues
----------------
+## Potential issues
 
 * If you put the two AndroidAnnotations jars in the __$PROJECT_ROOT$/libs__ you will encounter the following error: 
 
