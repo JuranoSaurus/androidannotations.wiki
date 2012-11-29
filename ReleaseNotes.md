@@ -20,6 +20,7 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 ### Contributors
 
 * Mathieu Boniface: [@matboniface](https://github.com/excilys/androidannotations/commits?author=matboniface)
+* Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
 
 <h2>Latest stable release: 2.7 <a href="#wiki-2.7" name="2.7">#</a></h2>
 
