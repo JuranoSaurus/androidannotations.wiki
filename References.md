@@ -1,5 +1,11 @@
 ## Conferences
 
+* **Pierre-Yves Ricau** and **Damien Villeneuve** presented AndroidAnnotations at [Lyon JUG](http://www.lyonjug.org/evenements/android).
+![Lyon JUG](https://f.cloud.github.com/assets/217720/35382/22a43072-51e3-11e2-9307-2b27873d13dd.jpeg)
+> Photo by **Alexis THOMAS**
+
+* **Pierre-Yves Ricau** and **Alexandre Thomas** presented AndroidAnnotations at [Devoxx 2012](http://devoxx.com/display/DV12/Android+DDD+%28Diet+Driven+Development%29%21) (video available on [Parleys.com](http://www.parleys.com/#st=5&id=3550)).
+
 * **Pierre-Yves Ricau** and **Alexandre Thomas** presented AndroidAnnotations [at Devoxx France 2012](http://www.devoxx.fr/pages/viewpage.action?pageId=6128097).
 
 ![Devoxx France](img/devoxx_france.jpg "Devoxx France") 
