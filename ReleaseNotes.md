@@ -22,6 +22,19 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 * Mathieu Boniface: [@matboniface](https://github.com/excilys/androidannotations/commits?author=matboniface)
 * Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
 
+<h2>2.7.1 <a href="#wiki-2.7.1" name="2.7.1">#</a></h2>
+
+Released on January 22, 2013
+
+### Bugfixes
+
+* ListFragment can't use @ItemClick (#432)
+
+See the [closed issue](https://github.com/excilys/androidannotations/issues?milestone=8&state=closed) for the **2.7.1 Release** for details.
+
+### Contributor
+* Mathieu Boniface: [@mathieuboniface](https://github.com/excilys/androidannotations/commits?author=mathieuboniface)
+
 <h2>Latest stable release: 2.7 <a href="#wiki-2.7" name="2.7">#</a></h2>
 
 Released on November 4, 2012
