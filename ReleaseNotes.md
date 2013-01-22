@@ -28,7 +28,8 @@ Released on January 22, 2013
 
 ### Bugfixes
 
-* ListFragment can't use @ItemClick (#432)
+* ListFragment can't use @ItemClick
+* `@OnActivityResult` in fragment.
 
 See the [closed issue](https://github.com/excilys/androidannotations/issues?milestone=8&state=closed) for the **2.7.1 Release** for details.
 
