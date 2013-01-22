@@ -24,8 +24,6 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 
 <h2>2.7.1 <a href="#wiki-2.7.1" name="2.7.1">#</a></h2>
 
-Released on January 22, 2013
-
 ### Bugfixes
 
 * ListFragment can't use @ItemClick
