@@ -34,6 +34,7 @@ See the [closed issue](https://github.com/excilys/androidannotations/issues?mile
 
 ### Contributor
 * Mathieu Boniface: [@mathieuboniface](https://github.com/excilys/androidannotations/commits?author=mathieuboniface)
+* Colin Edwards [@DDRBoxman](https://github.com/excilys/androidannotations/commits?author=DDRBoxman)
 
 <h2>Latest stable release: 2.7 <a href="#wiki-2.7" name="2.7">#</a></h2>
 
