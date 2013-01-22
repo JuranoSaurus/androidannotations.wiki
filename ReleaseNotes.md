@@ -28,6 +28,7 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 
 * ListFragment can't use @ItemClick
 * `@OnActivityResult` in fragment.
+* `@OnActivityResult(REQUEST_CODE)` creates fall-through switch-case-statements
 
 See the [closed issue](https://github.com/excilys/androidannotations/issues?milestone=8&state=closed) for the **2.7.1 Release** for details.
 
