@@ -32,7 +32,7 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 
 See the [closed issue](https://github.com/excilys/androidannotations/issues?milestone=8&state=closed) for the **2.7.1 Release** for details.
 
-### Contributor
+### Contributors
 * Mathieu Boniface: [@mathieuboniface](https://github.com/excilys/androidannotations/commits?author=mathieuboniface)
 * Colin Edwards [@DDRBoxman](https://github.com/excilys/androidannotations/commits?author=DDRBoxman)
 
