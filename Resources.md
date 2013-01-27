@@ -58,15 +58,68 @@ public class MyActivity extends Activity {
 }
 ```
 
+## @DimensionRes
+
+The `@DimensionRes` annotation can be used to retrieve dimension resources.
+
+Usage example:
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @DimensionRes(R.dimen.fontsize)
+  float fontSizeDimension;
+
+  @DimensionRes
+  float fontsize;
+
+}
+```
+
+## @DimensionPixelOffsetRes
+
+The `@DimensionPixelOffsetRes` annotation can be used to dimension string resources.
+Retrieves the dimension to its final value as an integer pixel offset. This is the same as @DimensionRes, except the raw floating point value is truncated to an integer (pixel) value.
+
+Usage example:
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @DimensionPixelOffsetRes(R.string.fontsize)
+  int fontSizeDimension;
+
+  @DimensionPixelOffsetRes
+  int fontsize;
+
+}
+```
+
+## @DimensionPixelSizeRes
+
+The `@DimensionPixelSizeRes` annotation can be used to retrieve dimension resources.
+Retrieves the dimension to its final value as an integer pixel size. This is the same as @DimensionRes, except the raw floating point value is converted to an integer (pixel) value for use as a size. A size conversion involves rounding the base value, and ensuring that a non-zero base value is at least one pixel in size
+
+Usage example:
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @DimensionPixelSizeRes(R.string.fontsize)
+  int fontSizeDimension;
+
+  @DimensionPixelSizeRes
+  int fontsize;
+
+}
+```
+
 ## Other @XXXRes
 
 Here is the list of other supported resource annotations:
 
 * `@BooleanRes`
 * `@ColorStateListRes`
-* `@DimensionRes`
-* `@DimensionPixelOffsetRes`
-* `@DimensionPixelSizeRes`
 * `@DrawableRes`
 * `@IntArrayRes`
 * `@IntegerRes`
