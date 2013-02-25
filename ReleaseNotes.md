@@ -22,7 +22,7 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 * Mathieu Boniface: [@matboniface](https://github.com/excilys/androidannotations/commits?author=matboniface)
 * Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
 
-<h2>2.7.1 <a href="#wiki-2.7.1" name="2.7.1">#</a></h2>
+<h2>Upcoming release 2.7.1 <a href="#wiki-2.7.1" name="2.7.1">#</a></h2>
 
 ### Bugfixes
 
