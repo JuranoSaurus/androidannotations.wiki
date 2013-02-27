@@ -70,6 +70,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * How to handle [SQLite Transactions](SQLiteTransactions)
 * How to handle [Android backward compatibility](Android-Backward-Compatibility)
 * How to handle [Activity results](OnActivityResult)
+* How to make [HierarchyViewer](HierarchyViewerSupport) work on any device
 
 ## Build and IDE Recipes
 
