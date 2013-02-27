@@ -12,6 +12,7 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 ### Main changes
 
 * [#382](https://github.com/excilys/androidannotations/pull/382) `@OnActivityResult` can be used within fragments
+* [#489](https://github.com/excilys/androidannotations/pull/489) Make [HierarchyViewer](http://developer.android.com/tools/debugging/debugging-ui.html#HierarchyViewer) works on any device with `@HierarchyViewerSupport`
 
 See the list of [open issues](https://github.com/excilys/androidannotations/issues?milestone=7) for the **3.0** milestone.
 
@@ -19,6 +20,7 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 
 ### Contributors
 
+* Thomas Fondrillon: [@ThomasFondrillon](https://github.com/excilys/androidannotations/commits?author=ThomasFondrillon)
 * Mathieu Boniface: [@matboniface](https://github.com/excilys/androidannotations/commits?author=matboniface)
 * Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
 
