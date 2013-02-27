@@ -32,7 +32,7 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 * [#381](https://github.com/excilys/androidannotations/issues/381) `@OnActivityResult` in fragment.
 * [#427](https://github.com/excilys/androidannotations/issues/427) `@OnActivityResult(REQUEST_CODE)` creates fall-through switch-case-statements
 
-See the [closed issue](https://github.com/excilys/androidannotations/issues?milestone=8&state=closed) for the **2.7.1 Release** for details.
+You can browse the [closed issues](https://github.com/excilys/androidannotations/issues?milestone=8&state=closed) for the **2.7.1** release to see all the changes.
 
 ### Contributors
 * Mathieu Boniface: [@mathieuboniface](https://github.com/excilys/androidannotations/commits?author=mathieuboniface)
