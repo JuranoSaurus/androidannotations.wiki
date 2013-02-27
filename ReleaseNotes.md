@@ -26,11 +26,11 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 
 <h2>Upcoming release 2.7.1 <a href="#wiki-2.7.1" name="2.7.1">#</a></h2>
 
-### Bugfixes
+### Bug fixes
 
-* `ListFragment` can't use `@ItemClick`
-* `@OnActivityResult` in fragment.
-* `@OnActivityResult(REQUEST_CODE)` creates fall-through switch-case-statements
+* [#432](https://github.com/excilys/androidannotations/issues/432) `ListFragment` can't use `@ItemClick`
+* [#381](https://github.com/excilys/androidannotations/issues/381) `@OnActivityResult` in fragment.
+* [#427](https://github.com/excilys/androidannotations/issues/427) `@OnActivityResult(REQUEST_CODE)` creates fall-through switch-case-statements
 
 See the [closed issue](https://github.com/excilys/androidannotations/issues?milestone=8&state=closed) for the **2.7.1 Release** for details.
 
