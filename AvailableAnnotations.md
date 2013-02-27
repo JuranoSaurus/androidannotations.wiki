@@ -63,6 +63,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@Trace|Trace-Method-Execution]]
 * [[@Transactional|SQLiteTransactions]]
 * [[@OnActivityResult|OnActivityResult]]
+* [[@HierarchyViewerSupport|HierarchyViewerSupport]]
 
 ## Resource injection
 
