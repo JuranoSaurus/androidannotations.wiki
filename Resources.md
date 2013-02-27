@@ -78,7 +78,7 @@ public class MyActivity extends Activity {
 
 ## @DimensionPixelOffsetRes
 
-The `@DimensionPixelOffsetRes` annotation can be used to dimension string resources.
+The `@DimensionPixelOffsetRes` annotation can be used to retrieve dimension resources.
 Retrieves the dimension to its final value as an integer pixel offset. This is the same as @DimensionRes, except the raw floating point value is truncated to an integer (pixel) value.
 
 Usage example:
