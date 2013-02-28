@@ -63,4 +63,4 @@ public class MyBean {
 }
 ```
 
-> Since AndroidAnnotations **3.0**, you can inject the application class only if it is annotated with `@EApplication`.
+> Since AndroidAnnotations **3.0**, the application class **must** be annotated with `@EApplication`.
