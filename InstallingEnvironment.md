@@ -36,8 +36,9 @@ git clone git@github.com:YOUR_USERNAME/androidannotations.git
 ## Running the dev Eclipse instance
 
   * Go to **Run > Run Configurations...** and double click on **Eclipse Application**. Go to the **Arguments** tab and add `-XX:MaxPermSize=256m` in **VM arguments**. Then click Run.
->Note : I encountered a problem with running Eclipse on a 32bits JVM [with a 64bits Mac](http://ysasaki600.wordpress.com/2009/09/19/week2-tutorial-for-eclipse-wtp/), which was simply solved by adding **-D32** to the VM arguments of the run configuration.
+>Note: I encountered a problem with running Eclipse on a 32bits JVM [with a 64bits Mac](http://ysasaki600.wordpress.com/2009/09/19/week2-tutorial-for-eclipse-wtp/), which was simply solved by adding **-D32** to the VM arguments of the run configuration.
   * This new eclipse is launched on a new workspace.
+>Note: you can use get a free jrebel license (free for OSS projects) and use it for automatic class reloading. You just need to add `${jrebel_args}` to the VM arguments, and enable jrebel.
 
 > You may also start this new Eclipse instance in Debug, put breakpoints in AndroidAnnotations code and benefit from hot code swapping.
 
