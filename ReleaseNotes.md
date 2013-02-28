@@ -13,7 +13,7 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 * [#382](https://github.com/excilys/androidannotations/pull/382) `@OnActivityResult` can be used within fragments
 * [#489](https://github.com/excilys/androidannotations/pull/489) Make [HierarchyViewer](http://developer.android.com/tools/debugging/debugging-ui.html#HierarchyViewer) work on any device with `@HierarchyViewerSupport`
-* [#429](https://github.com/excilys/androidannotations/pull/429) Integration with HoloEverywhere (**DOC NEEDED**)
+* [#429](https://github.com/excilys/androidannotations/pull/429) Integration with HoloEverywhere ( **DOC NEEDED** )
 
 See the list of [open issues](https://github.com/excilys/androidannotations/issues?milestone=7) for the **3.0** milestone.
 
