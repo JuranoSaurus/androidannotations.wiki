@@ -22,9 +22,17 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 
 ### Contributors
 
-* Thomas Fondrillon: [@ThomasFondrillon](https://github.com/excilys/androidannotations/commits?author=ThomasFondrillon)
 * Mathieu Boniface: [@matboniface](https://github.com/excilys/androidannotations/commits?author=matboniface)
 * Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
+* Damien Villeneuve [@DayS](https://github.com/excilys/androidannotations/commits?author=DayS)
+* Illia Bershadskyi: [@Bersh](https://github.com/excilys/androidannotations/commits?author=Bersh)
+* Thomas Fondrillon: [@ThomasFondrillon](https://github.com/excilys/androidannotations/commits?author=ThomasFondrillon)
+* Colin Edwards: [@DDRBoxman](https://github.com/excilys/androidannotations/commits?author=DDRBoxman)
+* Rostislav Chekan: [@naixx](https://github.com/excilys/androidannotations/commits?author=naixx)
+* Yoann Delouis: [@yDelouis](https://github.com/excilys/androidannotations/commits?author=yDelouis)
+* Michael Greifeneder: [@mikegr](https://github.com/excilys/androidannotations/commits?author=mikegr)
+1 Kolja Markwardt [@KoljaTM](https://github.com/excilys/androidannotations/commits?author=KoljaTM)
+* Alexis THOMAS: [@ath0mas](https://github.com/excilys/androidannotations/commits?author=ath0mas)
 
 <h2>Upcoming release 2.7.1 <a href="#wiki-2.7.1" name="2.7.1">#</a></h2>
 
