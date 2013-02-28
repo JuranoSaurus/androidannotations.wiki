@@ -15,15 +15,7 @@ You should provide contributions by pushing changes on your fork of androidannot
 ## Checklist for contributed code
 
   * All files should have an [Apache 2 License](http://www.apache.org/licenses/LICENSE-2.0) header. To do so, simply run this command in the **AndroidAnnotations** parent project: `mvn license:format`
-  * You may add an @author comment to any class you have contributed to, as well as the usual Javadoc comments of course.
-```java
-/**
- * This class handles the blah blah blah
- * @author Pierre-Yves Ricau
- */
-public class MyClass {
-[...]
-```
+  * **Do not put any `@author` comment**. Git keeps track of all your changes and `@author` does more harm then good.
 
 ## Merging a pull request (Not up-to-date with move to Github)
 
