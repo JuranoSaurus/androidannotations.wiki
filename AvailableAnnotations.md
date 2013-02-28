@@ -57,6 +57,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@Fullscreen|NoTitleAndFullscreen]]
 * [[@InstanceState|Save-instance-state]]
 * [[@NoTitle|NoTitleAndFullscreen]]
+* [[@CustomTitle|CustomTitle]]
 * [[@OptionsMenu|Handling Options Menu]]
 * [[@OrmLiteDao|OrmLite]]
 * [[@RoboGuice|RoboGuiceIntegration]]
