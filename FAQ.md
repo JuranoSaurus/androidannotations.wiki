@@ -22,7 +22,7 @@
 
   * [Can I use AndroidAnnotations in a Scala Android Project?](#wiki-androidannotations-and-scala)
   
-  * [I added AspectJ to my project and AA doesn't works anymore](#wiki-aspectj)
+  * [I added AspectJ to my project and AA doesn't work anymore](#wiki-aspectj)
 
 ## General Answers
 
@@ -134,7 +134,7 @@ You can fix it by :
 
 ↑[Back to top](#wiki-general-questions)
 
-### <a href="#wiki-aspectj" name="aspectj">Q</a> I added AspectJ to my project and AA doesn't works anymore
+### <a href="#wiki-aspectj" name="aspectj">Q</a> I added AspectJ to my project and AA doesn't work anymore
 
 In Eclipse if you add AspectJ to your Android project, it may change a builder in the project configuration.
 
