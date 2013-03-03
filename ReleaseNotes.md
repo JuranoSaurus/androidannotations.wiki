@@ -35,7 +35,7 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 * Kolja Markwardt [@KoljaTM](https://github.com/excilys/androidannotations/commits?author=KoljaTM)
 * Alexis THOMAS: [@ath0mas](https://github.com/excilys/androidannotations/commits?author=ath0mas)
 
-<h2>Upcoming release 2.7.1 <a href="#wiki-2.7.1" name="2.7.1">#</a></h2>
+<h2>Latest stable release : 2.7.1 <a href="#wiki-2.7.1" name="2.7.1">#</a></h2>
 
 ### Bug fixes
 
@@ -49,7 +49,7 @@ You can browse the [closed issues](https://github.com/excilys/androidannotations
 * Mathieu Boniface: [@mathieuboniface](https://github.com/excilys/androidannotations/commits?author=mathieuboniface)
 * Colin Edwards: [@DDRBoxman](https://github.com/excilys/androidannotations/commits?author=DDRBoxman)
 
-<h2>Latest stable release: 2.7 <a href="#wiki-2.7" name="2.7">#</a></h2>
+<h2>2.7 <a href="#wiki-2.7" name="2.7">#</a></h2>
 
 Released on November 4, 2012
 
