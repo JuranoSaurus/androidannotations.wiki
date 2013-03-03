@@ -141,4 +141,4 @@ In Eclipse if you add AspectJ to your Android project, it may change a builder i
 As explained in issue [#507](https://github.com/excilys/androidannotations/issues/507), please check your `.project` file in the project's root folder and check the list of builders.
 Replace the build command `org.eclipse.ajdt.core.ajbuilder` to `org.eclipse.jdt.core.javabuilder` and remove the nature `org.eclipse.ajdt.ui.ajnature`. Refresh your project and it should work.
 
-↑[Back to top](#wiki-general-questions)
+↑[Back to top](#wiki-tech-questions)
