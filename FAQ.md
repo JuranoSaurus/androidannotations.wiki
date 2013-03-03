@@ -12,7 +12,7 @@
 
 **AndroidAnnotations** not working? See the [Troubleshooting](Troubleshooting) guide.
 
-  *  ["The import XX_ cannot be resolved" after a "Project > Clean" in Eclipse](#wiki-import)
+  * ["The import XX_ cannot be resolved" after a "Project > Clean" in Eclipse](#wiki-import)
 
   * [Warning / error related to AndroidManifest.xml, won't disappear?](#wiki-androidmanifest-persistent-error)
 
@@ -21,6 +21,8 @@
   * [Nothing gets generated](#wiki-nothing-generated)
 
   * [Can I use AndroidAnnotations in a Scala Android Project?](#wiki-androidannotations-and-scala)
+  
+  * [I added AspectJ to my project and AA doesn't works anymore](#wiki-aspectj)
 
 ## General Answers
 
@@ -129,5 +131,14 @@ You can fix it by :
 * Importing the whole package: `import com.company.*;`
 * Using a fully qualified name : `@SharedPref com.company.MyPref_ myPref;`
 * Having `MyBean` and `MyPref_` in the same package.
+
+↑[Back to top](#wiki-general-questions)
+
+### <a href="#wiki-aspectj" name="aspectj">Q</a> I added AspectJ to my project and AA doesn't works anymore
+
+In Eclipse if you add AspectJ to your Android project, it may change a builder in the project configuration.
+
+As explained in issue [#507](https://github.com/excilys/androidannotations/issues/507), please check your `.project` file in the project's root folder and check the list of builders.
+Replace the build command `org.eclipse.ajdt.core.ajbuilder` to `org.eclipse.jdt.core.javabuilder` and remove the nature `org.eclipse.ajdt.ui.ajnature`. Refresh your project and it should work.
 
 ↑[Back to top](#wiki-general-questions)
