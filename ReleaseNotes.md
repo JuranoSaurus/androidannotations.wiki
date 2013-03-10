@@ -10,14 +10,13 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 * [#410](https://github.com/excilys/androidannotations/pull/410) The API helpers are generated at compile time if needed instead of being part of the API jar.
 
 ### Main changes
-* [#522](https://github.com/excilys/androidannotations/issues/522) The support for GreenDroid is deprecated and will be dropped on the next release.
 * [#272](https://github.com/excilys/androidannotations/issues/272) Otto integration
 * [#382](https://github.com/excilys/androidannotations/pull/382) `@OnActivityResult` can be used within fragments
 * [#489](https://github.com/excilys/androidannotations/pull/489) Make [HierarchyViewer](http://developer.android.com/tools/debugging/debugging-ui.html#HierarchyViewer) work on any device with [[@HierarchyViewerSupport|HierarchyViewerSupport]]
 * [#429](https://github.com/excilys/androidannotations/pull/429) Integration with HoloEverywhere ( **DOC NEEDED** )
 * [#376](https://github.com/excilys/androidannotations/pull/376) [[@CustomTitle|CustomTitle]]
 * [#515](https://github.com/excilys/androidannotations/pull/376) [[@App|Enhancing-the-Application-class]] never injects null\
-* [#522](https://github.com/excilys/androidannotations/issues/522) [GreenDroid](https://github.com/cyrilmottier/GreenDroid) support is deprecated
+* [#522](https://github.com/excilys/androidannotations/issues/522) [GreenDroid](https://github.com/cyrilmottier/GreenDroid) support is deprecated and will be dropped on the next release.
 
 See the list of [open issues](https://github.com/excilys/androidannotations/issues?milestone=7) for the **3.0** milestone.
 
