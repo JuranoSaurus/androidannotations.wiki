@@ -286,15 +286,11 @@ Spring Rest Template throws runtime exceptions when there's an error. Checked ex
 
 If you want to handle HTTP errors (to show error dialogs or to retry, for example), you can catch the `RestClientException`. (See [documentation](http://static.springsource.org/spring/docs/3.0.x/api/org/springframework/web/client/RestClientException.html))
 
-If you want to handle Json conversion errors, you can catch the ̀`HttpMessageNotReadableException`
-
 ```java
 try {
   myRestClient.getEvents("fr", 2011);
 } catch (RestClientException e) {
   // handle error for Rest client exceptions
-} catch (HttpMessageNotReadableException ee) {
-  // handle Json conversion
 }
 ```
 
