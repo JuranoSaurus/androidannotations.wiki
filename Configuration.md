@@ -2,6 +2,10 @@ Depending on your IDE and build tool, the configuration instructions may change.
 
 > If you are upgrading, please read the [release notes](ReleaseNotes).
 
+## AndroidKickstartR
+
+* Quickly generate a project that works out of the box with [AndroidKickstartR](https://github.com/excilys/androidannotations/wiki/Configuration) and import it in your IDE.
+
 ## No build tool
 
 * [[Download]] AndroidAnnotations
