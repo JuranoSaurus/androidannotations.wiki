@@ -48,6 +48,27 @@ public interface MyRestClient {
 ```
 > This can be useful if you need to create builds for different environments.
 
+It may be useful to add an [interceptor](http://static.springsource.org/spring-android/docs/1.0.x/api/org/springframework/http/client/ClientHttpRequestInterceptor.html) in your Rest client. You can do that with the `interceptors` field in `@Rest` annotation
+
+```java
+@Rest(converters = { MappingJacksonHttpMessageConverter.class }, interceptors = { HttpBasicAuthenticatorInterceptor.class })
+public interface MyRestClient {
+    @Get("/events")
+    EventList getEvents();
+}
+
+public class HttpBasicAuthenticatorInterceptor implements ClientHttpRequestInterceptor {
+    @Override
+    public ClientHttpResponse intercept(HttpRequest request, byte[] data, ClientHttpRequestExecution execution) throws IOException {
+        // do something
+    }
+}
+```
+
+> Planned for AndroidAnnotations **3.0**
+
+> You can use this to log your request or handle custom authentication
+
 ## Placeholders
 You can add URL parameters (except for the ROOT_URL in `@Rest`).
 You need to write the parameter names in brackets and you **must** define them all as parameters of your method.
