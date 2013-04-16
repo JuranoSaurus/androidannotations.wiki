@@ -4,8 +4,7 @@
 
 The `@FragmentArg` annotation indicates that a fragment _field_ should be injected with the corresponding [Fragment Argument](http://developer.android.com/reference/android/app/Fragment.html).
 
-If you do not provide any value for the `@FragmentArg` annotation, the name of the field will be used.
-
+The setter method in the generated builder will always have the same name as the argument. By default, the key used to bind the value is the field name, but you can change it by providing a value to the `@FragmentArg` annotation.
 
 Usage example:
 ```java
@@ -28,7 +27,7 @@ The fragment builder will hold dedicated methods for these arguments:
 
 ```java
 MyFragment myFragment = MyFragment_.builder()
-  .myStringArgument("Hello")
+  .myMessage("Hello")
   .anotherStringArgument("World")
   .build();
 ```
