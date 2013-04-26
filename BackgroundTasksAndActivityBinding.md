@@ -38,7 +38,7 @@ public class MyActivity extends Activity {
 Then the task itself:
 ```java
 @EBean
-public void MyBackgroundTask {
+public class MyBackgroundTask {
 
   @RootContext
   MyActivity activity;
