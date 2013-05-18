@@ -27,7 +27,7 @@ public interface MyRestClient {
 but you can omit the ROOT_URL and define a complete URL on each method.
 
 ```java
-@Rest
+@Rest(converters = { MappingJacksonHttpMessageConverter.class })
 public interface MyRestClient {
     @Get("http://company.com/ajax/services/events")
     EventList getEvents();
