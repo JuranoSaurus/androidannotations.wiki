@@ -41,3 +41,11 @@ public class MyService extends IntentService {
   }
 }
 ```
+
+You can start an enhances activity via the inner Builder :
+```java
+MyService.intent(getApplication()).start();
+```
+
+> Since AndroidAnnotations **3.0**
+When the 3.0 will be released you'll be able to stop a service with the Builder. This page will be updated at this moment
