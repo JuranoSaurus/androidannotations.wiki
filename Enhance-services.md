@@ -22,7 +22,7 @@ public class MyService extends IntentService {
   MyEnhancedDatastore datastore;
 
   @RestService
-  MyService myService;
+  MyRestClient myRestClient;
 
   public MyService() {
       super(MyService.class.getSimpleName());
