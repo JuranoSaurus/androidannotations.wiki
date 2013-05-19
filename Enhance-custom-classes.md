@@ -169,6 +169,8 @@ public class MyClass {
 }
 ```
 
+**Note :** If the parent and child classes have `@AfterViews` annotated methods with the same name, the generated code will be buggy. See [issue #591](https://github.com/excilys/androidannotations/issues/591) for more details.
+
 ## Scopes
 
 >Since AndroidAnnotations **2.5**
