@@ -34,6 +34,8 @@ android update project --path "$PROJECT_ROOT$"
     <property name="java.compilerargs" value="-s &apos;${generated.absolute.dir}&apos;" />
 ```
 
+**Note:** In some case you may have to replace `.apt_generated` by `gen` to make the whole thing works.
+
 * Override the `-pre-compile` target in `custom_rules.xml`
 
 ```xml
