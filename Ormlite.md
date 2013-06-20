@@ -22,3 +22,8 @@ public class MyActivity extends Activity {
 
 }
 ```
+
+> Since AndroidAnnotations **3.0**
+
+Before 3.0, only subclasses of `Dao` could be annotated with `@OrmLiteDao`.
+Now we also handle subclasses of [RuntimeExceptionDao](http://ormlite.com/javadoc/ormlite-core/doc-files/ormlite_4.html#RuntimeExceptionDao)
