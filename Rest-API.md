@@ -65,9 +65,9 @@ public class HttpBasicAuthenticatorInterceptor implements ClientHttpRequestInter
 }
 ```
 
-> Planned for AndroidAnnotations **3.0**
+> Since AndroidAnnotations **3.0**
 
-> You can use this to log your request or handle custom authentication
+You can use this to log your request or handle custom authentication
 
 ## Placeholders
 You can add URL parameters (except for the ROOT_URL in `@Rest`).
