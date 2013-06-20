@@ -4,9 +4,12 @@ You can easily add options menu support in your activities, with the `@OptionsMe
 
 * `@OptionsMenu` lets you specify the menu resource to use
 * `@OptionsItem` marks methods that receives menu selection events
-* `@OptionMenuItem` inject a MenuItem in an attribute.
 
 Both annotations can be used independently.
+
+> Since AndroidAnnotations **3.0**
+
+* `@OptionMenuItem` inject a MenuItem in an attribute.
 
 Here is a simple example on how to use them:
 
