@@ -1,6 +1,6 @@
 If you're willing to help, but need ideas, here are some suggestions:
 
-  * Pick up an [issue](http://code.google.com/p/androidannotations/issues/list), and give your opinion or [contribute code](HowToContributeCode).
+  * Pick up an [issue](https://github.com/excilys/androidannotations/issues), and give your opinion or [contribute code](HowToContributeCode).
 
   * Functional automated testing is done with the great [Robolectric](http://pivotal.github.com/robolectric/) framework. If you feel like rising up the test coverage, please go ahead ;-) .
 
