@@ -31,7 +31,7 @@ If you want to cancel a background task, you can use the `id` field. Every task 
 void myMethod() {
     someCancellableBackground("hello", 42);
     [...]
-    BackgroundExecutor.cancelAll("cancellable_task");
+    BackgroundExecutor.cancelAll("cancellable_task", true);
 }
 
 @Background(id="cancellable_task")
