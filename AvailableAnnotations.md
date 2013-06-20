@@ -33,21 +33,21 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 
 ## Event binding
 
-* [[@TextChange|TextChangeEvents]]
-* [[@AfterTextChange|TextChangeEvents]]
-* [[@BeforeTextChange|TextChangeEvents]]
-* [[@FocusChange|ViewChangeEvents]]
-* [[@CheckedChange|ViewChangeEvents]]
-* [[@Touch|ClickEvents]]
-* [[@Click|ClickEvents]]
-* [[@LongClick|ClickEvents]]
+* [[@TextChange|TextChangeEvents#textchange]]
+* [[@AfterTextChange|TextChangeEvents#beforetextchange]]
+* [[@BeforeTextChange|TextChangeEvents#aftertextchange]]
+* [[@FocusChange|ViewChangeEvents#focuschange]]
+* [[@CheckedChange|ViewChangeEvents#checkedchange]]
+* [[@Touch|ClickEvents#other-events]]
+* [[@Click|ClickEvents#click]]
+* [[@LongClick|ClickEvents#other-events]]
 * [[@ItemClick|AdapterViewEvents]]
 * [[@ItemLongClick|AdapterViewEvents]]
 * [[@ItemSelect|AdapterViewEvents]]
 * [[@OptionsItem|Handling Options Menu]]
-* [[@SeekBarProgressChange|SeekBarEvents]]
-* [[@SeekBarTouchStart|SeekBarEvents]]
-* [[@SeekBarTouchStop|SeekBarEvents]]
+* [[@SeekBarProgressChange|SeekBarEvents#seekbarprogresschange]]
+* [[@SeekBarTouchStart|SeekBarEvents#seekbartouchstart-and-seekbartouchstop]]
+* [[@SeekBarTouchStop|SeekBarEvents#seekbartouchstart-and-seekbartouchstop]]
 
 ## Threading
 
@@ -107,6 +107,6 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@DefaultInt|SharedPreferencesHelpers]]
 * [[@DefaultLong|SharedPreferencesHelpers]]
 * [[@DefaultString|SharedPreferencesHelpers]]
-* [[@DefaultRes|SharedPreferencesHelpers]]
+* [[@DefaultRes|SharedPreferencesHelpers#default-resource-value]]
 * [[@Pref|SharedPreferencesHelpers]]
 * [[@SharedPref|SharedPreferencesHelpers]]
