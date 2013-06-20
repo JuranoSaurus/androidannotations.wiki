@@ -107,5 +107,6 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@DefaultInt|SharedPreferencesHelpers]]
 * [[@DefaultLong|SharedPreferencesHelpers]]
 * [[@DefaultString|SharedPreferencesHelpers]]
+* [[@DefaultRes|SharedPreferencesHelpers]]
 * [[@Pref|SharedPreferencesHelpers]]
 * [[@SharedPref|SharedPreferencesHelpers]]
