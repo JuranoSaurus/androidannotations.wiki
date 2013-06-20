@@ -36,6 +36,8 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@TextChange|TextChangeEvents]]
 * [[@AfterTextChange|TextChangeEvents]]
 * [[@BeforeTextChange|TextChangeEvents]]
+* [[@FocusChange|ViewChangeEvents]]
+* [[@CheckedChange|ViewChangeEvents]]
 * [[@Touch|ClickEvents]]
 * [[@Click|ClickEvents]]
 * [[@LongClick|ClickEvents]]
