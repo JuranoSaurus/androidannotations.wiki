@@ -66,6 +66,24 @@ long now = System.currentTimeMillis();
 long lastUpdated = myPrefs.lastUpdated().getOr(now);
 ```
 
+### Default resource value
+
+> Since AndroidAnnotations **3.0**
+
+It's now possible to inject a default value from Android resources with `@DefaultRes`:
+```java
+@SharedPref
+public interface MyPrefs {
+    @DefaultRes(R.string.defaultPrefName)
+    String resourceName();
+
+    @DefaultRes
+    String defaultPrefAge();
+}
+```
+
+### Scope
+
 Observe that you can name the shared preference by setting `value` to one of the following:
 
 * `ACTIVITY`, for a shared preference named `MyActivity_MyPrefs`;
