@@ -4,6 +4,7 @@ You can easily add options menu support in your activities, with the `@OptionsMe
 
 * `@OptionsMenu` lets you specify the menu resource to use
 * `@OptionsItem` marks methods that receives menu selection events
+* `@OptionMenuItem` inject a MenuItem in an attribute.
 
 Both annotations can be used independently.
 
@@ -13,6 +14,9 @@ Here is a simple example on how to use them:
 @EActivity
 @OptionsMenu(R.menu.my_menu)
 public class MyActivity extends Activity {
+
+	@OptionMenuItem
+	MenuItem menuSearch;
 
 	@OptionsItem(R.id.menuShare)
         void myMethod() {
@@ -27,6 +31,7 @@ public class MyActivity extends Activity {
 
 	@OptionsItem
 	boolean menuSearch() {
+          menuSearch.setVisible(false);
           // menuSearch was selected
           // the return type may be void or boolean (false to allow normal menu processing to proceed, true to consume it here)
           return true;
