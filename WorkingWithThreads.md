@@ -22,6 +22,53 @@ void someBackgroundWork(String aParam, long anotherParam) {
 
 > This also means that two `@Background` methods may run in parallel
 
+### Id
+
+> Since AndroidAnnotations **3.0**
+
+If you want to cancel a background task, you can use the `id` field. Every task could then be cancelled by `BackgroundExecutor.cancelAll("id");`:
+```java
+void myMethod() {
+    someCancellableBackground("hello", 42);
+    [...]
+    BackgroundExecutor.cancelAll("cancellable_task");
+}
+
+@Background(id="cancellable_task")
+void someCancellableBackground(String aParam, long anotherParam) {
+    [...]
+}
+```
+
+### Serial
+
+> Since AndroidAnnotations **3.0**
+
+By default, `@Background` method are processed in **parallel**. If you want them to be executed sequentially, you can use the `serial` field. All background tasks with the same `serial` will be executed sequentially:
+```java
+void myMethod() {
+    for (int i = 0; i < 10; i++)
+        someSequentialBackgroundMethod(i);
+}
+
+@Background(serial = "test")
+void someSequentialBackgroundMethod(int i) {
+    SystemClock.sleep(new Random().nextInt(2000)+1000);
+    Log.d("AA", "value : " + i);
+}
+```
+
+### Delay
+
+> Since AndroidAnnotations **3.0**
+
+If you need to add a delay before a background method is run, you can use the `delay` parameter:
+```java
+@Background(delay=2000)
+void doInBackgroundAfterTwoSeconds() {
+}
+```
+
 ## @UiThread
 
 The `@UiThread` annotation indicates that a **method** will run in the [ui thread](http://developer.android.com/guide/topics/fundamentals.html#threads).
