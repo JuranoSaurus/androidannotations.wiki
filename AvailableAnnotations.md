@@ -33,15 +33,15 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 
 ## Event binding
 
+* [[@TextChange|TextChangeEvents]]
 * [[@AfterTextChange|TextChangeEvents]]
 * [[@BeforeTextChange|TextChangeEvents]]
 * [[@Click|ClickEvents]]
+* [[@LongClick|ClickEvents]]
 * [[@ItemClick|AdapterViewEvents]]
 * [[@ItemLongClick|AdapterViewEvents]]
 * [[@ItemSelect|AdapterViewEvents]]
-* [[@LongClick|ClickEvents]]
 * [[@OptionsItem|Handling Options Menu]]
-* [[@TextChange|TextChangeEvents]]
 * [[@Touch|ClickEvents]]
 * [[@SeekBarProgressChange|SeekBarEvents]]
 * [[@SeekBarTouchStart|SeekBarEvents]]
