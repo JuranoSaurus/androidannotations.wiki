@@ -46,7 +46,9 @@ public interface MyRestClient {
     void setRootUrl(String rootUrl);
 }
 ```
-> This can be useful if you need to create builds for different environments.
+This can be useful if you need to create builds for different environments.
+
+> Since AndroidAnnotations **3.0**
 
 It may be useful to add an [interceptor](http://static.springsource.org/spring-android/docs/1.0.x/api/org/springframework/http/client/ClientHttpRequestInterceptor.html) in your Rest client. You can do that with the `interceptors` field in `@Rest` annotation
 
@@ -64,8 +66,6 @@ public class HttpBasicAuthenticatorInterceptor implements ClientHttpRequestInter
     }
 }
 ```
-
-> Since AndroidAnnotations **3.0**
 
 You can use this to log your request or handle custom authentication
 
