@@ -13,13 +13,13 @@ Add the following dependencies:
 	<dependency>
 		<groupId>com.googlecode.androidannotations</groupId>
 		<artifactId>androidannotations</artifactId>
-		<version>2.7</version>
+		<version>2.7.1</version>
 		<scope>provided</scope>
 	</dependency>
 	<dependency>
 		<groupId>com.googlecode.androidannotations</groupId>
 		<artifactId>androidannotations-api</artifactId>
-		<version>2.7</version>
+		<version>2.7.1</version>
 	</dependency>
 </dependencies>
 ```
