@@ -93,7 +93,7 @@ Observe that you can name the shared preference by setting `value` to one of the
 Therefore, if a single shared preference is needed for the interface defined, _in order to all activities of a given application to share the same preferences_, the following should be used:
 
 ```java
-@SharedPref(value=Scope.UNIQUE)
+@SharedPref(value=SharedPref.Scope.UNIQUE)
 public interface MyPrefs {
 ...
 ```
