@@ -63,6 +63,7 @@ public class HttpBasicAuthenticatorInterceptor implements ClientHttpRequestInter
     @Override
     public ClientHttpResponse intercept(HttpRequest request, byte[] data, ClientHttpRequestExecution execution) throws IOException {
         // do something
+        return execution.execute(request, data);
     }
 }
 ```
