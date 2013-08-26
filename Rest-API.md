@@ -110,7 +110,9 @@ or a class representing the object contained in the HTTP response. The binding f
 Event getEvent(long id);
 ```
 
-You currently can't return a parameterized class (such as `List<Event>`) but you can return an Object wrapping this parameterized class.
+### Parameterized class
+
+You currently can't return a parameterized class (such as `List<Event>`) but you can return an Object extending of this parameterized class.
 
 ```java
 @Get("/events/{year}/{location}")
@@ -120,8 +122,7 @@ EventList getEvents(String location, int year);
 With 
 
 ```java 
-public class EventList {
-    private List<Event> events;
+public class EventList extends List<Event> {
 }
 ```
 
