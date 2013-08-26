@@ -3,10 +3,10 @@
 You can bind methods to handle events on items in an AdapterView: 
 
  * [Item clicks](http://developer.android.com/reference/android/widget/AdapterView.OnItemClickListener.html) with `@ItemClick`
- * [Long item clicks](http://developer.android.com/reference/android/widget/AdapterView.OnItemLongClickListener.html) with `@LongItemClick`
+ * [Long item clicks](http://developer.android.com/reference/android/widget/AdapterView.OnItemLongClickListener.html) with `@ItemLongClick`
  * [Item selection](http://developer.android.com/reference/android/widget/AdapterView.OnItemSelectedListener.html) with `@ItemSelect`
 
-Methods annotated with `@ItemClick` or `@LongItemClick` must have one parameter. This parameter can be of any type, it's the object retrieved when calling `adapter.getItem(position)`.
+Methods annotated with `@ItemClick` or `@ItemLongClick` must have one parameter. This parameter can be of any type, it's the object retrieved when calling `adapter.getItem(position)`.
 
 Methods annotated with `@ItemSelect` may have one or two parameters. The first parameter must be a boolean, and the second is the object from the adapter, at the selected position.
 
@@ -36,7 +36,7 @@ public class MyListActivity extends Activity {
 
 > Since AndroidAnnotations **2.4**
 
-> For `@ItemClick`, `@LongItemClick` and `@ItemSelect`, if the parameter is of type `int`, then the **position** is given instead of the object coming from the adapter.
+> For `@ItemClick`, `@ItemLongClick` and `@ItemSelect`, if the parameter is of type `int`, then the **position** is given instead of the object coming from the adapter.
 
 ```java
 @EActivity(R.layout.my_list)
