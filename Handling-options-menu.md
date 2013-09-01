@@ -7,10 +7,6 @@ You can easily add options menu support in your activities, with the `@OptionsMe
 
 Both annotations can be used independently.
 
-> Since AndroidAnnotations **3.0**
-
-* `@OptionMenuItem` inject a MenuItem in an attribute.
-
 Here is a simple example on how to use them:
 
 ```java
@@ -51,6 +47,14 @@ public class MyActivity extends Activity {
 	}
 }
 ```
+
+## Injecting Menu items
+
+> Since AndroidAnnotations **3.0**
+
+`@OptionMenuItem` can be used to inject a MenuItem in an attribute.
+
+**Be careful** : Injected menu items can't be used in `@AfterInject` nor `@AfterViews` annotated methods, because of Android activity lifecycle. More information are [available here](https://github.com/excilys/androidannotations/pull/567#issuecomment-23622188).
 
 ## Multiple Options Menu
 
