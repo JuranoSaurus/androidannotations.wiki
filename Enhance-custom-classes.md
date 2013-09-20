@@ -42,8 +42,15 @@ public class MyActivity extends Activity {
 
 > You always get a **new instance** when you use `@Bean` on a field, unless that bean is a **Singleton** (see Scopes below).
 
-It is worth noting that the generated subclasses are final, which means that you can't extend classes annotated with `@EBean`. This limitation is also due to technical constraints, however we strongly favor composition over inheritance so this hasn't been a problem so far.
+It is worth noting that the generated subclasses are final, which means that you can't extend generated classes. However, you can extends original classes and generated code will be also generated for the child class. This works for every annotations.
 
+For example the following class will also have `myCass` injected :
+```java
+@EActivity
+public class MyChildActivity extends MyActivity {
+
+}
+```
 ## Injecting implementations in assignable fields
 
 >Since AndroidAnnotations **2.5**
