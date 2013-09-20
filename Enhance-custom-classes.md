@@ -44,7 +44,7 @@ public class MyActivity extends Activity {
 
 It is worth noting that the generated subclasses are final, which means that you can't extend generated classes. However, you can extends original classes and generated code will be also generated for the child class. This works for every annotations.
 
-For example the following class will also have `myCass` injected :
+For example the following class will also have `myOtherClass` injected :
 ```java
 @EActivity
 public class MyChildActivity extends MyActivity {
