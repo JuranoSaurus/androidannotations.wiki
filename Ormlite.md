@@ -2,9 +2,11 @@
 
 Thanks to [Johan Poirier](https://github.com/johanpoirier), you may inject your [OrmLite](http://ormlite.com/) DAOs with the `@OrmLiteDao` annotation.
 
+**Note : The minimum version required of ORMLite is 4.21**
+
 The `@OrmLiteDao` has two mandatory attributes :
 
-* `helper` should hold the class of your database helper (which should extend `android.database.sqlite.SQLiteOpenHelper`)
+* `helper` should hold the class of your database helper (which should extend `com.j256.ormlite.android.apptools.OrmLiteSqliteOpenHelper`)
 * `model` should point to the model class that the DAO relates to. It should match the type of the first generic parameter of your [Dao](http://ormlite.com/javadoc/ormlite-core/com/j256/ormlite/dao/Dao.html)
 
 Usage:
