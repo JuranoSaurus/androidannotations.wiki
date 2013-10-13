@@ -9,10 +9,25 @@ It is a wrapper around the great [Spring Android](http://www.springsource.org/sp
 You should also read the Spring Android [RestTemplate Module Documentation](http://static.springsource.org/spring-android/docs/1.0.x/reference/htmlsingle/#rest-template), to know more about entity serialization / deserialization and how the RestTemplate works.
 
 # Create your REST API interface
-## @Rest
-The Rest API works with an `@Rest` annotated interface. It's the entry point.
 
-You must define `converters` on this `@Rest` annotation, which corresponds to the Spring `HttpMessageConverter`s that will be provided to the `RestTemplate`.
+The Rest API works with a `@Rest` annotated interface. It's the entry point.
+
+## Converters
+
+You **MUST** define `converters` field on this `@Rest` annotation, which corresponds to the Spring `HttpMessageConverter`s that will be provided to the `RestTemplate`.
+
+```java
+@Rest(converters = { MappingJacksonHttpMessageConverter.class })
+public interface MyRestClient {
+    @Get("/events")
+    EventList getEvents();
+}
+```
+
+**Important note:** Keep in mind that `HttpMessageConverter`s are provided by _Spring Android RestTemplate_, but it DOESN'T contains the implementation of the converter.
+For example : `MappingJacksonHttpMessageConverter` is using [Jackson](http://jackson.codehaus.org/) as converter but you still have to add this library in the classpath of you project.
+
+## Root url
 
 You will usually define a ROOT_URL in a `@Rest` annotation,
  
@@ -34,23 +49,11 @@ public interface MyRestClient {
 }
 ```
 
-> Since AndroidAnnotations **2.6**
-
-If you need different ROOT_URL values, you can add a `void setRootUrl(String rootUrl)` method to the interface.
-
-```java
-@Rest(converters = { MappingJacksonHttpMessageConverter.class })
-public interface MyRestClient {
-    @Get("/events")
-    EventList getEvents();
-    void setRootUrl(String rootUrl);
-}
-```
-This can be useful if you need to create builds for different environments.
+## Interceptors
 
 > Since AndroidAnnotations **3.0**
 
-It may be useful to add an [interceptor](http://static.springsource.org/spring-android/docs/1.0.x/api/org/springframework/http/client/ClientHttpRequestInterceptor.html) in your Rest client. You can do that with the `interceptors` field in `@Rest` annotation
+It may be useful to add an [interceptor](http://static.springsource.org/spring-android/docs/1.0.x/api/org/springframework/http/client/ClientHttpRequestInterceptor.html) to your Rest client. You can do that with the `interceptors` field in `@Rest` annotation.
 
 ```java
 @Rest(converters = { MappingJacksonHttpMessageConverter.class }, interceptors = { HttpBasicAuthenticatorInterceptor.class })
@@ -68,11 +71,21 @@ public class HttpBasicAuthenticatorInterceptor implements ClientHttpRequestInter
 }
 ```
 
-You can use this to log your request or handle custom authentication
+For example, this can be used to log each request or to handle custom authentication.
 
-## Placeholders
-You can add URL parameters (except for the ROOT_URL in `@Rest`).
-You need to write the parameter names in brackets and you **must** define them all as parameters of your method.
+> Before AndroidAnnotations **3.0**
+
+Before this version you can manualy add interceptors into RestTemplate instance by adding a `getRestTemplate` method in your interface. [[More information|Rest-API#resttemplate]] about this on this page.
+
+# Add REST API methods
+
+## Notes
+
+Let's clarify some points before starting with REST API methods.
+
+### Placeholders
+
+For each type of REST call you can add URL parameters by writing the parameter names in brackets and you **MUST** define them all as parameters of your method.
 
 ```java
 @Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
@@ -92,27 +105,15 @@ public interface MyRestClient {
 }
 ```
 
-## @Get
-
-Send a request with GET HTTP Method. The example shows the different possible return types.
-
-Your method can return nothing,
-
-```java
-@Get("/events/{id}")
-void getEvent(long id);
-```
-
-or a class representing the object contained in the HTTP response. The binding from JSON/XML to Object is automatically done by the RestTemplate, please check the [related documentation](http://static.springsource.org/spring-android/docs/1.0.x/reference/htmlsingle/#rest-template-howtoget).
-
-```java
-@Get("/events/{id}")
-Event getEvent(long id);
-```
-
 ### Parameterized class
 
-You currently can't return a parameterized class (such as `List<Event>`) but you can return an Object extending of this parameterized class.
+> Since AndroidAnnotations **3.0**
+
+You can now return parameterized class (such as `List<Event>`) in your REST API methods.
+
+> Before AndroidAnnotations **3.0**
+
+Before this version you can't directly return a parameterized class but you can use a class extending of it.
 
 ```java
 @Get("/events/{year}/{location}")
@@ -126,11 +127,31 @@ public class EventList extends List<Event> {
 }
 ```
 
+### ResponseEntity
+
 You can also return a `ResponseEntity` parameterized by the expected result type, which gives you access to to the response context. For instance, it could be useful to check the HTTP headers of the response.
 
 ```java
 @Get("/events/{year}/{location}")
 ResponseEntity<Event> getEvents(String location, int year);
+```
+
+## @Get
+
+Send a request with GET HTTP Method. The example shows the different possible return types.
+
+Your method can return nothing,
+
+```java
+@Get("/events/{id}")
+void getEvent(long id);
+```
+
+or a class representing the object contained in the HTTP response. The binding from JSON/XML to Object is automatically done by the RestTemplate according the defined converters, please check the [related documentation](http://static.springsource.org/spring-android/docs/1.0.x/reference/htmlsingle/#rest-template-howtoget).
+
+```java
+@Get("/events/{id}")
+Event getEvent(long id);
 ```
 
 ## @Post
@@ -168,8 +189,7 @@ Of course, you can send a POST request without sending any entity.
 ## @Put
 
 Send a PUT HTTP Method request.
-
-`@Put` annotated methods **must** return void.
+The allowed return types are the same as `@Get`.
 
 ```java
 @Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
@@ -179,7 +199,7 @@ public interface MyRestClient {
   void updateEvent(Event event);
 
   @Put("/events/{id}")
-  void updateEventById(Event event, long id);
+  Event updateEventById(Event event, long id);
 
   @Put("/events")
   void updateEventNoEntity();
@@ -193,7 +213,7 @@ public interface MyRestClient {
 ## @Delete
 
 Send a DELETE HTTP Method request. Quite similar to the @Put annotation.
-`@Delete` annotated methods **must** return void.
+The allowed return types are the same as `@Get`.
 
 ```java
 @Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
@@ -203,14 +223,17 @@ public interface MyRestClient {
   void deleteEvents();
 
   @Delete("/events/{id}")
-  void deleteEventById(long id);
+  Event deleteEventById(long id);
 
   @Delete("/events/{id}")
   void deleteEventWithEntityById(Event event, long id);
 }
 ```
+
 ## @Options
-Send a OPTIONS HTTP Method request. Your method **must** return a set of HttpMethod.
+
+Send a OPTIONS HTTP Method request.
+`@Options` annotated methods **must** return a set of `HttpMethod`.
 
 ```java
 @Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
@@ -225,6 +248,7 @@ public interface MyRestClient {
 ```
 
 ## @Head
+
 Send a HEAD HTTP Method request.
 `@Head` annotated methods **must** return `HttpHeaders`.
 
@@ -234,14 +258,20 @@ public interface MyRestClient {
 
   @Head("/events")
   HttpHeaders getEventHeader();
-	
+    
   @Head("/events/{year}/{location}")
   HttpHeaders getEventHeader2(String location, int year);
 
 }
 ```
 
+
+# Configure your REST API methods
+
+On each method you're able to add some interfaces to customize HTTP calls.
+
 ## @Accept
+
 You can negotiate the response format expected by your REST client (JSON, XML, TEXT, HTML...).
 
 `@Accept` can **only** be used on `@Get` and `@Post` methods.
@@ -260,6 +290,7 @@ public interface MyRestClient {
 
 }
 ```
+
 You can directly annotate the `@Rest` interface but only `@Get` and `@Post` will use it.
 
 ```java
@@ -273,8 +304,158 @@ public interface MyService {
 
 `@Accept` accepts any String, so you can use custom formats e.g. `@Accept("foo/bar")`.
 
+## @RequiresHeader / setHeader / getHeader
+
+> Since AndroidAnnotations **3.0**
+
+Inject a header in the request based on the given key.
+
+To set the header's value you have to create a `void setHeader(String name, String value)` method in your REST API interface. It will be automaticaly handle and implemented by AA.
+
+```java
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+public interface MyRestClient {
+  @Get("/events/{id}")
+  @RequiresHeader("myHeader")
+  Event getEvent(long id);
+  
+  void setHeader(String name, String value);
+  String setHeader(String name);
+ }
+```
+
+In this example your code should call `setHeader("myHeader", "My Value")` before calling `getEvent(…)`. AA will is also handle `String setHeader(String name)` method to let you retrieve a specific header's value.
+
+## @RequiresCookie / setCookie / getCookie
+
+> Since AndroidAnnotations **3.0**
+
+Inject a cookie in the request based on the given key.
+
+To set the cookie's value you have to create a `void setCookie(String name, String value)` method in your REST API interface. It will be automaticaly handle and implemented by AA.
+
+```java
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+public interface MyRestClient {
+  @Get("/events/{id}")
+  @RequiresCookie("session")
+  Event getEvent(long id);
+  
+  void setCookie(String name, String value);
+  String getCookie(String name);
+ }
+```
+
+In this example your code should call `setCookie("session", "MyUID")` before calling `getEvent(…)`. AA will is also handle `String getCookie(String name)` method to let you retrieve a specific cookie's value.
+
+## @RequiresCookieInUrl
+
+> Since AndroidAnnotations **3.0**
+
+Works exactly as `@RequiresCookie` but it will inject the cookie in the url instead of in headers. It could be helpful in some cases.
+
+## @RequiresAuthentication / setAuthentication / setHttpBasicAuth
+
+> Since AndroidAnnotations **3.0**
+
+Use the previously configured `org.springframework.http.HttpAuthentication` to inject authentication value in  the `Authorization` request header.
+
+To set the authentication object you have to create `void setAuthentication(HttpAuthentication auth)` and/or `setHttpBasicAuth(String username, String password)` methods in your REST API interface. The former is a generic method and the latter is just a shortcut for `setAuthentication(new HttpBasicAuthentication(username, password))`. It will be automaticaly handle and implemented by AA.
+
+```java
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+public interface MyRestClient {
+  @Get("/events/{id}")
+  @RequiresAuthentication
+  Event getEvent(long id);
+  
+  setHttpBasicAuth(String username, String password);
+ }
+```
+
+In this example your code should call `setHttpBasicAuth("username", "pass")` before calling `getEvent(...)`
+
+## @SetsCookie
+
+> Since AndroidAnnotations **3.0**
+
+This annotation is used to retrieve and store cookies from the HTTP response. After being set, the can be retrieve by `@RequiresCookie` and `@RequiresCookieInUrl` annotation and `getCookie` method.
+
+```java
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+public interface MyRestClient {
+  @Get("/events/{id}")
+  @SetsCookie({"xt"})
+  Event getEvent(long id);
+ }
+```
+
+# Customize your REST API interface
+
+AndroidAnnotation `@Rest` will automaticaly detect and handle some methods in your `@Rest` annotated interface. Some of them has already been described earlier and works with an annotation. Here are some other methods.
+
+## RootUrl
+
+> Since AndroidAnnotations **2.6**
+
+If you need to dynamicaly set ROOT_URL values, you can add a `void setRootUrl(String rootUrl)` method to the interface.
+
+```java
+@Rest(converters = { MappingJacksonHttpMessageConverter.class })
+public interface MyRestClient {
+    @Get("/events")
+    EventList getEvents();
+    void setRootUrl(String rootUrl);
+}
+```
+This can be useful if you need to create builds for different environments.
+
+> Since AndroidAnnotations **3.0**
+
+You can also retrieve the current ROOT_URL value by adding a `String getRootUrl()` method to the interface.
+
+## RestTemplate
+
+The generated implementation of your annotated interface uses Spring Android RestTemplate. If you want to configure the RestTemplate to some specific needs, you can add `getRestTemplate()` and `setRestTemplate()` methods:
+
+```java
+@Rest("http://company.com/ajax/services")
+public interface MyService {
+	RestTemplate getRestTemplate();
+	void setRestTemplate(RestTemplate restTemplate);
+}
+```
+
+
+# Uses "bundle" interfaces
+
+> Since AndroidAnnotations **3.0**
+
+AndroidAnnotation provide some interfaces your REST API interface can extends of. Each of them provide handled methods and let you clean your code by using extends composition instead of writing methods.
+
+```java
+@Rest("http://company.com/ajax/services")
+public interface MyService extends RestClientRootUrl, RestClientSupport {
+	…
+}
+```
+
+## RestClientRootUrl
+
+Provide `getRootUrl` and `setRootUrl` methods. [[See above|Rest-API#rooturl]] for more information.
+
+## RestClientSupport
+
+Provide `getRestTemplate` and `setRestTemplate` methods. [[See above|Rest-API#resttemplate]] for more information.
+
+## RestClientHeaders
+
+Provide `setHeader`, `getHeader`, `getHeader`, `setHeader`, `setAuthentication` and `setHttpBasicAuth` methods.  [[See above|Rest-API#configure-your-rest-api-methods]] for more information.
+
+
 # Using your REST client
-## @RestService
+
+Once your REST interface has been created you can inject it in any `@Exxx` annotated class with `@RestService` annotation.
 
 ```java
 @EActivity
@@ -291,23 +472,11 @@ public class MyActivity extends Activity {
 }
 ```
 
-# RestTemplate
-
-The generated implementation of your annotated interface uses Spring Android RestTemplate. If you want to configure the RestTemplate to your needs, you can add `getRestTemplate()` and `setRestTemplate()` methods:
-
-```java
-@Rest("http://company.com/ajax/services")
-public interface MyService {
-	RestTemplate getRestTemplate();
-	void setRestTemplate(RestTemplate restTemplate);
-}
-```
-
 ## Handling errors
 
 Spring Rest Template throws runtime exceptions when there's an error. Checked exceptions would add unwanted boilerplate code to every interface/implementation of REST clients.
 
-If you want to handle HTTP errors (to show error dialogs or to retry, for example), you can catch the `RestClientException`. (See [documentation](http://static.springsource.org/spring/docs/3.0.x/api/org/springframework/web/client/RestClientException.html))
+If you want to handle HTTP errors from outside of your interface (to show error dialogs or to retry, for example), you can catch the `RestClientException`. (See [documentation](http://static.springsource.org/spring/docs/3.0.x/api/org/springframework/web/client/RestClientException.html))
 
 ```java
 try {
@@ -317,12 +486,14 @@ try {
 }
 ```
 
+If you just want to log the error for every calls you can just add an interceptor to `@Rest` ([[See above|Rest-API#interceptors]]).
+
 # A Full REST API example
 
 ```java
 @Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
 // if defined, the url will be added as a prefix to every request
-public interface MyService {
+public interface MyService extends RestClientHeaders {
 
 	// url variables are mapped to method parameter names.
 	@Get("/events/{year}/{location}")
@@ -358,6 +529,7 @@ public interface MyService {
 
 	// url variables are mapped to method parameter names.
 	@Delete("/events/{id}")
+	@RequiresAuthentication
 	void removeEvent(long id);
 
 	@Head("/events/{year}/{location}")
