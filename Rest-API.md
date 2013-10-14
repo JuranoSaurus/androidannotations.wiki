@@ -320,11 +320,11 @@ public interface MyRestClient {
   Event getEvent(long id);
   
   void setHeader(String name, String value);
-  String setHeader(String name);
+  String getHeader(String name);
  }
 ```
 
-In this example your code should call `setHeader("myHeader", "My Value")` before calling `getEvent(…)`. AA will is also handle `String setHeader(String name)` method to let you retrieve a specific header's value.
+In this example your code should call `setHeader("myHeader", "My Value")` before calling `getEvent(…)`. AA will is also handle `String getHeader(String name)` method to let you retrieve a specific header's value.
 
 ## @RequiresCookie / setCookie / getCookie
 
