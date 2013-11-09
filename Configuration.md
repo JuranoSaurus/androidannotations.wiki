@@ -4,7 +4,7 @@ Depending on your IDE and build tool, the configuration instructions may change.
 
 ## AndroidKickstartR
 
-* Quickly generate a project that works out of the box using [AndroidKickstartR](https://github.com/excilys/androidannotations/wiki/Configuration).
+* Quickly generate a project that works out of the box using [AndroidKickstartR](http://androidkickstartr.com/).
 
 ## No build tool
 
