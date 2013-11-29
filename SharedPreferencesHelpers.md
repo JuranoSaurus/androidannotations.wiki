@@ -24,7 +24,9 @@ public interface MyPrefs {
 }
 ```
 
-Based on that specification, AndroidAnnotations builds a SharedPreferences Helper that has the same name plus an underscore. You can get an instance of the generated helper in an activity with the `@Pref` annotation.
+Based on that specification, AndroidAnnotations builds a SharedPreferences Helper that has the same name plus an underscore. You can get an instance of the generated helper in any enhanced class with the `@Pref` annotation.
+
+**Important:** The type of the field **MUST** be the generated class instead of the source class. It's the only exception in AA.
 
 ```java
 @EActivity
