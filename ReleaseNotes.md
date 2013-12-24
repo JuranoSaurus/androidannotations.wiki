@@ -6,21 +6,71 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 ### Non backward compatible changes
 
-* [#369](https://github.com/excilys/androidannotations/pull/369) Renamed groupId and packages from `com.googlecode.androidannotations` to `org.androidannotations`
-* [#410](https://github.com/excilys/androidannotations/pull/410) The API helpers are generated at compile time if needed instead of being part of the API jar.
+* [#369](https://github.com/excilys/androidannotations/issues/369) Renamed groupId and packages from com.googlecode.androidannotations to org.androidannotations
+* [#410](https://github.com/excilys/androidannotations/issues/410) The API helpers are generated at compile time if needed instead of being part of the API jar.
+    A vérifier !
 
-### Main changes
-* [#272](https://github.com/excilys/androidannotations/issues/272) Otto integration
-* [#382](https://github.com/excilys/androidannotations/pull/382) `@OnActivityResult` can be used within fragments
-* [#489](https://github.com/excilys/androidannotations/pull/489) Make [HierarchyViewer](http://developer.android.com/tools/debugging/debugging-ui.html#HierarchyViewer) work on any device with [[@HierarchyViewerSupport|HierarchyViewerSupport]]
-* [#429](https://github.com/excilys/androidannotations/pull/429) Integration with HoloEverywhere ( **DOC NEEDED** )
-* [#376](https://github.com/excilys/androidannotations/pull/376) [[@CustomTitle|CustomTitle]]
-* [#515](https://github.com/excilys/androidannotations/pull/376) [[@App|Enhancing-the-Application-class]] never injects null\
-* [#522](https://github.com/excilys/androidannotations/issues/522) [GreenDroid](https://github.com/cyrilmottier/GreenDroid) support is deprecated and will be dropped on the next release.
+### Main changes and bug fixes
 
-See the list of [open issues](https://github.com/excilys/androidannotations/issues?milestone=7) for the **3.0** milestone.
+* [#330](https://github.com/excilys/androidannotations/issues/330) Add support of generics on RestTemplate methods
+* [#376](https://github.com/excilys/androidannotations/issues/376) Add `@CustomTitle` annotation
+* [#382](https://github.com/excilys/androidannotations/issues/382) `@OnActivityResult` can be used within fragments
+* [#389](https://github.com/excilys/androidannotations/issues/389) Add `@CheckedChange` annotation
+* [#417](https://github.com/excilys/androidannotations/issues/417) Handle missing manifest or R class
+* [#442](https://github.com/excilys/androidannotations/issues/442) Generate public constant for handled extras
+* [#459](https://github.com/excilys/androidannotations/issues/459) Add `@FocusChange` and `@CheckedChange` annotations
+* [#469](https://github.com/excilys/androidannotations/issues/469) Extended `@OrmLiteDao` support for every enhanced components
+* [#474](https://github.com/excilys/androidannotations/issues/474) Handle multiple `@OptionsMenu` in the class hierarchy
+* [#477](https://github.com/excilys/androidannotations/issues/477) A parameter can be used twice in `@Rest` methods urls
+* [#485](https://github.com/excilys/androidannotations/issues/485) Add an `interceptors` field in `@Rest` annotation
+* [#489](https://github.com/excilys/androidannotations/issues/489) Make HierarchyViewer work on any device with `@HierarchyViewerSupport`
+* [#490](https://github.com/excilys/androidannotations/issues/490) Check that AndroidManifest contains internet permission if `@Rest` is used
+* [#499](https://github.com/excilys/androidannotations/issues/499) Add a `stop()` method for enhanced services
+* [#515](https://github.com/excilys/androidannotations/issues/515) `@App` never injects null
+* [#522](https://github.com/excilys/androidannotations/issues/522) GreenDroid support is deprecated and will be dropped on the next release.
+* [#525](https://github.com/excilys/androidannotations/issues/525) Add delay field in `@Background`
+* [#526](https://github.com/excilys/androidannotations/issues/526) Otto integration
+* [#554](https://github.com/excilys/androidannotations/issues/554) Expose the shared pref key in `@SharedPreference` generated class
+* [#567](https://github.com/excilys/androidannotations/issues/567) Add an `@OptionMenuItem` annotation to inject MenuItem
+* [#569](https://github.com/excilys/androidannotations/issues/569) Handle background tasks cancellation
+* [#581](https://github.com/excilys/androidannotations/issues/581) Resource injection for SharedPreferences
+* [#601](https://github.com/excilys/androidannotations/issues/601) Handle enhanced IntentService. Add `@EIntentService` and `@ServiceAction` annotations
+* [#602](https://github.com/excilys/androidannotations/issues/602) Handle `getRootUrl()` method in `Rest` interface
+* [#605](https://github.com/excilys/androidannotations/issues/605) Add check in UIThread generated code to reuse current thread if possible
+* [#609](https://github.com/excilys/androidannotations/issues/609) Add processor option to specify package of R class
+* [#615](https://github.com/excilys/androidannotations/issues/615) Add `@WindowFeature` annotation
+* [#617](https://github.com/excilys/androidannotations/issues/617) Fix NullPointerException thrown during refactoring
+* [#629](https://github.com/excilys/androidannotations/issues/629) Handle RuntimeExceptionDao in `@OrmLiteDao`
+* [#680](https://github.com/excilys/androidannotations/issues/680) Fix `IntentBuilder.startForResult()` for Fragment
+* [#710](https://github.com/excilys/androidannotations/issues/710) Inject `android.content.ClipboardManage` instead of `android.text.ClipboardManager` with `@SystemService`
+* [#579](https://github.com/excilys/androidannotations/issues/579) [#711](https://github.com/excilys/androidannotations/issues/711) [#748](https://github.com/excilys/androidannotations/issues/748) [#818](https://github.com/excilys/androidannotations/issues/818) Add annotations to manage cookies and headers in `@Rest` interface
+* [#429](https://github.com/excilys/androidannotations/issues/429) [#786](https://github.com/excilys/androidannotations/issues/786) Integration with HoloEverywhere
+* [#492](https://github.com/excilys/androidannotations/issues/492) [#496](https://github.com/excilys/androidannotations/issues/496) Fix code generation for `@Get` Http Method in the Rest API if params are generics
 
->Note: A snapshot is available on the [snapshot repository](https://oss.sonatype.org/content/repositories/snapshots). Bundle [available here](https://oss.sonatype.org/content/repositories/snapshots/org/androidannotations/androidannotations-bundle/3.0-SNAPSHOT/).
+### Refactoring
+
+* [#424](https://github.com/excilys/androidannotations/issues/424) Changing processing order: ancestors first
+* [#453](https://github.com/excilys/androidannotations/issues/453) Use canonical names in AA core instead of harcoded class names
+* [#495](https://github.com/excilys/androidannotations/issues/495) Added some tests around rest API
+* [#497](https://github.com/excilys/androidannotations/issues/497) Optimize build time by updating the maven-javadoc-plugin
+* [#511](https://github.com/excilys/androidannotations/issues/511) Check for `TypeKind.ERROR` in addition to ErrorType in case of errors
+* [#521](https://github.com/excilys/androidannotations/issues/521) Declare supported options in `getSupportedOptions()`
+* [#562](https://github.com/excilys/androidannotations/issues/562) Handle objects implementing both Serializable and Parcelable in extra
+* [#593](https://github.com/excilys/androidannotations/issues/593) Fixed NPE when converters are not defined in the `@Rest` annotation
+* [#597](https://github.com/excilys/androidannotations/issues/597) Use `DatabaseHelper.getDao()` instead of `DaoManager.createDao()` for `@OrmLiteDao` implementation
+* [#618](https://github.com/excilys/androidannotations/issues/618) Enhanced crash report message
+* [#619](https://github.com/excilys/androidannotations/issues/619) Refactor AndroidAnnotations core to handle validation and processing in same class
+* [#627](https://github.com/excilys/androidannotations/issues/627) Fix `@ItemClick` generation code with parametrized types
+* [#678](https://github.com/excilys/androidannotations/issues/678) Log a warning if `@RootContext` field isn't populated
+* [#694](https://github.com/excilys/androidannotations/issues/694) Associate the `@UIThread` handler to the main thread
+* [#733](https://github.com/excilys/androidannotations/issues/733) Fix extra injection generated code
+* [#734](https://github.com/excilys/androidannotations/issues/734) Check that API and core version matches
+* [#736](https://github.com/excilys/androidannotations/issues/736) Allow any order for params in a `@Touch` annotated method
+* [#747](https://github.com/excilys/androidannotations/issues/747) Fix code generation for `@EFragment` in Froyo
+* [#785](https://github.com/excilys/androidannotations/issues/785) Ignore Internet permission check in library project
+* [#792](https://github.com/excilys/androidannotations/issues/792) Fix StackOverflowError with cyclic dependencies with singleton beans
+* [#794](https://github.com/excilys/androidannotations/issues/794) Add custom logger
+* [#677](https://github.com/excilys/androidannotations/issues/677) [#682](https://github.com/excilys/androidannotations/issues/682) Propagate exceptions on `@Background`/`@UIThread` annotated methods
 
 ### Contributors
 
@@ -35,6 +85,15 @@ See the list of [open issues](https://github.com/excilys/androidannotations/issu
 * Michael Greifeneder: [@mikegr](https://github.com/excilys/androidannotations/commits?author=mikegr)
 * Kolja Markwardt [@KoljaTM](https://github.com/excilys/androidannotations/commits?author=KoljaTM)
 * Alexis THOMAS: [@ath0mas](https://github.com/excilys/androidannotations/commits?author=ath0mas)
+* [@gebing](https://github.com/excilys/androidannotations/commits?author=gebing)
+* Rocky D. Pulley: [@rockytriton](https://github.com/excilys/androidannotations/commits?author=rockytriton)
+* Adrian Roos: [@adrianroos](https://github.com/excilys/androidannotations/commits?author=adrianroos)
+* Romain Vimont: [@rom1v](https://github.com/excilys/androidannotations/commits?author=rom1v)
+* [@simonz](https://github.com/excilys/androidannotations/commits?author=simonz)
+* Thomas Bruyelle: [@tbruyelle](https://github.com/excilys/androidannotations/commits?author=tbruyelle)
+* Lalith B: [@deathlord87](https://github.com/excilys/androidannotations/commits?author=deathlord87)
+* Daniel Leong: [@dhleong](https://github.com/excilys/androidannotations/commits?author=dhleong)
+
 
 <h2>Latest stable release : 2.7.1 <a href="#wiki-2.7.1" name="2.7.1">#</a></h2>
 
