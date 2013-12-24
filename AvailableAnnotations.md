@@ -10,6 +10,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@EFragment|Enhance-Fragments]]
 * [[@EProvider|Enhance ContentProviders]]
 * [[@EReceiver|Enhance BroadcastReceivers]]
+* [[@EIntentService|Enhance IntentServices]]
 * [[@EService|Enhance Services]]
 * [[@EView|Enhance custom views]]
 * [[@EViewGroup|Enhance custom views]]
