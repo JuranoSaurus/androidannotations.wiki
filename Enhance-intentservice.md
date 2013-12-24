@@ -1,6 +1,6 @@
 > Since AndroidAnnotations **3.0**
 
-You can enhance an Android IntentService with the `@EIntentService` annotation to simply handle actions in annotated methods.
+You can enhance an Android IntentService with the `@EIntentService` annotation to simply handle actions in `@ServiceAction` annotated methods.
 As for `@EService`, you can then start using most AA annotations, except the ones related to views and extras.
 
 ```java
