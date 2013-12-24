@@ -8,6 +8,11 @@ As for `@EService`, you can then start using most AA annotations, except the one
 public class MyIntentService extends IntentService {
 
 	@ServiceAction
+	void mySimpleAction() {
+		// ...
+	}
+
+	@ServiceAction
 	void myAction(String param) {
 		// ...
 	}
