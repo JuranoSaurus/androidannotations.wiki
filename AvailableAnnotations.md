@@ -57,9 +57,10 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 
 ## Misc
 
-* [[@Fullscreen|NoTitleAndFullscreen]]
 * [[@InstanceState|Save-instance-state]]
-* [[@NoTitle|NoTitleAndFullscreen]]
+* [[@WindowFeature|WindowFeatureAndFullscreen]]
+* [[@Fullscreen|WindowFeatureAndFullscreen]]
+* [[@NoTitle|WindowFeatureAndFullscreen]]
 * [[@CustomTitle|CustomTitle]]
 * [[@OptionsMenu|Handling Options Menu]]
 * [[@OrmLiteDao|OrmLite]]
@@ -69,7 +70,6 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@OnActivityResult|OnActivityResult]]
 * [[@HierarchyViewerSupport|HierarchyViewerSupport]]
 * [[@ServiceAction|Enhance IntentServices]]
-* [[@WindowFeature|WindowFeature]]
 
 ## Resource injection
 
