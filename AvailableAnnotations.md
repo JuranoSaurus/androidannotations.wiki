@@ -68,6 +68,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@Transactional|SQLiteTransactions]]
 * [[@OnActivityResult|OnActivityResult]]
 * [[@HierarchyViewerSupport|HierarchyViewerSupport]]
+* [[@ServiceAction|Enhance IntentServices]]
 
 ## Resource injection
 
