@@ -1,4 +1,4 @@
-## WindowFeature
+## @WindowFeature
 
 > Since AndroidAnnotations **3.0**
 
