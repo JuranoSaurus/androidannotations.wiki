@@ -3,6 +3,19 @@
 You can use the [android-apt](https://bitbucket.org/hvisser/android-apt) Gradle plugin to launch AndroidAnnotation processing. Here is a quick example of how to use it :
 
 ```groovy
+buildscript {
+    repositories {
+      mavenCentral()
+    }
+    dependencies {
+        // replace with the current version of the Android plugin
+        classpath 'com.android.tools.build:gradle:0.7+'
+        // the latest version of the android-apt plugin
+        classpath 'com.neenbedankt.gradle.plugins:android-apt:1.1'
+    }
+}
+
+apply plugin: 'android'
 apply plugin: 'android-apt'
 def AAVersion = 'XXX'
 
