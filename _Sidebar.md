@@ -5,6 +5,7 @@
 * [[Get started!|Configuration]]
 * [[Download|Download]]
 * [[Cookbook]], full of recipes
+* [[Customize annotation processing|CustomizeAnnotationProcessing]]
 * List of all [[available annotations|AvailableAnnotations]]
 * [[Release Notes|ReleaseNotes]]
 * [[Examples]]

@@ -10,12 +10,14 @@ Depending on your IDE and build tool, the configuration instructions may change.
 
 * [[Download]] AndroidAnnotations
 * Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
+* [[Customize|CustomizeAnnotationProcessing]] annotation processing
 * [[Start using|FirstActivity]] AndroidAnnotations
 
 ## Maven
 
 * Configure your [[Maven project|Maven]]
 * Configure [[Eclipse + Maven|Building-Project-Maven-Eclipse]] or [[IntelliJ + Maven|Maven-IntelliJIDEA]]
+* [[Customize|CustomizeAnnotationProcessing]] annotation processing
 * [[Start using|FirstActivity]] AndroidAnnotations
 
 ## Ant
@@ -23,6 +25,7 @@ Depending on your IDE and build tool, the configuration instructions may change.
 * [[Download]] AndroidAnnotations
 * Update your [[Ant configuration|Building-Project-Ant]]
 * Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
+* [[Customize|CustomizeAnnotationProcessing]] annotation processing
 * [[Start using|FirstActivity]] AndroidAnnotations
 
 ## Others
