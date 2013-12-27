@@ -4,9 +4,9 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 <h2>Upcoming release: 3.0 <a href="#wiki-3.0" name="3.0">#</a></h2>
 
-### Non backward compatible changes
+### Important: Non backward compatible changes
 
-* [#369](https://github.com/excilys/androidannotations/issues/369) Renamed groupId and packages from com.googlecode.androidannotations to org.androidannotations
+* [#369](https://github.com/excilys/androidannotations/issues/369) Renamed groupId and packages from `com.googlecode.androidannotations` to `org.androidannotations`
 * [#410](https://github.com/excilys/androidannotations/issues/410) The API helpers are generated at compile time if needed instead of being part of the API jar.
     A vérifier !
 
