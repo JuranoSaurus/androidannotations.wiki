@@ -31,9 +31,9 @@ The [m2e-apt](https://github.com/jbosstools/m2e-apt/) handles Eclipse configurat
 * Right-click your project, choose **Properties**
 * Go to **Java Compiler > Annotation Processing** and choose **Enable annotation processing**
 * Go to **Java Compiler > Annotation Processing > Factory Path**
-* Click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `com/googlecode/androidannotations/androidannotations-api/X.X/androidannotations-api-X.X.jar`
+* Click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `org/androidannotations/androidannotations-api/X.X/androidannotations-api-X.X.jar`
 * Click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `com/sun/codemodel/codemodel/2.4.1/codemodel-2.4.1.jar`
-* Click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `com/googlecode/androidannotations/androidannotations/X.X/androidannotations-X.X.jar`
+* Click on **Add Variable**, select **M2_REPO** and click on **Extend...**; then, select the following JAR : `org/androidannotations/androidannotations/X.X/androidannotations-X.X.jar`
 * Confirm the workspace rebuild
 
 The previous manual configuration can also be created by adding the following files at the root of your project:
@@ -42,8 +42,8 @@ The previous manual configuration can also be created by adding the following fi
 ```xml
 <factorypath>
     <factorypathentry kind="PLUGIN" id="org.eclipse.jst.ws.annotations.core" enabled="true" runInBatchMode="false"/>
-    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations/X.X/androidannotations-X.X.jar" enabled="true" runInBatchMode="false"/>
-    <factorypathentry kind="VARJAR" id="M2_REPO/com/googlecode/androidannotations/androidannotations-api/X.X/androidannotations-api-X.X.jar" enabled="true" runInBatchMode="false"/>
+    <factorypathentry kind="VARJAR" id="M2_REPO/org/androidannotations/androidannotations/X.X/androidannotations-X.X.jar" enabled="true" runInBatchMode="false"/>
+    <factorypathentry kind="VARJAR" id="M2_REPO/org/androidannotations/androidannotations-api/X.X/androidannotations-api-X.X.jar" enabled="true" runInBatchMode="false"/>
     <factorypathentry kind="VARJAR" id="M2_REPO/com/sun/codemodel/codemodel/2.4.1/codemodel-2.4.1.jar" enabled="true" runInBatchMode="false"/>
 </factorypath>
 ```
