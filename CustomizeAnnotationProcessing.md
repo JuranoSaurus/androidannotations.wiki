@@ -54,8 +54,6 @@ By default, AA uses two appenders : `FileAppender` and `MessagerAppender`. The f
 
 You should first check the [configuration](https://github.com/DayS/androidannotations/wiki/Configuration) page to verify your configuration is fine according to your build tool and IDE. Then, please follow one of these instructions to customize annotation processing.
 
-TODO : explain for Eclipse, IntelliJ, maven and gradle
-
 ## Eclipse
 
 1. Right-click on your project, choose "Properties"
