@@ -4,28 +4,28 @@ You have the possibility to customize annotation processing to fit your needs if
 
 ## Trace
 
-> Type: boolean
+> **Type:** boolean
 
 `trace` is used to enable or disable [@Trace](https://github.com/DayS/androidannotations/wiki/Trace-Method-Execution) annotation processing. This annotation is used to trace the execution of a method by writing log entries. 
 
 
 ## androidManifestFile
 
-> Type: string, path
+> **Type:** string, path
 
 By default, AndroidAnnotations try to find the `AndroidManifest.xml` file by looking recursively in parent folders. In case you have a specific project structure, you can specify the path to `AndroidManifest.xml` file by using `androidManifestFile` option.
 
 
 ## resourcePackageName
 
-> Type: string
+> **Type:** string
 
 By default, AndroidAnnotations try to find the `R` class by extracting application package from `AndroidManifest.xml` file. But in some cases you may want to specify a custom package to look for the `R` class. This is why we added `resourcePackageName` option.
 
 
 ## logFile
 
-> Type: string, path
+> **Type:** string, path
 
 Since 3.0, AndroidAnnotations uses a custom logger to write logs in a file during code generation. It'll help everyone to debug and fix configuration in case of issues.
 
@@ -40,16 +40,72 @@ If the output folder can't be resolve you can specify an output file by using `l
 
 ## logLevel
 
-> Type: string, enum(trace, debug, info, warn, error)
+> **Type:** string, enum(trace, debug, info, warn, error)
 
 The default log level is set to DEBUG. In case of issues, it could be useful to change it to TRACE with `logLevel` option.
 
 ## logAppenderConsole
 
-> Type: boolean
+> **Type:** boolean
 
-By default, AA uses two appenders : FileAppender and MessagerAppender. The former will write in the log file and the latter will show log messages in IDE messages. But, there is also a ConsoleAppender which could be activated by setting `true` to `logAppenderConsole` option.
+By default, AA uses two appenders : `FileAppender` and `MessagerAppender`. The former will write in the log file and the latter will show log messages in IDE messages. But, there is also a ConsoleAppender which could be activated by setting `true` to `logAppenderConsole` option.
 
 # How to use options
 
+You should first check the [configuration](https://github.com/DayS/androidannotations/wiki/Configuration) page to verify your configuration is fine according to your build tool and IDE. Then, please follow one of these instructions to customize annotation processing.
+
 TODO : explain for Eclipse, IntelliJ, maven and gradle
+
+## Eclipse
+
+1. Right-click on your project, choose "Properties"
+2. Go to `Java Compiler > Annotation Processing` 
+3. Add your options in `processor options` list
+
+## IntelliJ
+
+1. Go to IntelliJ's preferences
+2. Then go to `Compiler > Annotation Processors` and select your module
+3. Add your options in `Annotation processor options` list
+
+## Maven
+
+To pass annotation processing argument with maven you MUST use the `maven-compiler-plugin`. Since version 3.1 of this plugin, you can use `compilerArgs` tag to easily pass multiple arguments. Here is how to use it:
+
+```xml
+<plugin>
+	<artifactId>maven-compiler-plugin</artifactId>
+	<version>3.1</version>
+	<configuration>
+		<encoding>UTF-8</encoding>
+		<source>1.6</source>
+		<target>1.6</target>
+		<compilerArgs>
+			<arg>-Atrace=true</arg>
+			<arg>-AlogLevel=trace</arg>
+			<arg>-AlogConsoleAppender=true</arg>
+		</compilerArgs>
+	</configuration>
+</plugin>
+```
+
+## Gradle
+
+Thanks to [android-apt](https://bitbucket.org/hvisser/android-apt) Gradle plugin we're able to set annotation processing arguments. Here is how to use it:
+
+```groovy
+apply plugin: 'android-apt'
+
+dependencies {
+    apt "org.androidannotations:androidannotations:$AAVersion"
+    compile "org.androidannotations:androidannotations-api:$AAVersion"
+}
+
+apt {
+    arguments {
+        // you can set annotation processing options here
+        logLevel TRACE
+        logConsoleAppender true
+    }
+}
+```
