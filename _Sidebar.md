@@ -1,4 +1,4 @@
-### 04/03/2013 [The 2.7.1 release is out](https://github.com/excilys/androidannotations/wiki/ReleaseNotes#wiki-2.7.1)
+### 27/12/2013 [The 3.0 release is out !](https://github.com/excilys/androidannotations/wiki/ReleaseNotes#wiki-3.0)
 
 ### Using AndroidAnnotations
 
