@@ -74,9 +74,9 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 ### Contributors
 
-* Mathieu Boniface: [@matboniface](https://github.com/excilys/androidannotations/commits?author=matboniface)
-* Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
 * Damien Villeneuve [@DayS](https://github.com/excilys/androidannotations/commits?author=DayS)
+* Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
+* Mathieu Boniface: [@matboniface](https://github.com/excilys/androidannotations/commits?author=matboniface)
 * Illia Bershadskyi: [@Bersh](https://github.com/excilys/androidannotations/commits?author=Bersh)
 * Thomas Fondrillon: [@ThomasFondrillon](https://github.com/excilys/androidannotations/commits?author=ThomasFondrillon)
 * Colin Edwards: [@DDRBoxman](https://github.com/excilys/androidannotations/commits?author=DDRBoxman)
