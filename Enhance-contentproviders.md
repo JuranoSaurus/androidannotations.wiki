@@ -21,6 +21,9 @@ public class MyContentProvider extends ContentProvider {
   @Bean
   MyEnhancedDatastore datastore;
 
+  @OrmLiteDao(helper = DatabaseHelper.class, model = User.class)
+  UserDao userDao;
+
   @UiThread
   void showToast() {
     Toast.makeText(getContext().getApplicationContext(), "Hello World!", Toast.LENGTH_LONG).show();
