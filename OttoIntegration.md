@@ -8,9 +8,9 @@
 You can download a [build here] (http://eeee) or build it yourself: 
 ````
 
-git clone https://github.com/square/otto -b2.0-wip
-cd otto 
-mvn clean install -DskipTests
+git clone https://github.com/square/otto -b2.0-wip 
+cd otto  
+mvn clean install -DskipTests  
 
 ````
 
