@@ -1,21 +1,57 @@
-## Configuring Eclipse
+# Configuring Eclipse
 
 Please note that there are two important JARs in AndroidAnnotations:
 
 * `androidannotations-X.X.X-api.jar` is the API JAR, it must be in your build path and will be part of the final APK
 * `androidannotations-X.X.X.jar` is the processor JAR, it is only needed at compile time, and must be in the compiler classpath.
 
-### Steps
+## Requirements
+* Eclipse 3.7
+*[`ivy-ide` plugin] (http://ant.apache.org/ivy/ivyde/) 2.3 or superior.
 
-  1. Put `androidannotations-X.X.X-api.jar` in the `libs` folder
-  2. Put `androidannotations-X.X.X.jar` in a different folder, such as `compile-libs`. `androidannotations-X.X.X.jar` **must not go in the `libs` folder**.
-  3. Right-click on your project, choose "Properties"
-  4. Go to `Java Compiler` and make sure that `Compiler compliance level` is set to *1.6*, otherwise the processor won't be activated
-  5. Go to `Java Compiler > Annotation Processing` and choose `Enable annotation processing`
-  6. Go to `Java Compiler > Annotation Processing > Factory Path` and add the processor JAR : `androidannotations-X.X.X.jar`.
-  7. Confirm the workspace rebuild
-  8. Go to `Java Build Path > Libraries` and add the API JAR : `androidannotations-X.X.X-api.jar`, unless it's already in the build path (ADT 17 automatically adds JARs that are in the libs folder).
-  9. You can [start using](FirstActivity) **AndroidAnnotations**
+In case the ivy-ide plugin 2.3 is not publicly released, you can use the [nightly install repository]  (https://builds.apache.org/job/IvyDE-updatesite/lastSuccessfulBuild/artifact/trunk/build/). 
+As a matter of fact, the nightlies are pretty stable
+
+Add the following 
+# Add ivy to your project
+
+  2. Create the ivy manifest in the root of your project
+````
+<ivy-module xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    version="2.0"
+    xsi:noNamespaceSchemaLocation="http://ant.apache.org/ivy/schemas/ivy.xsd" >
+
+    <info
+        module="your-module-name"
+        organisation="your.organisation.namespace" >
+    </info>
+
+    <dependencies>
+        <dependency
+            name="androidannotations-api"
+            conf="default->default"
+            org="org.androidannotations"
+            rev="X.X.X" />
+    </dependencies>
+</ivy-module>
+````
+Update the module name, the organisation and the androidannotations-api revision as necessary.
+ 
+  3. Add the ivy dynamic library to your project. Go to the build path 
+![Add library wizard](http://i.imgur.com/CyOKRh3.png)
+![Wizard step 2](http://i.imgur.com/AEkxgIW.png)
+
+  4. Resolve the dependencies. Right click on your project and go to `Ivy > Resolve`. 
+Now ivy is retrieving the dependencies (and the source files if available)
+
+# Configure androidannotations processor
+  1. Put `androidannotations-X.X.X.jar` in a different folder, such as `compile-libs`. `androidannotations-X.X.X.jar` **must not go in the `libs` folder**.
+  2. Go to `Java Compiler` and make sure that `Compiler compliance level` is set to *1.6*, otherwise the processor won't be activated
+  3. Go to `Java Compiler > Annotation Processing` and choose `Enable annotation processing`
+  4. Go to `Java Compiler > Annotation Processing > Factory Path` and add the processor JAR : `androidannotations-X.X.X.jar`.
+  5. Confirm the workspace rebuild
+  6. Go to `Java Build Path > Libraries` and add the API JAR : `androidannotations-X.X.X-api.jar`, unless it's already in the build path (ADT 17 automatically adds JARs that are in the libs folder).
+  7. You can [start using](FirstActivity) **AndroidAnnotations**
 
 ## Troubleshooting
 
