@@ -7,7 +7,7 @@ Please note that there are two important JARs in AndroidAnnotations:
 
 ## Requirements
 * Eclipse 3.7
-*[`ivy-ide` plugin] (http://ant.apache.org/ivy/ivyde/) 2.3 or superior.
+* [`ivy-ide` plugin] (http://ant.apache.org/ivy/ivyde/) 2.3 or superior.
 
 In case the ivy-ide plugin 2.3 is not publicly released, you can use the [nightly install repository]  (https://builds.apache.org/job/IvyDE-updatesite/lastSuccessfulBuild/artifact/trunk/build/). 
 As a matter of fact, the nightlies are pretty stable
