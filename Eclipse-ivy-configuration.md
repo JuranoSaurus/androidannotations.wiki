@@ -1,5 +1,3 @@
-# Configuring Eclipse
-
 Please note that there are two important JARs in AndroidAnnotations:
 
 * `androidannotations-X.X.X-api.jar` is the API JAR, it must be in your build path and will be part of the final APK
@@ -13,7 +11,7 @@ In case the ivy-ide plugin 2.3 is not publicly released, you can use the [nightl
 As a matter of fact, the nightlies are pretty stable
 
 Add the following 
-# Add ivy to your project
+## Add ivy to your project
 
   2. Create the ivy manifest in the root of your project
 ````
@@ -37,14 +35,22 @@ Add the following
 ````
 Update the module name, the organisation and the androidannotations-api revision as necessary.
  
-  3. Add the ivy dynamic library to your project. Go to the build path 
+  3. Add the ivy dynamic library to your project. 
+Go to the `build path > libraries` and click the `add library` button.
+
+  4. Go through the wizard:  
 ![Add library wizard](http://i.imgur.com/CyOKRh3.png)
+
+Leave the default values: 
 ![Wizard step 2](http://i.imgur.com/AEkxgIW.png)
 
-  4. Resolve the dependencies. Right click on your project and go to `Ivy > Resolve`. 
-Now ivy is retrieving the dependencies (and the source files if available)
+  4. Resolve the dependencies. 
+Right click on your project and go to `Ivy > Resolve`. 
+Now ivy is retrieving the dependencies (and the source files if available): the `androidannotations-api` jar is available in the ivy classpath container.
 
-# Configure androidannotations processor
+![Ivy classpath](http://i.imgur.com/FqWjs6u.png)
+
+## Configure the AA annotation processor
   1. Put `androidannotations-X.X.X.jar` in a different folder, such as `compile-libs`. `androidannotations-X.X.X.jar` **must not go in the `libs` folder**.
   2. Go to `Java Compiler` and make sure that `Compiler compliance level` is set to *1.6*, otherwise the processor won't be activated
   3. Go to `Java Compiler > Annotation Processing` and choose `Enable annotation processing`
