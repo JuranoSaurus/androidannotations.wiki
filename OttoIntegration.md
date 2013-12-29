@@ -27,7 +27,7 @@ The output jar `otto-2.0.0-SNAPSHOT.jar` is located in `projects/libraries/otto`
   5. Post a new event to the bus: `bus.post( ...)`
   6. Use `@Subscribe` annotation to get the published events.
 
-The following code (taken from the [CleanAndroidCode](https://github.com/pyricau/CleanAndroidCode) shows you how an `Activity` notifies its `Fragment` that the title has been updated.
+The following code (taken from the [CleanAndroidCode](https://github.com/pyricau/CleanAndroidCode)) shows you how an `Activity` notifies its `Fragment` that the title has been updated.
 
 ```java
 // Declare the bus as an enhanced bean
