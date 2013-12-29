@@ -39,10 +39,10 @@ Update the module name, the organisation and the androidannotations-api revision
 Go to the `build path > libraries` and click the `add library` button.
 
   4. Go through the wizard:  
-![Add library wizard](http://i.imgur.com/CyOKRh3.png)
+![Add library wizard](http://i.imgur.com/YHOtTFb.png)
 
 Leave the default values: 
-![Wizard step 2](http://i.imgur.com/AEkxgIW.png)
+![Wizard step 2](http://i.imgur.com/hq3E4k5.png)
 
   5. Resolve the dependencies. 
 Right click on your project and go to `Ivy > Resolve`. 
