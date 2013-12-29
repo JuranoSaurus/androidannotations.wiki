@@ -6,11 +6,11 @@
 ## Getting Otto 2.0-wip
 
 You can download a [build here] (http://eeee) or build it yourself: 
-````
+``
 git clone https://github.com/square/otto -b2.0-wip
 cd otto 
 mvn clean install -DskipTests
-````
+``
 
 ## Integrating Otto and AndroidAnnotation
 
