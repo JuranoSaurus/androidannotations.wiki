@@ -1,11 +1,12 @@
 > Since AndroidAnnotations **3.0**
 
-**AndroidAnnotations** integrates with [Otto](http://square.github.io/otto/) **2.0-wip**. This version has yet to be released and work happens in a specific [2.0-wip branch] (https://github.com/square/otto/tree/2.0-wip).
+**AndroidAnnotations** integrates with [Otto](http://square.github.io/otto/) **2.0-wip**. 
+This version has yet to be released and is developed in a specific [2.0-wip branch] (https://github.com/square/otto/tree/2.0-wip).
 [This ticket] (https://github.com/square/otto/issues/61) tracks Otto's progress on that matter. 
 
 ## Getting Otto 2.0-wip
 
-You can download a [build here] (http://eeee) or build it yourself: 
+You can download a [build here] (https://dl.dropboxusercontent.com/u/17850028/otto-2.0.0-SNAPSHOT.jar) or build it yourself: 
 ```
 
 git clone https://github.com/square/otto -b2.0-wip 
@@ -14,7 +15,7 @@ mvn clean install -DskipTests
 
 ```
 
-The output jar `otto-2.0.0-SNAPSHOT.jar` is located in `projects/libraries/otto>`.
+The output jar `otto-2.0.0-SNAPSHOT.jar` is located in `projects/libraries/otto`.
 
 ## Integrating Otto and AndroidAnnotation
 
