@@ -19,9 +19,9 @@ The output jar `otto-2.0.0-SNAPSHOT.jar` is located in `projects/libraries/otto>
 ## Integrating Otto and AndroidAnnotation
 
   1. [Add AndroidAnnotations](GettingStarted) to your project.
-  2. Add `Otto 2.0-wip` to your project.
+  2. Add `otto-2.0.0-SNAPSHOT` to your project.
   3. Use `@Subscribe` and `@Post` annotations to declare the event you want to broker between your components.
-  4. Looking for a working example (with Dagger integration)? Have a look [CleanAndroidCode](https://github.com/pyricau/CleanAndroidCode)!
+  4. Looking for a working example? Have a look [CleanAndroidCode](https://github.com/pyricau/CleanAndroidCode)!
 
 The following code (taken from the CleanAndroidCode) shows you how an `Activity` notifies its `Fragment` that the title has been updated.
 
