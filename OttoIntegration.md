@@ -36,7 +36,22 @@ public class UpdateTitleEvent {
 
 }
 @EActivity(R.layout.hello_activity)
-public class HelloAndroidActivity extends BaseActivity {
+public class HelloAndroidActivity extends FragmentActivity {
+
+        @Inject
+        Bus bus;
+
+        @Override
+        protected void onCreate(Bundle savedInstanceState) {
+                super.onCreate(savedInstanceState);
+                bus.register(this);
+        }
+
+        @Override
+        protected void onDestroy() {
+                super.onDestroy();
+                bus.unregister(this);
+        }
 
 	@Subscribe
 	public void onUpdateTitle(UpdateTitleEvent event) {
@@ -48,7 +63,7 @@ public class HelloAndroidActivity extends BaseActivity {
 
 ```java
 @EFragment(R.layout.hello_fragment)
-public class HelloFragment extends BaseFragment {
+public class HelloFragment extends Fragment {
 
 	@Inject
 	Bus bus;
@@ -61,7 +76,11 @@ public class HelloFragment extends BaseFragment {
 ```
 
 ## The `@Subscribe` annotation
-
+The `@Subscribe` annotation can be used from within the following classes:
+  - [Activity] (Enhance-activities)
+  - [Fragment](Enhance-Fragments)
+  - [Bean] (Enhance-contentproviders)
+  - ??? more 
 ## The `@Post` annotation
 
 ## The `@Produce` annotation
