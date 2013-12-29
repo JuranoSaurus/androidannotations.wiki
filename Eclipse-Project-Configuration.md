@@ -14,7 +14,7 @@ The jar dependencies (included the `android-annotation-api` jar) are declared in
 The jars are retrieved from online repositories (like maven's) along with the source files (if available).
 Any subsequent dependency can be added with the help of [mvnrepository] (mvnrepository.com/artifact/org.androidannotations/androidannotations-api/).
 
-A complete tutorial about ivy is [available] (http://ant.apache.org/ivy/history/latest-milestone/tutorial/start.html) .
+A complete tutorial about ivy is also [available] (http://ant.apache.org/ivy/history/latest-milestone/tutorial/start.html) .
 
 **Note:** This scenario requires the [`ivy-ide` plugin] (http://ant.apache.org/ivy/ivyde/screenshots.html) for Eclipse.
 
