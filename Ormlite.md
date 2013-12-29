@@ -24,7 +24,8 @@ public class MyActivity extends Activity {
 
 }
 ```
-The OrmliteDao annotation can be used in the following context:
+
+The `@OrmLiteDao` annotation can be used from within the following classes:
   - [Activity] (Enhance-activities)
   - [Fragment](Enhance-Fragments)
   - [Content provider] (Enhance-contentproviders)
