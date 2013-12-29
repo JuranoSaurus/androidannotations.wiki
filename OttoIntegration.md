@@ -26,20 +26,31 @@ The output jar `otto-2.0.0-SNAPSHOT.jar` is located in `projects/libraries/otto>
 The following code (taken from the CleanAndroidCode) shows you how an `Activity` notifies its `Fragment` that the title has been updated.
 
 ```java
+// Declare the bus as an enhanced bean
+@EBean(scope = Scope.Singleton)
+public class OttoBus extends BasicBus {
+
+}
+```
+
+```java
 public class UpdateTitleEvent {
 
-        public final CharSequence title;
+        public final String title;
 
         public UpdateTitleEvent(String title) {
                 this.title = title;
         }
 
 }
+```
+
+```java
 @EActivity(R.layout.hello_activity)
 public class HelloAndroidActivity extends FragmentActivity {
 
-        @Inject
-        Bus bus;
+        @Bean
+        OttoBus bus;
 
         @Override
         protected void onCreate(Bundle savedInstanceState) {
@@ -65,12 +76,14 @@ public class HelloAndroidActivity extends FragmentActivity {
 @EFragment(R.layout.hello_fragment)
 public class HelloFragment extends Fragment {
 
-	@Inject
-	Bus bus;
+	int counter = 1;
+
+	@Bean
+	OttoBus bus;
 
 	@Click
 	void fragmentButtonClicked() {
-		bus.post(new UpdateTitleEvent("Button clicked"));
+		bus.post(new UpdateTitleEvent("Clicks: " + counter++));
 	}
 }
 ```
