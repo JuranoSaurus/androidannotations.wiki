@@ -22,10 +22,12 @@ The output jar `otto-2.0.0-SNAPSHOT.jar` is located in `projects/libraries/otto`
 
   1. [Add AndroidAnnotations](GettingStarted) to your project.
   2. Add `otto-2.0.0-SNAPSHOT` to your project.
-  3. Use `@Subscribe` and `@Post` annotations to declare the event you want to broker between your components.
-  4. Looking for a working example? Have a look [CleanAndroidCode](https://github.com/pyricau/CleanAndroidCode)!
+  3. Create a `singleton` class for the bus that can be injected with AA using the `@EBean` annotation.  
+  4. Create the event class that will transit through the bus.
+  5. Post a new event to the bus: `bus.post( ...)`
+  6. Use `@Subscribe` annotation to get the published events.
 
-The following code (taken from the CleanAndroidCode) shows you how an `Activity` notifies its `Fragment` that the title has been updated.
+The following code (taken from the [CleanAndroidCode](https://github.com/pyricau/CleanAndroidCode) shows you how an `Activity` notifies its `Fragment` that the title has been updated.
 
 ```java
 // Declare the bus as an enhanced bean
@@ -92,14 +94,6 @@ public class HelloFragment extends Fragment {
 
 ## The `@Subscribe` annotation
 The `@Subscribe` annotation can be used from within the following classes:
-  - [Activity] (Enhance-activities)
-  - [Fragment](Enhance-Fragments)
-  - [Bean] (Enhance-custom-classes)
-  - ??? more 
-
-
-## The `@Post` annotation
-The `@Post` annotation can be used from within the following classes:
   - [Activity] (Enhance-activities)
   - [Fragment](Enhance-Fragments)
   - [Bean] (Enhance-custom-classes)
