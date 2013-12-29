@@ -1,14 +1,14 @@
 > Since AndroidAnnotations **3.0**
 
-**AndroidAnnotations** integrates with [Otto](http://square.github.io/otto/) **2.0-wip**. This version has yet to be released. 
+**AndroidAnnotations** integrates with [Otto](http://square.github.io/otto/) **2.0-wip**. This version has yet to be released. You can follow on [Otto's progress] (https://github.com/square/otto/issues/61). 
 
 You can download a [build here] (http://eeee) or build it yourself: 
-````
+
 git clone https://github.com/square/otto -b2.0-wip
 cd otto 
 mvn clean install -DskipTests
-````
->You can follow [up on that Otto] (https://github.com/square/otto/issues/61) 
+
+>
 
 ## Integrating Otto and AndroidAnnotation
 
