@@ -3,12 +3,12 @@
 * Please read the [[Configuration]] page first
 * Make sure executing ```java -version``` in a prompt shows at least **version 1.6.X**.
 
-There are two scenarios for you to `AndroidAnnotations` from within `Eclipse`: 
+There are two scenarios for you to `AndroidAnnotations` from within `Eclipse`.
 
-# [Eclipse] (Eclipse-Only-Configuration)
+# 1. [Eclipse] (Eclipse-Only-Configuration)
 The dependencies are must be added in the local `libs` folder of your application
 
-# [Eclipse with Ivy] (Eclipse-Ivy-Configuration)
+# 2. [Eclipse with Ivy] (Eclipse-Ivy-Configuration)
 The jar dependencies (included the `android-annotation-api` jar) are declared in an `Ivy file`. 
 
 The jars are retrieved from online repositories (like maven's) along with the source files (if available).
