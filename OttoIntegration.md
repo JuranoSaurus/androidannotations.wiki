@@ -79,8 +79,18 @@ public class HelloFragment extends Fragment {
 The `@Subscribe` annotation can be used from within the following classes:
   - [Activity] (Enhance-activities)
   - [Fragment](Enhance-Fragments)
-  - [Bean] (Enhance-contentproviders)
+  - [Bean] (Enhance-custom-classes)
   - ??? more 
+
+
 ## The `@Post` annotation
+The `@Post` annotation can be used from within the following classes:
+  - [Activity] (Enhance-activities)
+  - [Fragment](Enhance-Fragments)
+  - [Bean] (Enhance-custom-classes)
+  - ??? more 
 
 ## The `@Produce` annotation
+The `@Produce` annotation can be used from within the following classes:
+  - [Bean] (Enhance-custom-classes)
+  - ??? more 
