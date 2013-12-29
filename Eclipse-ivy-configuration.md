@@ -44,11 +44,15 @@ Go to the `build path > libraries` and click the `add library` button.
 Leave the default values: 
 ![Wizard step 2](http://i.imgur.com/AEkxgIW.png)
 
-  4. Resolve the dependencies. 
+  5. Resolve the dependencies. 
 Right click on your project and go to `Ivy > Resolve`. 
 Now ivy is retrieving the dependencies (and the source files if available): the `androidannotations-api` jar is available in the ivy classpath container.
 
 ![Ivy classpath](http://i.imgur.com/FqWjs6u.png)
+
+  6. Export your Ivy classpath in your apk 
+
+![Export your ivy classpath](http://i.imgur.com/r62Qcbm.png)
 
 ## Configure the AA annotation processor
   1. Put `androidannotations-X.X.X.jar` in a different folder, such as `compile-libs`. `androidannotations-X.X.X.jar` **must not go in the `libs` folder**.
