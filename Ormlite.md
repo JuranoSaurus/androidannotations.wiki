@@ -25,6 +25,13 @@ public class MyActivity extends Activity {
 }
 ```
 
+The `@OrmLiteDao` annotation can be used from within the following classes:
+  - [Activity] (Enhance-activities)
+  - [Fragment](Enhance-Fragments)
+  - [Content provider] (Enhance-contentproviders)
+  - [Service] (Enhance-services)
+  - [Application] (Enhancing-the-Application-class)
+
 > Since AndroidAnnotations **3.0**
 
 Before 3.0, only subclasses of `Dao` could be annotated with `@OrmLiteDao`.

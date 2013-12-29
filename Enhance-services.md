@@ -24,6 +24,9 @@ public class MyService extends IntentService {
   @RestService
   MyRestClient myRestClient;
 
+  @OrmLiteDao(helper = DatabaseHelper.class, model = User.class)
+  UserDao userDao;
+
   public MyService() {
       super(MyService.class.getSimpleName());
   }

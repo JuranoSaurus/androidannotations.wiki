@@ -28,7 +28,10 @@ public class MyApplication extends Application {
 
   @RestService
   MyService myService;
- 
+  
+  @OrmLiteDao(helper = DatabaseHelper.class, model = User.class)
+  UserDao userDao;
+
   @Background
   void initSomeStuff() {
     // init some stuff in background

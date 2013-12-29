@@ -68,6 +68,9 @@ public class MyFragment extends Fragment {
 	@SystemService
 	ActivityManager activityManager;
 	
+	@OrmLiteDao(helper = DatabaseHelper.class, model = User.class)
+	UserDao userDao;
+
 	@Click
 	void myButton() {
 	}
