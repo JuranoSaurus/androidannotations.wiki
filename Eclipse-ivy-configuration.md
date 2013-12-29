@@ -60,8 +60,7 @@ Now ivy is retrieving the dependencies (and the source files if available): the 
   3. Go to `Java Compiler > Annotation Processing` and choose `Enable annotation processing`
   4. Go to `Java Compiler > Annotation Processing > Factory Path` and add the processor JAR : `androidannotations-X.X.X.jar`.
   5. Confirm the workspace rebuild
-  6. Go to `Java Build Path > Libraries` and add the API JAR : `androidannotations-X.X.X-api.jar`, unless it's already in the build path (ADT 17 automatically adds JARs that are in the libs folder).
-  7. You can [start using](FirstActivity) **AndroidAnnotations**
+  6. You can [start using](FirstActivity) **AndroidAnnotations**
 
 ## Troubleshooting
 
@@ -72,7 +71,3 @@ Now ivy is retrieving the dependencies (and the source files if available): the 
 * When AndroidAnnotations is activated, You should now see any annotation problem as a regular error marker within the editor and in the _**Problem**_ view.
 
 * Your project name should be identical to the name of the folder containing the project. When importing a project in Eclipse, the project name used is the name of the folder. Since the annotation jar is referenced by `projectName/lib/androidannotations-X.X.X.jar`, you may otherwise encounter errors when coworkers import your project.
-
-* If you get a `java.lang.IllegalArgumentException: already added: Lorg/androidannotations/annotations/AfterInject;` when compiling, please check that you did **not** put the processor jar `androidannotations-X.X.X.jar` in the `libs` folder.
-
-* If you get a `java.lang.NoClassDefFoundError` at runtime, please verify in `project properties > Java Build Path > Order and Export` that `androidannotations-xxx-api.jar` is checked.
