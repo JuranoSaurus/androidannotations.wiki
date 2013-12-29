@@ -1,6 +1,7 @@
 > Since AndroidAnnotations **3.0**
 
 **AndroidAnnotations** integrates with [Otto](http://square.github.io/otto/) **2.0-wip**. 
+
 This version has yet to be released and is developed in a specific [2.0-wip branch] (https://github.com/square/otto/tree/2.0-wip).
 [This ticket] (https://github.com/square/otto/issues/61) tracks Otto's progress on that matter. 
 
