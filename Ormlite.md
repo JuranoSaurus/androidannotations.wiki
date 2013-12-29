@@ -24,6 +24,12 @@ public class MyActivity extends Activity {
 
 }
 ```
+The OrmliteDao annotation can be used in the following context:
+  - [Activity] (Enhance-activities)
+  - [Fragment](Enhance-Fragments)
+  - [Content provider] (Enhance-contentproviders)
+  - [Service] (Enhance-services)
+  - [Application] (Enhancing-the-Application-class)
 
 > Since AndroidAnnotations **3.0**
 
