@@ -15,6 +15,10 @@ buildscript {
     }
 }
 
+repositories {
+    mavenCentral()
+}
+
 apply plugin: 'android'
 apply plugin: 'android-apt'
 def AAVersion = 'XXX'
@@ -26,8 +30,9 @@ dependencies {
 
 apt {
     arguments {
-        // you can set annotation processing options here
-        logLevel TRACE
+        // you can set annotation processing options here, like these commented options:
+        // logLevel 'INFO'
+        // androidManifestFile 'path_to_AndroidManifest_file'
     }
 }
 ```
