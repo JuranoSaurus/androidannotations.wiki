@@ -35,7 +35,24 @@ apt {
         // androidManifestFile 'path_to_AndroidManifest_file'
     }
 }
+
+android {
+    compileSdkVersion 18
+    buildToolsVersion "18.0.1"
+
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src']
+            resources.srcDirs = ['res']
+            res.srcDirs = ['res']
+            assets.srcDirs = ['assets']
+        }
+    }
+}
 ```
+
+**Note:** Don't forget to adjust `android.sourceSets.main` configuration to fit your needs. For example, in IntelliJ source files are in `src/main` folder while in Eclipse there are in `src` folder.
 
 ## AndroidAnnotations Gradle plugin
 
