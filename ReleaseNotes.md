@@ -15,7 +15,6 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 * [#369](https://github.com/excilys/androidannotations/issues/369) Renamed groupId and packages from `com.googlecode.androidannotations` to `org.androidannotations`
 * [#410](https://github.com/excilys/androidannotations/issues/410) The API helpers are generated at compile time if needed instead of being part of the API jar.
-    A vérifier !
 
 ### Main changes and bug fixes
 
