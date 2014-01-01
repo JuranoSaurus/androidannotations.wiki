@@ -5,8 +5,8 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 <h2>Upcoming release: 3.0.1 <a href="#wiki-3.0.1" name="3.0.1">#</a></h2>
 
 * [#837](https://github.com/excilys/androidannotations/issues/837) Bug: Exceptions are logged in the log file but not shown in IDE
-* [#838](https://github.com/excilys/androidannotations/issues/838) Bug: Exceptions are logged in the log file but not shown in IDE
-* [#840](https://github.com/excilys/androidannotations/issues/840) Bug: Handle generic wildcards
+* [#838](https://github.com/excilys/androidannotations/issues/838) Bug: Handle generic wildcards
+* [#840](https://github.com/excilys/androidannotations/issues/840) Bug: Fix default value for boolean AP option
 * [#848](https://github.com/excilys/androidannotations/issues/848) Remove generated Api classes to resolve “Multiple dex files” error in Eclipse
 
 <h2>Latest stable release : 3.0 <a href="#wiki-3.0" name="3.0">#</a></h2>
