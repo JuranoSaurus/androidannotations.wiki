@@ -101,7 +101,6 @@ public interface MyPrefs {
 ```
 ## Using it with a `PreferenceActivity`
 The Android `PreferenceActivity` can edit the values of your shared preferences.
-You need to set the activity to open your shared preferences.
 
 ```java
 @SharedPref()
@@ -118,7 +117,12 @@ public class PrefsActivity extends PreferenceActivity {
 	@Override
 	public void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
+
+                // Using your MyPrefs values 
 		this.getPreferenceManager().setSharedPreferencesName(PREF_NAME);
+
+                // Opening the layout 
 		addPreferencesFromResource(R.xml.prefs);
 	}
+}
 ```
