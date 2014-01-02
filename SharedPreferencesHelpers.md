@@ -99,7 +99,7 @@ Therefore, if a single shared preference is needed for the interface defined, _i
 public interface MyPrefs {
 ...
 ```
-## Editing the preference with a `PreferenceActivity`
+## Using it with a `PreferenceActivity`
 The Android `PreferenceActivity` can edit the values of your shared preferences.
 You need to set the activity to open your shared preferences.
 
@@ -108,7 +108,7 @@ You need to set the activity to open your shared preferences.
 public interface MyPrefs {
 ...
 }
-````
+```
 
 ```java
 public class PrefsActivity extends PreferenceActivity {
@@ -121,4 +121,4 @@ public class PrefsActivity extends PreferenceActivity {
 		this.getPreferenceManager().setSharedPreferencesName(PREF_NAME);
 		addPreferencesFromResource(R.xml.prefs);
 	}
-````
+```
