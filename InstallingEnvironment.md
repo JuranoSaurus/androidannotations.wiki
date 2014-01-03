@@ -5,7 +5,7 @@ Developing an AnnotationProcessor is not something very common, but hopefully we
 ## Installing the environment
 
   * Install [Git](http://git-scm.com/)
-  * Install [Maven](http://maven.apache.org/download.html)
+  * Install [Maven < 3.1](http://maven.apache.org/download.cgi#Maven_3.0.5)
   * Install [Eclipse Juno](http://www.eclipse.org/downloads/)
   * Install the [latest version](http://developer.android.com/sdk/installing.html) of the **Android SDK** and the **Android Eclipse Plugin** (ADT)
   * Install the latest version of the **m2e-android** and **m2e** plugins:
