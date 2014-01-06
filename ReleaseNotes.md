@@ -11,6 +11,8 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 <h2>Latest stable release : 3.0 <a href="#wiki-3.0" name="3.0">#</a></h2>
 
+Released on December 27, 2013
+
 ### Important: Non backward compatible changes
 
 * [#369](https://github.com/excilys/androidannotations/issues/369) Renamed groupId and packages from `com.googlecode.androidannotations` to `org.androidannotations`
@@ -102,6 +104,8 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 
 <h2>2.7.1 <a href="#wiki-2.7.1" name="2.7.1">#</a></h2>
+
+Released on March 04, 2013
 
 ### Bug fixes
 
