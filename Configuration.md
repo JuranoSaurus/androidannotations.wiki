@@ -20,6 +20,13 @@ Depending on your IDE and build tool, the configuration instructions may change.
 * [[Customize|CustomizeAnnotationProcessing]] annotation processing
 * [[Start using|FirstActivity]] AndroidAnnotations
 
+## Gradle
+
+* Configure your [[Gradle|Building-Project-Gradle]]
+* Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
+* [[Customize|CustomizeAnnotationProcessing]] annotation processing
+* [[Start using|FirstActivity]] AndroidAnnotations
+
 ## Ant
 
 * [[Download]] AndroidAnnotations
@@ -30,7 +37,6 @@ Depending on your IDE and build tool, the configuration instructions may change.
 
 ## Others
 
-* Building with AndroidAnnotations and [[Gradle|Building-Project-Gradle]]
 * Using AndroidAnnotations within [[NetBeans|NetBeans]]
 
 [![Supported by eBusiness Information](img/supportedbylogo.png)](http://www.ebusinessinformation.fr)
