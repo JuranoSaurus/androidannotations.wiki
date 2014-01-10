@@ -1,6 +1,10 @@
 ## Annotation processor Gradle plugin
 
-You can use the [android-apt](https://bitbucket.org/hvisser/android-apt) Gradle plugin to launch AndroidAnnotation processing. Here is a quick example of how to use it :
+> Preferred way
+
+You can use the [android-apt](https://bitbucket.org/hvisser/android-apt) Gradle plugin to launch AndroidAnnotation processing.
+
+Here is a quick working sample:
 
 ```groovy
 buildscript {
@@ -30,9 +34,15 @@ dependencies {
 
 apt {
     arguments {
-        // you can set annotation processing options here, like these commented options:
+        androidManifestFile variant.processResources.manifestFile 
+        resourcePackageName 'com.myproject.package'
+
+        // If you're using Android NBS flavors you should use the following line instead of hard-coded packageName
+        // resourcePackageName android.defaultConfig.packageName
+
+        // You can set optional annotation processing options here, like these commented options:
         // logLevel 'INFO'
-        // androidManifestFile 'path_to_AndroidManifest_file'
+        // logFile '/var/log/aa.log'
     }
 }
 
@@ -55,6 +65,8 @@ android {
 **Note:** Don't forget to adjust `android.sourceSets.main` configuration to fit your needs. For example, in IntelliJ source files are in `src/main` folder while in Eclipse there are in `src` folder.
 
 ## AndroidAnnotations Gradle plugin
+
+> Deprecated
 
 There is also a [Gradle AndroidAnnotations Plugin](https://github.com/ealden/gradle-androidannotations-plugin) to use **AndroidAnnotations** in Gradle project. This plugin generates output files based on annotations on compile; it also configures IDEA projects to use **AndroidAnnotations**.
 
