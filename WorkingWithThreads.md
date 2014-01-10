@@ -96,3 +96,18 @@ If you need to add a delay before a method is run on the UI Thread, you can use 
 void doInUiThreadAfterTwoSeconds() {
 }
 ```
+
+### Propagation
+
+Prior to 3.0, `@Thread` annotated method calls was always added in the handler execution queue to ensure that execution was done in Ui thread. Since 3.0, we kept the same behavior for compatibility purpose.
+
+But, if you want to optimize UiThread calls, you may want to change `propagation` value to `REUSE`. In this configuration, the code will make a direct call to the method if current thread is already Ui thread. If not, we're falling back to handler call.
+
+If you need to add a delay before a method is run on the UI Thread, you can use the `delay` parameter:
+```java
+@UiThread(propagation = Propagation.REUSE)
+void runInSameThreadIfOnUiThread() {
+}
+```
+
+**Note**: If combined with delay, propagation will be ignored and the call will always be posted in handler execution queue.
