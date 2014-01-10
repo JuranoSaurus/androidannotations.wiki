@@ -29,7 +29,7 @@ This page is addressed to **AndroidAnnotations** developers. It documents the st
 
 ## Releasing
 
-  * To create a new release, simply enter the following commands, after replacing `<release-ver>` (e.g. **2.0**) and `<next-dev-ver>` (e.g **2.1**) with the good values. 
+  * To create a new release, simply enter the following commands, after replacing `<release-ver>` (e.g. **2.0**) and `<next-dev-ver>` (e.g **2.1-SNAPSHOT**) with the good values. 
 ```
 git checkout develop
 git pull
