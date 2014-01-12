@@ -2,14 +2,37 @@ Thanks a lot to all the [contributors](https://github.com/excilys/androidannotat
 
 Releases are available as [standalone jars](Download) or via [Maven](Building-Project-Maven-Eclipse).
 
-<h2>Upcoming release: 3.0.1 <a href="#wiki-3.0.1" name="3.0.1">#</a></h2>
+<h2>Upcoming release: 3.1 <a href="#wiki-3.1" name="3.1">#</a></h2>
 
-* [#837](https://github.com/excilys/androidannotations/issues/837) Bug: Exceptions are logged in the log file but not shown in IDE
-* [#838](https://github.com/excilys/androidannotations/issues/838) Bug: Handle generic wildcards
-* [#840](https://github.com/excilys/androidannotations/issues/840) Bug: Fix default value for boolean AP option
+See [opened issues](https://github.com/excilys/androidannotations/issues?milestone=9) to have a preview of the future release.
+
+<h2>Latest stable release : 3.0.1 <a href="#wiki-3.0.1" name="3.0.1">#</a></h2>
+
+Released on January 12, 2014
+
+### Minor changes
+
+* [#838](https://github.com/excilys/androidannotations/issues/838) Handle generic wildcards on method parameters
 * [#848](https://github.com/excilys/androidannotations/issues/848) Remove generated Api classes to resolve “Multiple dex files” error in Eclipse
+* [#853](https://github.com/excilys/androidannotations/issues/853) Clean error messages in IDE
+* [#862](https://github.com/excilys/androidannotations/issues/862) Handle named generics on methods
+* [#869](https://github.com/excilys/androidannotations/issues/869) [#871](https://github.com/excilys/androidannotations/issues/871) [#874](https://github.com/excilys/androidannotations/issues/874) Update wiki and javadocs
 
-<h2>Latest stable release : 3.0 <a href="#wiki-3.0" name="3.0">#</a></h2>
+### Bug fixes
+
+* [#837](https://github.com/excilys/androidannotations/issues/837) Bug: Some exceptions were logged in the log file but not shown in IDE
+* [#840](https://github.com/excilys/androidannotations/issues/840) Bug: Fix default value for boolean AP option
+* [#856](https://github.com/excilys/androidannotations/issues/856) Bug: NPE when @SetsCookie is used but cookie was not set by the server
+* [#867](https://github.com/excilys/androidannotations/issues/867) Bug: Generics classes wasn't handled properly
+* [#870](https://github.com/excilys/androidannotations/issues/870) Bug: ClassCastException when using the @Trace on onCreate()
+
+### Contributors
+
+* Damien Villeneuve: [@DayS](https://github.com/excilys/androidannotations/commits?author=DayS)
+* Drozdov Artyom: [@Artyomcool](https://github.com/excilys/androidannotations/commits?author=Artyomcool)
+
+
+<h2>3.0 <a href="#wiki-3.0" name="3.0">#</a></h2>
 
 Released on December 27, 2013
 
@@ -82,7 +105,7 @@ Released on December 27, 2013
 
 ### Contributors
 
-* Damien Villeneuve [@DayS](https://github.com/excilys/androidannotations/commits?author=DayS)
+* Damien Villeneuve: [@DayS](https://github.com/excilys/androidannotations/commits?author=DayS)
 * Pierre-Yves Ricau: [@pyricau](https://github.com/excilys/androidannotations/commits?author=pyricau)
 * Mathieu Boniface: [@matboniface](https://github.com/excilys/androidannotations/commits?author=matboniface)
 * Illia Bershadskyi: [@Bersh](https://github.com/excilys/androidannotations/commits?author=Bersh)
