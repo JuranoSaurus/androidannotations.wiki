@@ -21,6 +21,7 @@ buildscript {
 
 repositories {
     mavenCentral()
+    mavenLocal()
 }
 
 apply plugin: 'android'
@@ -49,6 +50,11 @@ apt {
 android {
     compileSdkVersion 18
     buildToolsVersion "18.0.1"
+
+    defaultConfig {
+        minSdkVersion 9
+        targetSdkVersion 18
+    }
 
     sourceSets {
         main {
