@@ -47,7 +47,7 @@ public class MyService extends IntentService {
 
 You can start an enhances service via the inner Builder :
 ```java
-MyService.intent(getApplication()).start();
+MyService_.intent(getApplication()).start();
 ```
 
 > Since AndroidAnnotations **3.0**
