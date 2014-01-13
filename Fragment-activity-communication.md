@@ -31,7 +31,7 @@ public class MainActivity extends Activity {
 
 	@AfterInject
 	void initInject() {
-                // You can do custom member initialization here
+		// You can do custom member initialization here
 		param2 = new Bundle();
 		param2.putString("are we", "done?");
 	}
@@ -55,7 +55,7 @@ public class MainFragment extends Fragment {
 	MyBean bean;
 
 	@Shared
-        String isNotSharedByActivity ; 
+	String isNotSharedByActivity ; 
 
 	@Shared
 	int someInt = 42;
@@ -67,9 +67,11 @@ public class MainFragment extends Fragment {
 }
 
 ````
+## Shared member assignment
+
 The fragment shared members must have the **exact same name** (and assignable types, of course) as the ones that the activity shares.
 
-The fragment shared members are initialized just before the `@AfterViews` *callback*. They **won't be** initialized in time for the `@AfterInject` *callback*.
+The fragment shared members are initialized just before the `@AfterViews` callback. They **won't be** initialized in time for the `@AfterInject` callback.
 
 If the parent activity doesn't share any member, the fragment shared members are left untouched.
 
@@ -85,7 +87,7 @@ Shared member of primitive types (`int`, `boolean`...) and or immutable types (`
 
 ## Memory management and fragment recycling
 
-Sharing object instances between objects with [different lifecycles] (http://developer.android.com/guide/components/fragments.html#Creating) may create memory leaks. 
-Also fragments can be reused once they have been removed from the current layout.
+Fragments can be reused once they have been removed from the current layout.
+Also sharing object instances between objects with [different lifecycles] (http://developer.android.com/guide/components/fragments.html#Creating) may create memory leaks. 
 
 For those reasons, all fragment shared members will be reset to `null` when the fragment is destroyed (`onDestroyView()` event), *whether the parent activity shares members or not*.
