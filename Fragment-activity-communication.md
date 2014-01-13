@@ -67,7 +67,7 @@ public class MainFragment extends Fragment {
 }
 
 ````
-## Shared member assignment
+## Shared members assignment
 
 The fragment shared members must have the **exact same name** (and assignable types, of course) as the ones that the activity shares.
 
