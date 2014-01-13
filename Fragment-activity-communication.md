@@ -1,7 +1,7 @@
 > Since AndroidAnnotations 3.1
 
 ## Introduction
-The `@Shared` and `@Share` annotations enable an `Activity` share complex objects with its `Fragment`.
+The `@Shared` and `@Share` annotations enable an `Activity` to share complex objects with its `Fragment`.
 
 The activity annotates with `@Share` the members that will be exposed to its children fragments.
 The matching member of the fragment that is annotated with `@Shared` will then reference the activity shared member.
