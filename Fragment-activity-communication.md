@@ -81,7 +81,7 @@ The member 'isNotSharedByActivity' is not declared by the activity 'MainActivity
 
 ## Primitive types and immutable objects
  
-Shared member of primitive types (`int`, `boolean`...) and shared immutable objects (`String`, `Integer`...) will be successfully initialized with the parent activity values **but** any subsequent modifications won't be passed on (as you might have expected).
+Shared member of primitive types (`int`, `boolean`...) and or immutable types (`String`, `Integer`...) will be successfully initialized with the parent activity values **but** any subsequent modifications won't be passed on (as you might have expected).
 
 ## Memory management and fragment recycling
 
