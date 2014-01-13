@@ -1,12 +1,12 @@
 > Since AndroidAnnotations 3.1
 
 ## Introduction
-The `@Shared` and `@Share` annotations ease the sharing of complex objects between a `Fragment` and its container `Activity`.
+The `@Shared` and `@Share` annotations enable an `Activity` share complex objects with its `Fragment`.
 
 The activity annotates with `@Share` the members that will be exposed to its children fragments.
 The matching member of the fragment that is annotated with `@Shared` will then reference the activity shared member.
 
-Those annotations let fragment have access to objects that live within the [activity lifecycle](http://developer.android.com/guide/components/activities.html#Lifecycle) like `SQLiteOpenHelper`.
+Those annotations let fragments have access to objects that live within the [activity lifecycle](http://developer.android.com/guide/components/activities.html#Lifecycle) like `SQLiteOpenHelper`.
 
 ## Sample
 
@@ -81,7 +81,7 @@ The member 'isNotSharedByActivity' is not declared by the activity 'MainActivity
 
 ## Primitive types and immutable objects
  
-Shared member of primitive types (`int`, 'boolean`...) and shared immutable objects ('String`, 'Integer`...) will be successfully initialized with the parent activity values *but* any subsequent modifications won't be passed on.
+Shared member of primitive types (`int`, `boolean`...) and shared immutable objects (`String`, `Integer`...) will be successfully initialized with the parent activity values **but** any subsequent modifications won't be passed on (as you might have expected).
 
 ## Memory management and fragment recycling
 
