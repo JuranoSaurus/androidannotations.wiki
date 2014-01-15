@@ -24,7 +24,7 @@ public class MyIntentService extends IntentService {
 }
 ```
 
-You can start an enhances activity via the inner Builder :
+You can start an enhanced IntentService via the inner Builder :
 ```java
 MyIntentService.intent(getApplication()) //
 	.myAction("test") //
