@@ -58,17 +58,17 @@ android {
 
     sourceSets {
         main {
-            manifest.srcFile 'AndroidManifest.xml'
-            java.srcDirs = ['src']
-            resources.srcDirs = ['res']
-            res.srcDirs = ['res']
-            assets.srcDirs = ['assets']
+            manifest.srcFile 'src/main/AndroidManifest.xml'
+            java.srcDirs = ['src/main/java', 'GENERATED_FOLDER']
+            resources.srcDirs = ['src/main/resources']
+            res.srcDirs = ['src/main/res']
+            assets.srcDirs = ['src/main/assets']
         }
     }
 }
 ```
 
-**Note:** Don't forget to adjust `android.sourceSets.main` configuration to fit your needs. For example, in IntelliJ source files are in `src/main` folder while in Eclipse there are in `src` folder.
+**Note:** Don't forget to adjust `android.sourceSets.main` configuration to fit your needs. For example, in IntelliJ source files are in `src/main` folder while in Eclipse there are in `src` folder. You should also specify the folder where the generated classes will be written.
 
 ## AndroidAnnotations Gradle plugin
 
