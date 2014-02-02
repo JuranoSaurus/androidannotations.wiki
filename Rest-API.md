@@ -77,6 +77,51 @@ For example, this can be used to log each request or to handle custom authentica
 
 Before this version you can manualy add interceptors into RestTemplate instance by adding a `getRestTemplate` method in your interface. [[More information|Rest-API#resttemplate]] about this on this page.
 
+## Error handler
+
+> Since AndroidAnnotations **3.0**
+
+By default, if an api call fails for any reason, an exception is thrown. Managing general exceptions like ```service unavailable``` or ```bad request``` for every call can be really tedious. Not doing it would make your app crash for all unexpected error. It's a good practice to override the default behavior, and this is done using a ```RestErrorHandler```.
+
+
+Implement your RestErrorHandler (it doesn't have to be an ```@EBean```).
+
+```java
+import org.androidannotations.api.rest.RestErrorHandler;
+
+@EBean
+public class MyErrorHandler implements RestErrorHandler {
+    @Override
+    public void onRestClientExceptionThrown(RestClientException e) {
+        // Do whatever you want here.
+    }
+}
+```
+
+Make sure your rest client interface extends ```RestClientErrorHandling```.
+
+```java
+@Rest
+public interface MyRestClient extends RestClientErrorHandling {
+    ...
+}
+```
+
+Then set the error handler where you use your rest client.
+
+```java
+@RestService
+MyRestClient myRestClient;
+
+@Bean
+MyErrorHandler myErrorHandler;
+
+@AfterInject
+void afterInject() {
+    myRestClient.setRestErrorHandler(myErrorHandler);
+}
+```
+
 # Add REST API methods
 
 ## Notes
