@@ -13,13 +13,13 @@ Add the following dependencies:
 	<dependency>
 		<groupId>org.androidannotations</groupId>
 		<artifactId>androidannotations</artifactId>
-		<version>3.0</version>
+		<version>3.0.1</version>
 		<scope>provided</scope>
 	</dependency>
 	<dependency>
 		<groupId>org.androidannotations</groupId>
 		<artifactId>androidannotations-api</artifactId>
-		<version>3.0</version>
+		<version>3.0.1</version>
 	</dependency>
 </dependencies>
 ```
