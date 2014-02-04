@@ -26,6 +26,8 @@
 
   * [I updated to ADT 22 and my classes aren't found at runtime](#wiki-adt22)
 
+  * [I updated to AA 3.0+ and I now have an "Invalid Package File" error](#wiki-invalidPackageFile)
+
 ## General Answers
 
 ### <a href="#wiki-perf-impact" name="perf-impact">Q</a> Does **AndroidAnnotations** have any perf impact?
@@ -149,5 +151,11 @@ Replace the build command `org.eclipse.ajdt.core.ajbuilder` to `org.eclipse.jdt.
 
 Since ADT 22, there are some [important changes](http://developer.android.com/tools/sdk/tools-notes.html) like a new "Android Private Librairies" in the build path which is unchecked by default. So AA-API appeared to be missing. Just check this case and everything should works.
 See issue [#592](https://github.com/excilys/androidannotations/issues/592) for more details.
+
+↑[Back to top](#wiki-tech-questions)
+
+### <a href="#wiki-invalidPackageFile" name="invalidPackageFile">Q</a> I updated to AA 3.0+ and I now have an "Invalid Package File" error
+
+This is a known issue of Dalvik due to the way it manage multiple interfaces inheritance. [An issue has been opened](https://code.google.com/p/android/issues/detail?id=22586) about this. You may have a class which implements too many interfaces. As said in the issue [#903](https://github.com/excilys/androidannotations/issues/903), AA 3.0+ add two extra interfaces on the generated class this bug may be thrown with no visible reason because of this. Sadly, we can't do much about this as we need theses extra interfaces to properly handle layout injection.
 
 ↑[Back to top](#wiki-tech-questions)
