@@ -102,6 +102,12 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@Options|Rest API#options]]
 * [[@Head|Rest API#head]]
 * [[@Accept|Rest API#accept]]
+* [[@RequiresHeader|Rest API#requiresheader--setheader--getheader]]
+* [[@RequiresCookie|Rest API#requirescookie--setcookie--getcookie]]
+* [[@RequiresCookieInUrl|Rest API#requirescookieinurl]]
+* [[@RequiresAuthentication|Rest API#requiresauthentication--setauthentication--sethttpbasicauth]]
+* [[@SetsCookie|Rest API#setscookie]]
+* [[@RequiresCookieInUrl|Rest API#requirescookieinurl]]
 
 ## Typesafe SharedPreferences
 
