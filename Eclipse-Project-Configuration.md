@@ -3,35 +3,20 @@
 * Please read the [[Configuration]] page first
 * Make sure executing ```java -version``` in a prompt shows at least **version 1.6.X**.
 
-## Configuring Eclipse
+There are two scenarios for you to `AndroidAnnotations` from within `Eclipse`.
 
-Please note that there are two important JARs in AndroidAnnotations:
+# 1. [Eclipse] (Eclipse-Only-Configuration)
+The dependencies are must be added in the local `libs` folder of your application
 
-* `androidannotations-X.X.X-api.jar` is the API JAR, it must be in your build path and will be part of the final APK
-* `androidannotations-X.X.X.jar` is the processor JAR, it is only needed at compile time, and must be in the compiler classpath.
+# 2. [Eclipse with Ivy] (Eclipse-Ivy-Configuration)
+The jar dependencies (included the `android-annotation-api` jar) are declared in an `Ivy file`. 
 
-### Steps
+The jars are retrieved from online repositories (like maven's) along with the source files (if available).
+Any subsequent dependency can be added with the help of [mvnrepository] (mvnrepository.com/artifact/org.androidannotations/androidannotations-api/).
 
-  1. Put `androidannotations-X.X.X-api.jar` in the `libs` folder
-  2. Put `androidannotations-X.X.X.jar` in a different folder, such as `compile-libs`. `androidannotations-X.X.X.jar` **must not go in the `libs` folder**.
-  3. Right-click on your project, choose "Properties"
-  4. Go to `Java Compiler` and make sure that `Compiler compliance level` is set to *1.6*, otherwise the processor won't be activated
-  5. Go to `Java Compiler > Annotation Processing` and choose `Enable annotation processing`
-  6. Go to `Java Compiler > Annotation Processing > Factory Path` and add the processor JAR : `androidannotations-X.X.X.jar`.
-  7. Confirm the workspace rebuild
-  8. Go to `Java Build Path > Libraries` and add the API JAR : `androidannotations-X.X.X-api.jar`, unless it's already in the build path (ADT 17 automatically adds JARs that are in the libs folder).
-  9. You can [start using](FirstActivity) **AndroidAnnotations**
+A complete tutorial about ivy is also [available] (http://ant.apache.org/ivy/history/latest-milestone/tutorial/start.html) .
 
-## Troubleshooting
+**Note:** This scenario requires the [`ivy-ide` plugin] (http://ant.apache.org/ivy/ivyde/screenshots.html) for Eclipse.
 
-* To check that AndroidAnnotations is activated, you should see AndroidAnnotations logs in the Eclipse **Error Log** (`Window > Show View > Error Log`) as soon as you save a file. If you do not see any log here, then it means AndroidAnnotations isn't activated yet.
+![Ivy screenshot](http://ant.apache.org/ivy/ivyde/history/latest-milestone/images/cp_node.jpg)
 
-* If AndroidAnnotations isn't activated, this may be a Java version problem. You should check that `eclipse.ini` doesn't contain `-Dosgi.requiredJavaVersion=1.5`, and otherwise change it to `-Dosgi.requiredJavaVersion=1.6`.
-
-* When AndroidAnnotations is activated, You should now see any annotation problem as a regular error marker within the editor and in the _**Problem**_ view.
-
-* Your project name should be identical to the name of the folder containing the project. When importing a project in Eclipse, the project name used is the name of the folder. Since the annotation jar is referenced by `projectName/lib/androidannotations-X.X.X.jar`, you may otherwise encounter errors when coworkers import your project.
-
-* If you get a `java.lang.IllegalArgumentException: already added: Lcom/googlecode/androidannotations/annotations/AfterInject;` when compiling, please check that you did **not** put the processor jar `androidannotations-X.X.X.jar` in the `libs` folder.
-
-* If you get a `java.lang.NoClassDefFoundError` at runtime, please verify in `project properties > Java Build Path > Order and Export` that `androidannotations-xxx-api.jar` is checked.
