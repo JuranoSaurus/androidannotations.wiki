@@ -24,7 +24,7 @@ public class MyReceiver extends BroadcastReceiver {
 }
 ```
 ## The @Receiver annotation
-You can use the enhanced receiver by code using the @Receiver annotation, to register it programmatically for example(instead of using the manifest).
+You can use the enhanced receiver by code using the `@Receiver` annotation, to register it programmatically for example(instead of using the manifest).
 
 ````java
   @Receiver
