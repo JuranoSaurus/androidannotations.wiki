@@ -23,3 +23,16 @@ public class MyReceiver extends BroadcastReceiver {
   
 }
 ```
+## The @Receiver annotation
+You can use the enhanced receiver by code using the @Receiver annotation, to register it programmatically for example(instead of using the manifest).
+
+````java
+  @Receiver
+  ModuleDownloadedReceiver receiver ;
+
+  private void registerReceiver() {
+    IntentFilter filter = new IntentFilter();
+    filter.addAction("android.intent.action.DOWNLOAD_COMPLETE");
+    context.registerReceiver(receiver, filter);
+  }
+````
