@@ -31,6 +31,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@RootContext|Enhance custom classes]]
 * [[@SystemService|SystemServices]]
 * [[@ViewById|Injecting-Views]]
+* [[@Receiver|Enhance-broadcastreceivers#the-receiver-annotation]]
 
 ## Event binding
 
