@@ -32,7 +32,7 @@ public class MyActivity extends Activity {
 }
 ```
 
-Note that you can use the intent builder to pass extra values.
+Note that you can use the [intent builder](HowItWorks#intent-builder) to pass extra values.
 ```java
 MyActivity_.intent().myMessage("hello").start() ;
 ```
