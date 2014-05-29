@@ -24,7 +24,7 @@ public class MyReceiver extends BroadcastReceiver {
 }
 ```
 ## The @Receiver annotation
-Your activity/fragment/service can subscribe to event using the `@Receiver` annotations, instead of declaring a [`BroadcastReceiver`](http://developer.android.com/reference/android/content/BroadcastReceiver.html). 
+Your activity/fragment/service can be notified of intents using the `@Receiver` annotations, instead of declaring a [`BroadcastReceiver`](http://developer.android.com/reference/android/content/BroadcastReceiver.html). 
 
 ````java
 @EActivity
