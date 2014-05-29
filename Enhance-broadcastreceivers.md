@@ -23,7 +23,7 @@ public class MyReceiver extends BroadcastReceiver {
   
 }
 ```
-## The @Receiver annotation
+### The @Receiver annotation
 Your activity/fragment/service can subscribe to event using the `@Receiver` annotations, instead of declaring a [`BroadcastReceiver`](http://developer.android.com/reference/android/content/BroadcastReceiver.html). 
 
 ````java
@@ -37,5 +37,5 @@ public class ActivityWithValidReceiver extends Activity {
 }
 ````
 
-More information about the [@Receiver annotation](Receiving-broadcast)
+More information about the [@Receiver annotation](Receiving-broadcast).
 > Since AndroidAnnotations **3.1**
