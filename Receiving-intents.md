@@ -1,6 +1,6 @@
 > Since AndroidAnnotations **3.1**
 
-The `@Receiver` let your code be notified of intents without having to declare and register a [`BroadcastReceiver`](http://developer.android.com/reference/android/content/BroadcastReceiver.html). 
+The `@Receiver` annotation let your code be notified of intents without having to manually declare and register a [`BroadcastReceiver`](http://developer.android.com/reference/android/content/BroadcastReceiver.html). 
 
 ````java
 @EActivity
@@ -8,7 +8,7 @@ public class ActivityWithValidReceiver extends Activity {
 
   @Receiver(actions = "org.androidannotations.ACTION_1")
   protected void onAction1() {
-
+    // Will be called when an org.androidannotations.ACTION_1 intent is sent.
   }
 }
 ````
