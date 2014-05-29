@@ -1,6 +1,6 @@
 > Since AndroidAnnotations **3.1**
 
-The `@Receiver` annotation let your code be notified of intents without having to manually declare and register a [`BroadcastReceiver`](http://developer.android.com/reference/android/content/BroadcastReceiver.html). 
+The `@Receiver` annotation notifies your code about intents without having to manually declare and register a [`BroadcastReceiver`](http://developer.android.com/reference/android/content/BroadcastReceiver.html). 
 
 ````java
 @EActivity
