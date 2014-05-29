@@ -14,7 +14,7 @@ public class MyActivity extends Activity {
 }
 ````
 
-The `@Receiver` supports [activities](Enhance-activities), [fragments](Enhance-Fragments) and [services](Enhance-services).
+The `@Receiver` annotation supports [activities](Enhance-activities), [fragments](Enhance-Fragments) and [services](Enhance-services).
 
 ## Registration
 The annotation creates and registers programmatically a `BroadcastReceiver` during the lifecycle of the parent class (Activity, Fragment or Service) according to the `registerAt` optional parameter.
