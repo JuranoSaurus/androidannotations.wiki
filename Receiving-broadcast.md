@@ -23,6 +23,5 @@ The annotation creates and registers programmatically a BroadcastReceiver. The r
 * **OnResumeOnPause**
 * **OnStartOnStop**
 
-### 
+### Local broadcasting
 
-More information about the [@Receiver annotation](Receiving-broadcast).
