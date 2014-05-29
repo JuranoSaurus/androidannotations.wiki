@@ -17,7 +17,56 @@ public class MyActivity extends Activity {
 The `@Receiver` annotation supports [activities](Enhance-activities), [fragments](Enhance-Fragments) and [services](Enhance-services).
 
 ## Registration
-The annotation creates and registers programmatically a `BroadcastReceiver` during the lifecycle of the parent class (Activity, Fragment or Service) according to the `registerAt` optional parameter.
+The annotation creates and registers programmatically a `BroadcastReceiver` during the lifecycle of the parent class (Activity, Fragment or Service).
+
+The `registerAt` optional parameter specifies when the registration and the deregistration occur.
+The default value for `registerAt` is **OnCreateOnDestroy**. 
+
+The following table lists the values for `registerAt`, when the registration/deregisration take place and indicates for which parent class   
+<table>
+    <tr>
+        <th></th>
+        <th>Register</th>
+        <th>Unregister</th>
+        <th>Activity</th>
+        <th>Fragment</th>
+        <th>Service</th>
+    </tr>
+    <tr>
+        <th>OnCreateOnDestroy</th>
+        <td>onCreate</td>
+        <td>onDestroy</td>
+        <td>x</td>
+        <td>x</td>
+        <td>x</td>
+    </tr>	
+    <tr>
+        <th>OnStartOnStop</th>
+        <td>onStart</td>
+        <td>onStop</td>
+        <td>x</td>
+        <td>x</td>
+        <td></td>
+    </tr>		
+    <tr>
+        <th>OnResumeOnPause</th>
+        <td>onResume</td>
+        <td>onPause</td>
+        <td>x</td>
+        <td>x</td>
+        <td></td>
+    </tr>	
+    <tr>
+        <th>OnAttachOnDetach</th>
+        <td>onAttach</td>
+        <td>onDetach</td>
+        <td></td>
+        <td>x</td>
+        <td></td>
+    </tr>
+</table>
+
+
 
 ````java
 @EFragment
@@ -41,50 +90,6 @@ public class MyFragment extends Fragment {
 
 }
 ````
-
-<table>
-    <tr>
-        <th></th>
-        <th>Register</th>
-        <th>Unregister</th>
-        <th>Activity</th>
-        <th>Fragment</th>
-        <th>Service</th>
-    </tr>
-    <tr>
-        <th>OnCreateOnDestroy</th>
-        <td>onCreate</td>
-        <td>onDestroy</td>
-        <td>x</td>
-        <td>x</td>
-        <td>x</td>
-    </tr>	
-    <tr>
-        <th>OnAttachOnDetach</th>
-        <td>onAttach</td>
-        <td>onDetach</td>
-        <td></td>
-        <td>x</td>
-        <td></td>
-    </tr>
-    <tr>
-        <th>OnResumeOnPause</th>
-        <td>onResume</td>
-        <td>onPause</td>
-        <td>x</td>
-        <td>x</td>
-        <td></td>
-    </tr>	
-    <tr>
-        <th>OnStartOnStop</th>
-        <td>onStart</td>
-        <td>onStop</td>
-        <td>x</td>
-        <td>x</td>
-        <td></td>
-    </tr>		
-</table>
-
 ## Local broadcasting
 The optional parameter `local` registers the BroadcastReceiver [locally](http://developer.android.com/reference/android/content/BroadcastReceiver.html#Security) using [`LocalBroadcastManager`](http://developer.android.com/reference/android/support/v4/content/LocalBroadcastManager.html) instead of the parent context (Activity, Fragment or Service).
 
