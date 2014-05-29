@@ -10,17 +10,18 @@ public class ActivityWithValidReceiver extends Activity {
   protected void onAction1() {
     // Will be called when an org.androidannotations.ACTION_1 intent is sent.
   }
+
 }
 ````
 
 The `@Receiver` supports [activities](Enhance-activities), [fragments](Enhance-Fragments) and [services](Enhance-services).
 
 ## Registration
-The annotation creates and registers programmatically a BroadcastReceiver during the lifecycle of the the parent class (Activity, Fragment or Service) according to the `registerAt` optional parameter.
+The annotation creates and registers programmatically a `BroadcastReceiver` during the lifecycle of the parent class (Activity, Fragment or Service) according to the `registerAt` optional parameter.
 
 ````java
 @EFragment
-public class FragmentWithValidReceiver extends Fragment {
+public class MyFragment extends Fragment {
 
   @Receiver(actions = "org.androidannotations.ACTION_1")
   protected void onAction1RegisteredOnCreateOnDestroy() {
@@ -37,6 +38,7 @@ public class FragmentWithValidReceiver extends Fragment {
   @Receiver(actions = "org.androidannotations.ACTION_4", registerAt = Receiver.RegisterAt.OnResumeOnPause)
   protected void action4RegisteredOnResumeOnPause(Intent intent) {
   }
+
 }
 ````
 
@@ -51,7 +53,7 @@ The optional parameter `local` register the BroadcastReceiver [locally](http://d
 
 ````java
 @EService
-public class ServiceWithValidReceiver extends Service {
+public class MyService extends Service {
 
   @Receiver(actions = "org.androidannotations.ACTION_1", local = true)
   protected void onAction1OnCreate() {  
@@ -61,5 +63,6 @@ public class ServiceWithValidReceiver extends Service {
   public IBinder onBind(Intent intent) {
     return null;
   }
+
 }
 ````
