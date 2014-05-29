@@ -42,6 +42,33 @@ public class MyFragment extends Fragment {
 }
 ````
 
+<table>
+    <tr>
+        <th></th>
+        <th>Register</th>
+        <th>Unregister</th>
+        <th>Activity</th>
+        <th>Fragment</th>
+        <th>Service</th>
+    </tr>
+    <tr>
+        <th>OnCreateOnDestroy</th>
+        <td>onCreate</td>
+        <td>onDestroy</td>
+        <td>x</td>
+        <td>x</td>
+        <td>x</td>
+    </tr>	
+    <tr>
+        <th>OnAttachOnDetach</th>
+        <td>onAttach</td>
+        <td>onDetach</td>
+        <td></td>
+        <td>x</td>
+        <td></td>
+    </tr>	
+</table>
+
 The registration may occur at: 
 * **OnCreateOnDestroy** (default)  
 * **OnAttachOnDetach**
