@@ -70,7 +70,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@OnActivityResult|OnActivityResult]]
 * [[@HierarchyViewerSupport|HierarchyViewerSupport]]
 * [[@ServiceAction|Enhance IntentServices]]
-* [[@Receiver|Receiving-broadcast]]
+* [[@Receiver|Receiving-intents]]
 
 ## Resource injection
 
