@@ -66,14 +66,24 @@ public class MyFragment extends Fragment {
         <td></td>
         <td>x</td>
         <td></td>
+    </tr>
+    <tr>
+        <th>OnResumeOnPause</th>
+        <td>onResume</td>
+        <td>onPause</td>
+        <td>x</td>
+        <td>x</td>
+        <td></td>
     </tr>	
+    <tr>
+        <th>OnStartOnStop</th>
+        <td>onStart</td>
+        <td>onStop</td>
+        <td>x</td>
+        <td>x</td>
+        <td></td>
+    </tr>		
 </table>
-
-The registration may occur at: 
-* **OnCreateOnDestroy** (default)  
-* **OnAttachOnDetach**
-* **OnResumeOnPause**
-* **OnStartOnStop**
 
 ## Local broadcasting
 The optional parameter `local` registers the BroadcastReceiver [locally](http://developer.android.com/reference/android/content/BroadcastReceiver.html#Security) using [`LocalBroadcastManager`](http://developer.android.com/reference/android/support/v4/content/LocalBroadcastManager.html) instead of the parent context (Activity, Fragment or Service).
