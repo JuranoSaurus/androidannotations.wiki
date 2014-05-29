@@ -49,7 +49,7 @@ The registration may occur at:
 * **OnStartOnStop**
 
 ## Local broadcasting
-The optional parameter `local` register the BroadcastReceiver [locally](http://developer.android.com/reference/android/content/BroadcastReceiver.html#Security) using [`LocalBroadcastManager`](http://developer.android.com/reference/android/support/v4/content/LocalBroadcastManager.html)
+The optional parameter `local` registers the BroadcastReceiver [locally](http://developer.android.com/reference/android/content/BroadcastReceiver.html#Security) using [`LocalBroadcastManager`](http://developer.android.com/reference/android/support/v4/content/LocalBroadcastManager.html) instead of the parent context (Activity, Fragment or Service).
 
 ````java
 @EService
