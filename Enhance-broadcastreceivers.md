@@ -34,6 +34,7 @@ public class ActivityWithValidReceiver extends Activity {
   protected void onAction1() {
 
   }
+
 }
 ````
 
