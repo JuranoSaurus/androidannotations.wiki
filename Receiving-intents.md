@@ -17,10 +17,10 @@ public class MyActivity extends Activity {
 The `@Receiver` annotation supports [activities](Enhance-activities), [fragments](Enhance-Fragments) and [services](Enhance-services).
 
 ## Registration
-The annotation creates and registers programmatically a `BroadcastReceiver` during the lifecycle of the parent class (Activity, Fragment or Service).
+The annotation registers and unregisters programmatically a `BroadcastReceiver` during the lifecycle of the parent class (Activity, Fragment or Service).
 
-The `registerAt` optional parameter specifies when the registration and the deregistration occur.
-The default value for `registerAt` is **OnCreateOnDestroy**. 
+The `registerAt` optional parameter specifies when the registration/unregistration occur.
+The default value is **OnCreateOnDestroy**. 
 
 The following table lists the values for `registerAt`, when the registration/deregisration take place and indicates when the value can be used.
 <table>
