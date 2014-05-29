@@ -4,7 +4,7 @@ The `@Receiver` annotation let your code be notified of intents without having t
 
 ````java
 @EActivity
-public class ActivityWithValidReceiver extends Activity {
+public class MyActivity extends Activity {
 
   @Receiver(actions = "org.androidannotations.ACTION_1")
   protected void onAction1() {
