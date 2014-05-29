@@ -89,7 +89,7 @@ public class MyFragment extends Fragment {
 	}
 
 	@Receiver(actions = "org.androidannotations.ACTION_1")
-	protected void onActionOnCreate() {
+	protected void onAction1() {
 
 	}
 }
