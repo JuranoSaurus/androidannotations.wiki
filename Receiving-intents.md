@@ -1,0 +1,65 @@
+> Since AndroidAnnotations **3.1**
+
+The `@Receiver` let your code be notified of intents without having to declare and register a [`BroadcastReceiver`](http://developer.android.com/reference/android/content/BroadcastReceiver.html). 
+
+````java
+@EActivity
+public class ActivityWithValidReceiver extends Activity {
+
+  @Receiver(actions = "org.androidannotations.ACTION_1")
+  protected void onAction1() {
+
+  }
+}
+````
+
+The `@Receiver` supports [activities](Enhance-activities), [fragments](Enhance-Fragments) and [services](Enhance-services).
+
+## Registration
+The annotation creates and registers programmatically a BroadcastReceiver during the lifecycle of the the parent class (Activity, Fragment or Service) according to the `registerAt` optional parameter.
+
+````java
+@EFragment
+public class FragmentWithValidReceiver extends Fragment {
+
+  @Receiver(actions = "org.androidannotations.ACTION_1")
+  protected void onAction1RegisteredOnCreateOnDestroy() {
+  }
+
+  @Receiver(actions = "org.androidannotations.ACTION_2", registerAt = Receiver.RegisterAt.OnAttachOnDetach)
+  protected void onAction2RegisteredOnAttachOnDetach(Intent intent) {
+  }
+
+  @Receiver(actions = "org.androidannotations.ACTION_3", registerAt = Receiver.RegisterAt.OnStartOnStop)
+  protected void action3RegisteredOnStartOnStop() {
+  }
+
+  @Receiver(actions = "org.androidannotations.ACTION_4", registerAt = Receiver.RegisterAt.OnResumeOnPause)
+  protected void action4RegisteredOnResumeOnPause(Intent intent) {
+  }
+}
+````
+
+The registration may occur at: 
+* **OnCreateOnDestroy** (default)  
+* **OnAttachOnDetach**
+* **OnResumeOnPause**
+* **OnStartOnStop**
+
+## Local broadcasting
+The optional parameter `local` register the BroadcastReceiver [locally](http://developer.android.com/reference/android/content/BroadcastReceiver.html#Security) using [`LocalBroadcastManager`](http://developer.android.com/reference/android/support/v4/content/LocalBroadcastManager.html)
+
+````java
+@EService
+public class ServiceWithValidReceiver extends Service {
+
+  @Receiver(actions = "org.androidannotations.ACTION_1", local = true)
+  protected void onAction1OnCreate() {  
+  }
+
+  @Override
+  public IBinder onBind(Intent intent) {
+    return null;
+  }
+}
+````
