@@ -37,5 +37,5 @@ public class ActivityWithValidReceiver extends Activity {
 }
 ````
 
-More information about the [@Receiver annotation](Receiving-broadcast).
+More information about the [@Receiver annotation](Receiving-intents).
 > Since AndroidAnnotations **3.1**
