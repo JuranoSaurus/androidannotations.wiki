@@ -22,7 +22,7 @@ The annotation creates and registers programmatically a `BroadcastReceiver` duri
 The `registerAt` optional parameter specifies when the registration and the deregistration occur.
 The default value for `registerAt` is **OnCreateOnDestroy**. 
 
-The following table lists the values for `registerAt`, when the registration/deregisration take place and indicates for which parent class   
+The following table lists the values for `registerAt`, when the registration/deregisration take place and indicates when the value can be used.
 <table>
     <tr>
         <th></th>
@@ -66,7 +66,7 @@ The following table lists the values for `registerAt`, when the registration/der
     </tr>
 </table>
 
-
+Here an example of code.
 
 ````java
 @EFragment
@@ -93,6 +93,7 @@ public class MyFragment extends Fragment {
 ## Local broadcasting
 The optional parameter `local` registers the BroadcastReceiver [locally](http://developer.android.com/reference/android/content/BroadcastReceiver.html#Security) using [`LocalBroadcastManager`](http://developer.android.com/reference/android/support/v4/content/LocalBroadcastManager.html) instead of the parent context (Activity, Fragment or Service).
 
+The default value for `local` is **false**.
 ````java
 @EService
 public class MyService extends Service {
