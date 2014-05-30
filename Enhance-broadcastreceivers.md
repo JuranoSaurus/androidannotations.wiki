@@ -28,7 +28,7 @@ Your activity/fragment/service can be notified of intents using the `@Receiver` 
 
 ````java
 @EActivity
-public class ActivityWithValidReceiver extends Activity {
+public class MyActivity extends Activity {
 
   @Receiver(actions = "org.androidannotations.ACTION_1")
   protected void onAction1() {
