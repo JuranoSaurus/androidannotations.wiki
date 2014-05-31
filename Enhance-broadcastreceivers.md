@@ -23,3 +23,20 @@ public class MyReceiver extends BroadcastReceiver {
   
 }
 ```
+## The @Receiver annotation
+Your activity/fragment/service can be notified of intents using the `@Receiver` annotation, instead of declaring a [`BroadcastReceiver`](http://developer.android.com/reference/android/content/BroadcastReceiver.html). 
+
+````java
+@EActivity
+public class MyActivity extends Activity {
+
+  @Receiver(actions = "org.androidannotations.ACTION_1")
+  protected void onAction1() {
+
+  }
+
+}
+````
+
+More information about the [@Receiver annotation](Receiving-intents).
+> Since AndroidAnnotations **3.1**

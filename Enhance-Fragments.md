@@ -87,6 +87,11 @@ public class MyFragment extends Fragment {
 	@AfterViews
 	void calledAfterViewInjection() {
 	}
+
+	@Receiver(actions = "org.androidannotations.ACTION_1")
+	protected void onAction1() {
+
+	}
 }
 ```
 

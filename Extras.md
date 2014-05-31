@@ -32,6 +32,12 @@ public class MyActivity extends Activity {
 }
 ```
 
+Note that you can use the [intent builder](HowItWorks#intent-builder) to pass extra values.
+```java
+MyActivity_.intent().myMessage("hello").start() ;
+```
+
+
 ## Handling `onNewIntent()`
 
 > Since AndroidAnnotations **2.6**

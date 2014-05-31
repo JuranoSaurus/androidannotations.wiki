@@ -42,6 +42,11 @@ public class MyService extends IntentService {
   void showToast() {
     Toast.makeText(getApplicationContext(), "Hello World!", Toast.LENGTH_LONG).show();
   }
+  
+  @Receiver(actions = "org.androidannotations.ACTION_1")
+  protected void onAction1() {
+
+  }
 }
 ```
 
