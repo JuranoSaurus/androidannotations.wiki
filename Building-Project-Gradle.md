@@ -13,9 +13,9 @@ buildscript {
     }
     dependencies {
         // replace with the current version of the Android plugin
-        classpath 'com.android.tools.build:gradle:0.7+'
-        // the latest version of the android-apt plugin
-        classpath 'com.neenbedankt.gradle.plugins:android-apt:1.1'
+        classpath 'com.android.tools.build:gradle:0.11.+'
+        // Since Android's Gradle plugin 0.11, you have to use android-apt >= 1.3
+        classpath 'com.neenbedankt.gradle.plugins:android-apt:1.+'
     }
 }
 
@@ -48,27 +48,29 @@ apt {
 }
 
 android {
-    compileSdkVersion 18
-    buildToolsVersion "18.0.1"
+    compileSdkVersion 19
+    buildToolsVersion "19.1.0"
 
     defaultConfig {
         minSdkVersion 9
-        targetSdkVersion 18
+        targetSdkVersion 19
     }
 
+    // This is only needed if you project structure doesn't fit the one found here
+    // http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Project-Structure
     sourceSets {
         main {
-            manifest.srcFile 'src/main/AndroidManifest.xml'
-            java.srcDirs = ['src/main/java', 'GENERATED_FOLDER']
-            resources.srcDirs = ['src/main/resources']
-            res.srcDirs = ['src/main/res']
-            assets.srcDirs = ['src/main/assets']
+            // manifest.srcFile 'src/main/AndroidManifest.xml'
+            // java.srcDirs = ['src/main/java', 'build/generated/source/apt/${variant.dirName}']
+            // resources.srcDirs = ['src/main/resources']
+            // res.srcDirs = ['src/main/res']
+            // assets.srcDirs = ['src/main/assets']
         }
     }
 }
 ```
 
-**Note:** Don't forget to adjust `android.sourceSets.main` configuration to fit your needs. For example, in IntelliJ source files are in `src/main` folder while in Eclipse there are in `src` folder. You should also specify the folder where the generated classes will be written.
+**Note:** Don't forget to adjust `android.sourceSets.main` configuration to fit your needs if necesseray. For example, in IntelliJ source files are in `src/main` folder while in Eclipse there are in `src` folder. You should also specify the folder where the generated classes will be written.
 
 ## AndroidAnnotations Gradle plugin
 
