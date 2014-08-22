@@ -84,6 +84,23 @@ public interface MyPrefs {
 }
 ```
 
+### String resource as preference key
+
+
+> Since AndroidAnnotations **3.1**
+
+You can specify a String resource by its id to be used as the preference key instead of the method name. This is useful when you specify your preferences in an *xml* file, and you use String resource keys there. Example:
+```java
+@SharedPref
+public interface MyPrefs {
+    @DefaultString(value = "John", keyRes = R.string.myPrefKey)
+    String name();
+
+    @DefaultRes
+    String defaultPrefAge(keyRes = R.string.myOtherPrefKey);
+}
+```
+
 ### Scope
 
 Observe that you can name the shared preference by setting `value` to one of the following:

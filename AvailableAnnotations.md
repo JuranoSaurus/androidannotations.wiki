@@ -117,6 +117,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@DefaultInt|SharedPreferencesHelpers]]
 * [[@DefaultLong|SharedPreferencesHelpers]]
 * [[@DefaultString|SharedPreferencesHelpers]]
+* [[@DefaultStringSet|SharedPreferencesHelpers]]
 * [[@DefaultRes|SharedPreferencesHelpers#default-resource-value]]
 * [[@Pref|SharedPreferencesHelpers]]
 * [[@SharedPref|SharedPreferencesHelpers]]

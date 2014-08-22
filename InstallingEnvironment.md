@@ -11,8 +11,8 @@ Developing an AnnotationProcessor is not something very common, but hopefully we
   * Install **m2e 1.4** plugins ([not the latest](https://github.com/rgladwell/m2e-android/issues/230#issuecomment-47807414), because it's not compatible with m2e-android 1.0.1):
     * Start Eclipse, then select **Help > Install New Software**.
     * Click **Add**, in the top-right corner.
-    * In the Add Repository dialog that appears, enter "m2e" for the Name and the following URL for the Location: `http://download.eclipse.org/technology/m2e/releases/1.4/1.4.1.20140328-1905/`
-    * In the **Available Software** dialog, select the checkbox next to **Maven integration for Eclipse** and click **Next**.
+    * In the Add Repository dialog that appears, enter "m2e-android" for the Name and the following URL for the Location: `http://rgladwell.github.com/m2e-android/updates/`
+    * In the **Available Software** dialog, select the checkbox next to **Android for Maven Eclipse** and click **Next**.
     * In the next window, you'll see a list of the tools to be downloaded. Click **Next**.
     * Read and accept the license agreements, then click **Finish**. If you get a security warning saying that the authenticity or validity of the software can't be established, click **OK**.
     * When the installation completes, restart Eclipse.
