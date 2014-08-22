@@ -99,3 +99,39 @@ Some usage examples of `@BeforeTextChange` annotation :
  	// Something Here
  }
 ```
+
+> Since AndroidAnnotations **3.1**
+
+## @EditorAction
+
+This annotation is intended to be used on methods to receive events defined by `android.widget.TextView.OnEditorActionListener#onEditorAction(android.widget.TextView, int, android.view.KeyEvent)` when an action is performed on the editor.
+
+The annotation value should be one or several R.id.* fields that refers to `TextView` or subclasses of `TextView`. If not set, the method name will be used as the R.id.* field name.
+
+The method may have multiple parameters:
+ * A `android.widget.TextView` parameter to know which view has targeted this event.
+ * An `int` parameter to get the `actionId`.
+ * A `android.view.KeyEvent` parameter.
+
+Some usage examples of `@EditorAction` annotation:
+```java
+  @EditorAction(R.id.helloTextView)
+  void onEditorActionsOnHelloTextView(TextView hello, int actionId, KeyEvent keyEvent) {
+    // Something Here
+  }
+
+  @EditorAction
+  void helloTextViewEditorAction(TextView hello) {
+    // Something Here
+  }
+
+  @EditorAction({R.id.editText, R.id.helloTextView})
+  void onEditorActionsOnSomeTextViews(TextView tv, int actionId) {
+    // Something Here
+  }
+
+  @EditorAction(R.id.helloTextView)
+  void onEditorActionsOnHelloTextView() {
+    // Something Here
+  }
+```
