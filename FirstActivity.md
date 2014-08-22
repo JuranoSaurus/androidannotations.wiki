@@ -8,9 +8,9 @@ import android.app.Activity;
 import android.widget.EditText;
 import android.widget.TextView;
 
-import com.googlecode.androidannotations.annotations.Click;
-import com.googlecode.androidannotations.annotations.EActivity;
-import com.googlecode.androidannotations.annotations.ViewById;
+import org.androidannotations.Click;
+import org.androidannotations.EActivity;
+import org.androidannotations.ViewById;
 
 @EActivity(R.layout.main)
 public class MyActivity extends Activity {
