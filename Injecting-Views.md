@@ -78,3 +78,26 @@ public class MyActivity extends Activity {
     }
 [...] // The remaining code must keep textPosition updated.
 ```
+
+> Since AndroidAnnotations **3.1**
+
+## @ViewsById
+
+This annotation is similar to `@ViewById`, but it injects a set of `View`s. It can be used on `java.util.List` or `android.view.View` subtype fields. The annotation value should be an array of R.id.* values. After injection the `View`s with the given IDs will be available in the `List`, but only the non-null ones as to avoid adding null checks to the code.
+
+Usage example:
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+  @ViewsById({R.id.myTextView1, R.id.myOtherTextView})
+  List<TextView> textViews;
+
+  @AfterViews
+  void updateTextWithDate() {
+    for (TextView textView : textViews) {
+      textView.setText("Date: " + new Date());
+    }
+  }
+}
+```
