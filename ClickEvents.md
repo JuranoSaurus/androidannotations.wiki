@@ -4,7 +4,9 @@
 
 The `@Click` annotation indicates that an activity **method** must be called when the corresponding **view** is **clicked**. 
 
-The view id can be set in the annotation parameter, ie `@Click(R.id.myButton)`.
+The view id can be set in the annotation parameter, ie `@Click(R.id.myButton)`.<br>
+If the same method handles multiple views, multiple view ids can be given in the following format:<br>
+`@Click({R.id.myButton, R.id.myOtherButton})`.
 
 If the view id is **not set**, the **name of the method** will be used to guess the view id.
 
@@ -22,6 +24,11 @@ void anotherButton() {
 }
 @Click
 void yetAnotherButton(View clickedView) {
+    [...]
+}
+
+@Click({R.id.myButton, R.id.myOtherButton})
+void handlesTwoButtons() {
     [...]
 }
 ```
