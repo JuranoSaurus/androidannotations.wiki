@@ -11,11 +11,13 @@ You should provide contributions by pushing changes on your fork of androidannot
   * Your branch names must start with the issue number. The branch name should not contain the developer name, it should only contain the id of the issue and a meaningful name. For instance: *123_fragment_support*.
   * **Do not** include in your commit message anything related to automatic issue closing, such as *Fixes issue 113*. We'll do that when merging your pull request.
   * Create a pull request, choose the right branch that should be integrated back in **AndroidAnnotations**.
+  * If you pull request is merged, update the wiki if needed with documentation about the new feature.
 
 ## Checklist for contributed code
 
   * All files should have an [Apache 2 License](http://www.apache.org/licenses/LICENSE-2.0) header. To do so, simply run this command in the **AndroidAnnotations** parent project: `mvn license:format`
   * **Do not put any `@author` comment**. Git keeps track of all your changes and `@author` does more harm then good.
+  * All annotations should have proper **JavaDoc**. Describe the feature, how it can be used and what limitation the annotation have and code examples. You can look at existing annotations for examples.
   * **Commits** should be traceable and grouped according to their intention as
 outlined in the
 [Government Digital Service Manual](https://www.gov.uk/service-manual/making-software/version-control.html).
