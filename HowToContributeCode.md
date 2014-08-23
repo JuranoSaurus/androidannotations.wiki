@@ -11,7 +11,7 @@ You should provide contributions by pushing changes on your fork of androidannot
   * Your branch names must start with the issue number. The branch name should not contain the developer name, it should only contain the id of the issue and a meaningful name. For instance: *123_fragment_support*.
   * **Do not** include in your commit message anything related to automatic issue closing, such as *Fixes issue 113*. We'll do that when merging your pull request.
   * Create a pull request, choose the right branch that should be integrated back in **AndroidAnnotations**.
-  * If you pull request is merged, update the wiki if needed with documentation about the new feature.
+  * If you pull request is merged, [update the wiki](https://github.com/excilys/androidannotations/wiki/HowToEditWiki) if needed with documentation about the new feature.
 
 ## Checklist for contributed code
 
