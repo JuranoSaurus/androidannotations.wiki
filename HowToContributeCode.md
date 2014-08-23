@@ -16,6 +16,14 @@ You should provide contributions by pushing changes on your fork of androidannot
 
   * All files should have an [Apache 2 License](http://www.apache.org/licenses/LICENSE-2.0) header. To do so, simply run this command in the **AndroidAnnotations** parent project: `mvn license:format`
   * **Do not put any `@author` comment**. Git keeps track of all your changes and `@author` does more harm then good.
+  * **Commits** should be traceable and grouped according to their intention as
+outlined in the
+[Government Digital Service Manual](https://www.gov.uk/service-manual/making-software/version-control.html).
+Commit messages should be clear and follow the
+[standard git format](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
+  * Always test features on as many **IDEs** and **build environments** as possible. The main reason is IDEs handle annotation-processing differently, Eclipse for example even uses it's own Java compiler.
+  * Every feature/fix should have at least a **functional-test**. **Compile-time** test (in the AA-core project) should also be considered.
+  * Pay attention to **indentation and notation**. Formatting rules for this project can be found [here](https://github.com/excilys/androidannotations/blob/develop/AndroidAnnotations/androidannotations/.settings/org.eclipse.jdt.core.prefs), if you use Eclipse you can automatically format with `Ctrl + Shift + F`.
 
 ## Merging a pull request (Not up-to-date with move to Github)
 
