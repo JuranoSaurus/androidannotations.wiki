@@ -16,7 +16,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@EViewGroup|Enhance custom views]]
 
 ## Injection
-
+* [[@AfterExtras|Extras#executing-code-after-extras-injection]]
 * [[@AfterInject|Enhance-custom-classes#executing-code-after-dependency-injection]]
 * [[@AfterViews|Injecting-Views]]
 * [[@App|Enhancing-the-Application-class]]

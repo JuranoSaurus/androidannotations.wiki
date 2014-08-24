@@ -59,3 +59,31 @@ public class MyActivity extends Activity {
     }
 }
 ```
+
+## Executing code after extras injection
+
+> Since AndroidAnnotations **3.1**
+ 
+If you need to execute code after extras injection, you should use the `@AfterExtras` annotation on some methods.
+
+```java
+@EActivity
+public class MyClass {
+
+  @Extra
+  String someExtra;
+
+  @Extra
+  int anotherExtra;
+
+
+  @AfterExtras
+  public void doSomethingAfterExtrasInjection() {
+    // someExtra and anotherExtra are set to the value contained in the incoming intent
+    // if an intent does not contain one of the extra values the field remains unchanged
+  }
+
+}
+```
+
+**Note :** If the parent and child classes have `@AfterViews`, `@AfterInject` or `@AfterExtras` annotated methods with the same name, the generated code will be buggy. See [issue #591](https://github.com/excilys/androidannotations/issues/591) for more details.
