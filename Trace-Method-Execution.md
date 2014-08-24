@@ -11,15 +11,31 @@ Usage examples:
 void doWork() {
     // ... Do Work ...
 }
+
+@Trace
+boolean doMoreWork(String someString) {
+    // ... Do more Work ...
+}
 ```
 
-Will generate the following log entries:
+Will generate the following log entries for `doWork()`:
  
 ```
 I/TracedMethodActivity(  302): Entering [void doWork() ]
 I/TracedMethodActivity(  302): Exiting [void doWork() ], duration in ms: 1002
 ```
 
+And this log entries for `doMoreWork()`:
+> Since AndroidAnnotations **3.1**
+ 
+```
+I/TracedMethodActivity(  302): Entering [boolean doMoreWork(someString = Hello World)]
+I/TracedMethodActivity(  302): Exiting [boolean doMoreWork(String) returning: true], duration in ms: 651
+```
+
+## Customization
+
+> Since AndroidAnnotations **2.2**
 You can also specify the tag and the level of the log message: 
 
 ```java
