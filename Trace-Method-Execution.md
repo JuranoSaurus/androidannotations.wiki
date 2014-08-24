@@ -54,3 +54,5 @@ You can disable `@Trace` related code at compile by passing an option to the ann
 `javac -Atrace=false ...`
 
 It can also be added in Eclipse as an annotation processor parameter, in **Project Properties** > **Java Compiler** > **Annotation Processing** > **Processor options** > **New** with **key** `trace` and **value** `false`.
+
+You can read more information [here](https://github.com/excilys/androidannotations/wiki/CustomizeAnnotationProcessing) about how to customize annotation processing in other IDEs and build tools.
