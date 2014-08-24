@@ -81,11 +81,10 @@ public class MyActivity extends Activity {
 
 **Note :** If the parent and child classes have `@AfterViews`, `@AfterInject` or `@AfterExtras` annotated methods with the same name, the generated code will be buggy. See [issue #591](https://github.com/excilys/androidannotations/issues/591) for more details.
 
-```
+## @ViewsById
+
 
 > Since AndroidAnnotations **3.1**
-
-## @ViewsById
 
 This annotation is similar to `@ViewById`, but it injects a set of `View`s. It can be used on `java.util.List` or `android.view.View` subtype fields. The annotation value should be an array of R.id.* values. After injection the `View`s with the given IDs will be available in the `List`, but only the non-null ones as to avoid adding null checks to the code.
 
