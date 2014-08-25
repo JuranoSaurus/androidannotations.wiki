@@ -2,8 +2,9 @@
 
 **AndroidAnnotations** fully integrates with [RoboGuice](http://code.google.com/p/roboguice/) **1.1.1**.
 
->If you have any problems integrating **AndroidAnnotations** with versions of **RoboGuice** superior to **1.1.1**, please [let us know](https://github.com/excilys/androidannotations/issues) so that we can fix it.
+> Since AndroidAnnotations **3.1**
 
+Since this release RoboGuice 1 support has been dropped in favor of RogoGuice 2.
 
 [![Android Annotations Logo](https://github.com/excilys/androidannotations/wiki/img/aa-logo.png)](https://github.com/excilys/androidannotations/wiki/GettingStarted) | [![Roboguice Logo](http://roboguice.googlecode.com/files/roboguice.png)](http://code.google.com/p/roboguice) |
 ---|---------------|
