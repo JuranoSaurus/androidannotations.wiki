@@ -6,17 +6,16 @@ Developing an AnnotationProcessor is not something very common, but hopefully we
 
   * Install [Git](http://git-scm.com/)
   * Install [Maven >= 3.1](http://maven.apache.org/download.cgi#Maven_3.1.1)
-  * Install [Eclipse Luna Standard](http://www.eclipse.org/downloads/packages/eclipse-standard-44/lunar)
+  * Install [Eclipse Luna](https://www.eclipse.org/downloads)
   * Install the [latest version](http://developer.android.com/sdk/installing.html) of the **Android SDK** and the **Android Eclipse Plugin** (ADT)
-  * Install **m2e 1.4** plugins ([not the latest](https://github.com/rgladwell/m2e-android/issues/230#issuecomment-47807414), because it's not compatible with m2e-android 1.0.1):
+  * Install the latest version of the **m2e-android** and **m2e** plugins:
     * Start Eclipse, then select **Help > Install New Software**.
     * Click **Add**, in the top-right corner.
-    * In the Add Repository dialog that appears, enter "m2e-android" for the Name and the following URL for the Location: `http://rgladwell.github.com/m2e-android/updates/`
+    * In the Add Repository dialog that appears, enter "m2e-android" for the Name and the following URL for the Location: `http://rgladwell.github.io/m2e-android/updates`
     * In the **Available Software** dialog, select the checkbox next to **Android for Maven Eclipse** and click **Next**.
     * In the next window, you'll see a list of the tools to be downloaded. Click **Next**.
     * Read and accept the license agreements, then click **Finish**. If you get a security warning saying that the authenticity or validity of the software can't be established, click **OK**.
     * When the installation completes, restart Eclipse.
-  * And finally, install the latest **m2e-android** plugin with the following URL : `http://rgladwell.github.io/m2e-android/updates`
 
 ## Getting the sources
 
