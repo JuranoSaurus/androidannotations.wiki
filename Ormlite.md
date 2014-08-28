@@ -36,3 +36,8 @@ The `@OrmLiteDao` annotation can be used from within the following classes:
 
 Before 3.0, only subclasses of `Dao` could be annotated with `@OrmLiteDao`.
 Now we also handle subclasses of [RuntimeExceptionDao](http://ormlite.com/javadoc/ormlite-core/doc-files/ormlite_4.html#RuntimeExceptionDao)
+
+> Since AndroidAnnotations **3.1**
+
+The parameter `model` is deprecated since AndroidAnnotations 3.1 because the model class is inferred from the class of the annotated field.
+The parameter will be removed in AndroidAnnotations 3.2.
