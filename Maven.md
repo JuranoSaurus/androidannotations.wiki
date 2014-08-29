@@ -24,7 +24,7 @@ Add the following dependencies:
 </dependencies>
 ```
 
-Make sure your project is built with Java 1.6:
+Make sure your project is built at Java 1.6:
 
 ```xml
 <build>
@@ -32,7 +32,7 @@ Make sure your project is built with Java 1.6:
 		<!-- [...] -->
 		<plugin>
 			<artifactId>maven-compiler-plugin</artifactId>
-			<version>2.5.1</version>
+			<version>3.1</version>
 			<configuration>
 				<source>1.6</source>
 				<target>1.6</target>
