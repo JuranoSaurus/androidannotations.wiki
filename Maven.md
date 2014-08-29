@@ -24,7 +24,7 @@ Add the following dependencies:
 </dependencies>
 ```
 
-Make sure your project is built at Java 1.6:
+Make sure your project is built at least with Java 1.6:
 
 ```xml
 <build>
