@@ -24,7 +24,7 @@ repositories {
     mavenLocal()
 }
 
-apply plugin: 'android'
+apply plugin: 'com.android.application'
 apply plugin: 'android-apt'
 def AAVersion = 'XXX'
 
