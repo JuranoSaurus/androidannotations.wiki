@@ -1,4 +1,4 @@
-### 12/01/2014 [The 3.0.1 release is out !](https://github.com/excilys/androidannotations/wiki/ReleaseNotes#wiki-3.0.1)
+### 30/08/2014 [[The 3.1 release is out !|ReleaseNotes#wiki-3.1]]
 
 ### Using AndroidAnnotations
 
