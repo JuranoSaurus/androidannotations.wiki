@@ -56,6 +56,8 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 
 * [[@Background|WorkingWithThreads]]
 * [[@UiThread|WorkingWithThreads]]
+* [[@SupposeBackground|WorkingWithThreads]]
+* [[@SupposeUiThread|WorkingWithThreads]]
 
 ## Misc
 
