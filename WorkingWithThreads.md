@@ -111,3 +111,48 @@ void runInSameThreadIfOnUiThread() {
 ```
 
 **Note**: If combined with delay, propagation will be ignored and the call will always be posted in handler execution queue.
+
+## @SupposeBackground
+
+> Since AndroidAnnotations **3.1**
+
+Annotate your methods to ensure they are called from a background thread with (optionally) restrictions by allowed serials. If it is not called from a supposed background thread, then `IllegalStateException` will be thrown (by default). The allowed `ID`s can be passed to the `serial` parameter, if nothing is passed, any `ID` is allowed.<br>
+If you want to override what happens when the method is not called on the supposed thread, pass an instance of `BackgroundExecutor.WrongThreadListener`to `BackgroundExecutor.setWrongThreadListener()`. Its `onBgExpected` method will be invoked if the annotated method is called on the wrong thread, or its `onWrongBgSerial` will be invoked if the annotated method called on a background thread but with wrong IDs.
+
+Usage example:
+```java
+@EBean
+public class MyBean {
+
+  @SupposeBackground
+  void someMethodThatShouldNotBeCalledFromUiThread() {
+  //if this method will be called from the UI-thread an exception will be thrown
+  }
+  
+  @SupposeBackground(serial = {"serial1", "serial2"})
+  void someMethodThatShouldBeCalledFromSerial1OrSerial2() {
+  //if this method will be called from another thread then a background thread with a
+  //serial "serial1" or "serial2", an exception will be thrown
+  }
+}
+```
+
+## @SupposeUiThread
+
+> Since AndroidAnnotations **3.1**
+
+Annotate your methods to ensure they are called from the UI thread. If they are not, then `IllegalStateException` will be thrown (by default).<br>
+If you want to override what happens when the method is not called on the UI thread, pass an instance of `BackgroundExecutor.WrongThreadListener`to `BackgroundExecutor.setWrongThreadListener()`. Its `onUiExpected` method will be invoked if the annotated method is called on the wrong thread.
+
+Usage example:
+```java
+@EBean
+public class MyBean {
+
+  @SupposeUiThread
+  void someMethodThatShouldBeCalledOnlyFromUiThread() {
+  //if this method will be called from a background thread an exception will be thrown
+  }
+
+}
+```
