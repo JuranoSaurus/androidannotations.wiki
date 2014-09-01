@@ -9,6 +9,7 @@ That's what [Activity.onRetainNonConfigurationInstance()](http://developer.andro
 Annotate your activity fields with `@NonConfigurationInstance` to retain instances that are intensive to compute, on configuration changes.
 
 ```java
+@EActivity
 public class MyActivity extends Activity {
 
   @NonConfigurationInstance
