@@ -67,6 +67,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@NoTitle|WindowFeatureAndFullscreen]]
 * [[@CustomTitle|CustomTitle]]
 * [[@OptionsMenu|Handling Options Menu]]
+* [[@OptionsMenuItem|Handling Options Menu]]
 * [[@OrmLiteDao|OrmLite]]
 * [[@RoboGuice|RoboGuiceIntegration]]
 * [[@Trace|Trace-Method-Execution]]
