@@ -77,6 +77,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@ServiceAction|Enhance IntentServices]]
 * [[@Receiver|Receiving-intents]]
 * [[@IgnoredWhenDetached|IgnoredWhenDetached]]
+* [[@WakeLock|WakeLocks]]
 
 ## Resource injection
 
