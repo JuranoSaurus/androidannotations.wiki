@@ -2,11 +2,71 @@ Thanks a lot to all the [contributors](https://github.com/excilys/androidannotat
 
 Releases are available as [standalone jars](Download) or via [Maven](Building-Project-Maven-Eclipse).
 
-<h2>Upcoming release: 3.1 <a href="#wiki-3.1" name="3.1">#</a></h2>
+<h2>Latest stable release : 3.1 <a href="#wiki-3.1" name="3.1">#</a></h2>
 
-See [opened issues](https://github.com/excilys/androidannotations/issues?milestone=9) to have a preview of the future release.
+### Main changes
 
-<h2>Latest stable release : 3.0.1 <a href="#wiki-3.0.1" name="3.0.1">#</a></h2>
+* [#289](https://github.com/excilys/androidannotations/issues/289) The parameter `model` of the annotation `@OrmLiteDao` is now unnecessary (it is deprecated)
+* [#791](https://github.com/excilys/androidannotations/pull/791) Add `@SupposeUiThread` and `@SupposeBackground`
+* [#494](https://github.com/excilys/androidannotations/issues/494) Add `@EditorAction` to inject `OnEditorActionListener`
+* [#832](https://github.com/excilys/androidannotations/pull/832) Inject a `RequestFactory` in `RestTemplate`
+* [#872](https://github.com/excilys/androidannotations/pull/872) Add `setBearerAuth` method to `RestClientHeaders` interface
+* [#852](https://github.com/excilys/androidannotations/issues/852) Add `@Receiver` to inject an anonymous `BroadcastReceiver` in an enhanced component
+* [#264](https://github.com/excilys/androidannotations/issues/264) Add support for `Set<String>` to `@SharedPref`
+* [#975](https://github.com/excilys/androidannotations/issues/975) Add `@ViewsById` to inject views in a list
+* [#875](https://github.com/excilys/androidannotations/issues/875) Add `@IgnoredWhenDetached` to prevent a method of fragment from being called if detached from activity
+* [#928](https://github.com/excilys/androidannotations/pull/928) Add `@AfterExtras`
+
+### Minor changes
+
+* [#746](https://github.com/excilys/androidannotations/issues/746) Allow any constructors for `@EBean`
+* [#1081](https://github.com/excilys/androidannotations/issues/1081) Allow any constructors to abstract classes
+* [#831](https://github.com/excilys/androidannotations/pull/831) Inject EBeans in Rest interceptors and converters
+* [#503](https://github.com/excilys/androidannotations/issues/503) Automatically cast Strings in Shared preferences
+* [#826](https://github.com/excilys/androidannotations/issues/826) Added `keyRes` parameter to `@DefaultXXX` annotations
+* [#782](https://github.com/excilys/androidannotations/issues/782) Copy non AA annotations into generated class
+* [#992](https://github.com/excilys/androidannotations/pull/992) Allow any order of parameters of method annotated with `@CheckedChange`, `@Touch` and `@FocusChange`
+* [#990](https://github.com/excilys/androidannotations/issues/990) Factorize builders
+* [#1002](https://github.com/excilys/androidannotations/issues/1002) `RestErrorHandler` catches `NestedRuntimeException`
+* [#1016](https://github.com/excilys/androidannotations/issues/1016) Expose fragment args in fragment builder
+* [#1028](https://github.com/excilys/androidannotations/issues/1028) Add `resName` param to `@HttpsClient` to support library projects
+* [#797](https://github.com/excilys/androidannotations/issues/797) Add parameters and return value in trace
+
+### Bug fixes
+
+* [#552](https://github.com/excilys/androidannotations/issues/552) FindViewById is called only once
+* [#248](https://github.com/excilys/androidannotations/issues/248) Enable to enhance inner classes
+* [#892](https://github.com/excilys/androidannotations/pull/892) Fix typo in output
+* [#894](https://github.com/excilys/androidannotations/pull/894) Remove unnecessary field restErrorHandler
+* [#915](https://github.com/excilys/androidannotations/pull/915) Fix error not handled with `@SetsCookies`
+* [#778](https://github.com/excilys/androidannotations/issues/778) Fix warning about java version
+* [#957](https://github.com/excilys/androidannotations/issues/953) Fix tests with java 7
+* [#956](https://github.com/excilys/androidannotations/issues/956) Add missing `@Override` in generated fragments
+* [#991](https://github.com/excilys/androidannotations/pull/991) Fix parameterized param in method annotated with `@ItemLongClick`
+* [#993](https://github.com/excilys/androidannotations/pull/993) Remove `Resolve log file` in logs if unwanted
+* [#997](https://github.com/excilys/androidannotations/issues/997) Fix `@ItemSelect` called on bad reference
+* [#1030](https://github.com/excilys/androidannotations/issues/1030) Remove unused `Context` field in `SharedPref`
+* [#1033](https://github.com/excilys/androidannotations/pull/1033) Fix javadoc with java 8
+* [#1051](https://github.com/excilys/androidannotations/pull/1051) Add support for proxy in `@HttpsClient`
+* [#1084](https://github.com/excilys/androidannotations/pull/1084) Remove warning (`dummyXXXXX`) in logs
+
+### Contributors
+
+* Damien Villeneuve: [@DayS](https://github.com/excilys/androidannotations/commits?author=DayS)
+* Yoann Delouis: [@yDelouis](https://github.com/excilys/androidannotations/commits?author=yDelouis)
+* Csaba Kozák: [@WonderCsabo](https://github.com/excilys/androidannotations/commits?author=WonderCsabo)
+* Drozdov Artyom: [@Artyomcool](https://github.com/excilys/androidannotations/commits?author=Artyomcool)
+* [@dodgex](https://github.com/excilys/androidannotations/commits?author=dodgex)
+* [@PerfectCarl](https://github.com/excilys/androidannotations/commits?author=PerfectCarl)
+* Vincent Pizzo: [@vincentjames501](https://github.com/excilys/androidannotations/commits?author=vincentjames501)
+* [@Bananeweizen](https://github.com/excilys/androidannotations/commits?author=Bananeweizen)
+* Ryan Yee: [@Ryn830](https://github.com/excilys/androidannotations/commits?author=Ryn830)
+* Matt Rein: [@vwmattr](https://github.com/excilys/androidannotations/commits?author=vwmattr)
+* Tom Reay: [@tomreay](https://github.com/excilys/androidannotations/commits?author=tomreay)
+* Maarten Mulders: [@mthmulders](https://github.com/excilys/androidannotations/commits?author=mthmulders)
+* Jess Thrysoee: [@JessThrysoee](https://github.com/excilys/androidannotations/commits?author=JessThrysoee)
+
+<h2>3.0.1 <a href="#wiki-3.0.1" name="3.0.1">#</a></h2>
 
 Released on January 12, 2014
 
@@ -169,7 +229,7 @@ public interface MyService {
 * [#210](https://github.com/excilys/androidannotations/issues/210) Fragment arguments with [[@FragmentArg|FragmentArg]]
 * [#164](https://github.com/excilys/androidannotations/issues/164) & [#360](https://github.com/excilys/androidannotations/issues/360) [[androidManifestFile|FirstActivity]] processor parameter can be used to set the absolute path to the `AndroidManifest.xml`.
 * [#348](https://github.com/excilys/androidannotations/pull/348) `@EBean` annotated classes can now have a constructor with a `Context` param
-* [#183](https://github.com/excilys/androidannotations/issues/183) [[SeekBar events binding|SeekBarEvents]] with `@SeekBarProgressChange`, `@SeekBarTouchStart` and `@SeekBarTouchStop` 
+* [#183](https://github.com/excilys/androidannotations/issues/183) [[SeekBar events binding|SeekBarEvents]] with `@SeekBarProgressChange`, `@SeekBarTouchStart` and `@SeekBarTouchStop`
 * [#28](https://github.com/excilys/androidannotations/issues/28) & [#349](https://github.com/excilys/androidannotations/issues/349) [[@OnActivityResult|OnActivityResult]] to handle activity results.
 * [#246](https://github.com/excilys/androidannotations/issues/246) [@OptionsMenu](https://github.com/excilys/androidannotations/wiki/Handling-options-menu) can have multiple attributes.
 * [#370](https://github.com/excilys/androidannotations/issues/370) AndroidAnnotations now works for turkish developers
@@ -375,7 +435,7 @@ _Bugfix release_
 
 Released on Apr 9, 2011
 
-  * Issue 42: **AndroidAnnotations** could not find the `AndroidManifest.xml` file if there was a space in the project path. 
+  * Issue 42: **AndroidAnnotations** could not find the `AndroidManifest.xml` file if there was a space in the project path.
 
 ## 2.0
 
