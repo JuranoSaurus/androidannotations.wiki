@@ -1,4 +1,4 @@
-### 30/08/2014 [[The 3.1 release is out !|ReleaseNotes#wiki-3.1]]
+### 07/09/2014 [[The 3.1 release is out !|ReleaseNotes#wiki-3.1]]
 
 ### Using AndroidAnnotations
 
