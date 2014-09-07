@@ -4,6 +4,8 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 
 <h2>Latest stable release : 3.1 <a href="#wiki-3.1" name="3.1">#</a></h2>
 
+Released on September 7, 2014
+
 ### Main changes
 
 * [#289](https://github.com/excilys/androidannotations/issues/289) The parameter `model` of the annotation `@OrmLiteDao` is now unnecessary (it is deprecated)
@@ -16,6 +18,7 @@ Releases are available as [standalone jars](Download) or via [Maven](Building-Pr
 * [#975](https://github.com/excilys/androidannotations/issues/975) Add `@ViewsById` to inject views in a list
 * [#875](https://github.com/excilys/androidannotations/issues/875) Add `@IgnoredWhenDetached` to prevent a method of fragment from being called if detached from activity
 * [#928](https://github.com/excilys/androidannotations/pull/928) Add `@AfterExtras`
+* [#172](https://github.com/excilys/androidannotations/issues/172) Integrate with RoboGuice 2.0
 
 ### Minor changes
 
