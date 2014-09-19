@@ -113,6 +113,8 @@ The method may have multiple parameters:
  * An `int` parameter to get the `actionId`.
  * A `android.view.KeyEvent` parameter.
 
+The return type of the method can be either `void` or `boolean`. In case of `boolean`, the value returned from the annotated method will be returned in the generated listener method (indicating event consumption). If the annotated method is `void`, always `true` will be returned in the listener method (so the event is consumed).
+
 Some usage examples of `@EditorAction` annotation:
 ```java
   @EditorAction(R.id.helloTextView)
@@ -133,5 +135,12 @@ Some usage examples of `@EditorAction` annotation:
   @EditorAction(R.id.helloTextView)
   void onEditorActionsOnHelloTextView() {
     // Something Here
+  }
+
+
+  @EditorAction(R.id.helloTextView)
+  boolean onEditorActionsOnHelloTextView() {
+    // Something Here
+    return false;
   }
 ```
