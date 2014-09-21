@@ -16,6 +16,28 @@ public class MyActivity extends Activity {
 
 The `@Receiver` annotation supports [activities](Enhance-activities), [fragments](Enhance-Fragments) and [services](Enhance-services) (and [intent services](Enhance-IntentServices)).
 
+## Data Schemes
+> Since AndroidAnnotations **3.2**
+
+With the `dataScheme` parameter you can set one or more dataSchemes that should be handled by the Receiver.
+
+````java
+@EActivity
+public class MyActivity extends Activity {
+
+  @Receiver(actions = android.Intent.VIEW, dataSchemes = "http")
+  protected void onHttp() {
+    // Will be called when an App wants to open a http website but not for https.
+  }
+  
+  @Receiver(actions = android.Intent.VIEW, dataSchemes = {"http", "https"})
+  protected void onHttps() {
+    // Will be called when an App wants to open a http or https website.
+  }
+
+}
+````
+
 ## Registration
 The annotation registers and unregisters programmatically a `BroadcastReceiver` during the lifecycle of the parent class (Activity, Fragment or Service).
 
