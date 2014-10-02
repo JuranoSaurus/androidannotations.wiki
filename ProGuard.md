@@ -20,7 +20,7 @@ When you create an new Android project, the file `proguard.cfg` should be automa
 -dontskipnonpubliclibraryclasses
 -dontpreverify
 -verbose
--optimizations !code/simplification/arithmetic,!field/ *,!class/merging/ *
+-optimizations !code/simplification/arithmetic,!field/*,!class/merging/*
 
 -keep public class * extends android.app.Activity
 -keep public class * extends android.app.Application
