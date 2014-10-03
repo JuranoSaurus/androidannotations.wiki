@@ -76,6 +76,7 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@HierarchyViewerSupport|HierarchyViewerSupport]]
 * [[@ServiceAction|Enhance IntentServices]]
 * [[@Receiver|Receiving-intents]]
+* [[@ReceiverAction|Enhance-broadcastreceivers#receiveraction]]
 * [[@IgnoredWhenDetached|IgnoredWhenDetached]]
 * [[@WakeLock|WakeLocks]]
 
