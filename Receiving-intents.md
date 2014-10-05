@@ -25,12 +25,12 @@ With the `dataScheme` parameter you can set one or more dataSchemes that should 
 @EActivity
 public class MyActivity extends Activity {
 
-  @Receiver(actions = android.Intent.VIEW, dataSchemes = "http")
+  @Receiver(actions = android.content.Intent.VIEW, dataSchemes = "http")
   protected void onHttp() {
     // Will be called when an App wants to open a http website but not for https.
   }
   
-  @Receiver(actions = android.Intent.VIEW, dataSchemes = {"http", "https"})
+  @Receiver(actions = android.content.Intent.VIEW, dataSchemes = {"http", "https"})
   protected void onHttps() {
     // Will be called when an App wants to open a http or https website.
   }
