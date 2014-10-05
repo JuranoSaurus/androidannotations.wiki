@@ -23,6 +23,40 @@ public class MyReceiver extends BroadcastReceiver {
   
 }
 ```
+
+## @ReceiverAction
+> Since AndroidAnnotations **3.2**
+
+The `@ReceiverAction` annotation allows to simply handle Broadcasts in an enhanced Receiver.
+
+By default the Method name is used to determine the Action to be handled, but you can use the value of `@ReceiverAction` to pass another Action name.
+
+Method annotated with `@ReceiverAction` may have the following parameters :
+ - An `android.content.Context` which will be the context given in `void onReceive(Context context, Intent intent)`
+ - An `android.content.Intent` which will be the intent given in `void onReceive(Context context, Intent intent)`
+ - Any native, `android.os.Parcelable` or `java.io.Serializable` parameters annotated with `@ReceiverAction.Extra` which will be the extra put in the intent. The key of this extra is the value of the annotation `@ReceiverAction.Extra` if set or the name of the parameter.
+
+```java
+@EReceiver
+public class MyIntentService extends BroadcastReceiver {
+
+	@ReceiverAction("BROADCAST_ACTION_NAME")
+	void mySimpleAction(Intent intent) {
+		// ...
+	}
+
+	@ReceiverAction
+	void myAction(@ReceiverAction.Extra String valueString, Context context) {
+		// ...
+	}
+
+	@ReceiverAction
+	void anotherAction(@ReceiverAction.Extra("specialExtraName") String valueString, @ReceiverAction.Extra long valueLong) {
+		// ...
+	}
+}
+```
+ 
 ## The @Receiver annotation
 Your activity/fragment/service can be notified of intents using the `@Receiver` annotation, instead of declaring a [`BroadcastReceiver`](http://developer.android.com/reference/android/content/BroadcastReceiver.html). 
 
