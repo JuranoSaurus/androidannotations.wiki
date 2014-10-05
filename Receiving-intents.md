@@ -16,6 +16,20 @@ public class MyActivity extends Activity {
 
 The `@Receiver` annotation supports [activities](Enhance-activities), [fragments](Enhance-Fragments) and [services](Enhance-services) (and [intent services](Enhance-IntentServices)).
 
+## Parameters
+> Before AndroidAnnotations **3.2**
+
+You may have only one `android.content.Intent` or no Parameter at all.
+
+
+> Since AndroidAnnotations **3.2**
+
+Method annotated with `@Receiver` may have the following parameters :
+ - An `android.content.Context` which will be the context given in `void onReceive(Context context, Intent intent)`
+ - An `android.content.Intent` which will be the intent given in `void onReceive(Context context, Intent intent)`
+ - Any native, `android.os.Parcelable` or `java.io.Serializable` parameters annotated with `@Receiver.Extra` which will be the extra put in the intent. The key of this extra is the value of the annotation `@Receiver.Extra` if set or the name of the parameter.
+
+
 ## Data Schemes
 > Since AndroidAnnotations **3.2**
 
