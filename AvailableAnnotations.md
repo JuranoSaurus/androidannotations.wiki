@@ -73,10 +73,12 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@Trace|Trace-Method-Execution]]
 * [[@Transactional|SQLiteTransactions]]
 * [[@OnActivityResult|OnActivityResult]]
+* [[@OnActivityResult.Extra|OnActivityResult]]
 * [[@HierarchyViewerSupport|HierarchyViewerSupport]]
 * [[@ServiceAction|Enhance IntentServices]]
 * [[@Receiver|Receiving-intents]]
 * [[@ReceiverAction|Enhance-broadcastreceivers#receiveraction]]
+* [[@ReceiverAction.Extra|Enhance-broadcastreceivers#receiveraction]]
 * [[@IgnoredWhenDetached|IgnoredWhenDetached]]
 * [[@WakeLock|WakeLocks]]
 

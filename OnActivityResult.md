@@ -26,3 +26,23 @@ Some usage examples of `@OnActivityResult` annotation :
  void onResult() {
  }
 ```
+
+> Since AndroidAnnotations **3.2**
+
+You can inject extras from the received `Intent` to method parameters with the `@OnActivityResult.Extra` annotation. This annotation can be only used on method parameters, and the related method must have the `@OnActivityResult` annotation. Also the type of the parameter must be addible to a [`Bundle`](http://developer.android.com/reference/android/os/Bundle.html).
+The annotation value is the key used for the result data. If not set, the field name will be used as the key.
+
+Some usage examples of `@OnActivityResult.Extra` annotation :
+```java
+@OnActivityResult(REQUEST_CODE)
+void onResult(int resultCode, Intent data, @Extra String value) {
+}
+
+@OnActivityResult(REQUEST_CODE)
+void onResult(int resultCode, @Extra(value = "key") String value) {
+}
+
+@OnActivityResult(REQUEST_CODE)
+void onResult(@Extra String strVal, @Extra int intVal) {
+}
+```
