@@ -45,7 +45,7 @@ git clone git@github.com:YOUR_USERNAME/androidannotations.git
 > Note: you can use a [free jrebel license](https://my.jrebel.com) (free for OSS projects) and use it for automatic class reloading. You just need to add `${jrebel_args}` to the VM arguments, and enable jrebel.
 > You may also start this new Eclipse instance in Debug, put breakpoints in AndroidAnnotations code and benefit from hot code swapping.
 
-## Importing the test projects
+## Importing the test project
 
   * Go to **File > Import > Maven > Existing Maven Projects**, click **Browse**, select the **AndroidAnnotations/functional-test-1-5** folder and click **Open** and then **Finish**.
   * Right-click the project, choose **Properties**, go to **Maven > Annotation Processing**
@@ -53,21 +53,15 @@ git clone git@github.com:YOUR_USERNAME/androidannotations.git
   * Select **Automatically configure JDT APT**
   * If you get weird errors about some Android or JDK classes not being found and see `unable to get system library for the project on eclipse ide` when looking at the build path, [check this out](http://stackoverflow.com/a/12613023/703646).
 
-  * Go to **File > Import > Maven > Existing Maven Projects**, click **Browse**, select the **AndroidAnnotations/functional-test-1-5-tests** folder and click **Open** and then **Finish**.
-
   * The generated classes may not be there yet, so do a **Project > Clean...** to let **AndroidAnnotations** generate them.
-  * A bit of dark magic: if you still have compilation errors on a project, claiming that the generated classes are missing, open the project **Properties > Java compiler > Annotation Processing** and change the name of the Generated source directory. Click Apply, then change it back to **.apt_generated** and apply again. You should be good to go, if not, then let us know ;-) .
+  * A bit of dark magic: if you still have compilation errors on a project, claiming that the generated classes are missing, open the project **Properties > Java compiler > Annotation Processing** and change the name of the Generated source directory. Click Apply, then change it back to **target/generated-sources/annotations** and apply again. You should be good to go, if not, then let us know ;-) .
 
 ## Running the functional tests
 
-* Right click on  **functional-test-1-5-tests** and select **Run As > JUnit Test**. Check **Use configuration specific settings**, select **Eclipse JUnit Launcher** and click **OK**.
-
-* If the tests are failing, the probable cause is that the runner doesn't have access to the classpath containing the tested classes. Select **Run > Run Configurations...**, open **JUnit > functional-test-1-5-tests**, open the **Classpath** tab, click on **User entries**, click on **Add Projects...** on the right, select **functional-test-1-5** and click **OK** and the **Run**.
+* Right click on  **functional-test-1-5** and select **Run As > JUnit Test**. Check **Use configuration specific settings**, select **Eclipse JUnit Launcher** and click **OK**.
+* If the test fails to start due to no test cases, go to **Run configurations** -> **JUnit** -> *functional-test-1-5*. Select **Run all test in the selected project** and browse the project by after clicking the **Search** button. In the **Test runner** configuration, choose *JUnit 4*, then **Apply**.
 
 * The test may take a bit of time to run, because Robolectric has to load tons of classes.
-
-* Select the **functional-test-1-5** then click on **Run > Run Configurations...** and double click on **JUnit**. Change the test runner to **JUnit4**. In the bottom part, select the **Eclipse JUnit Runner**.
-* Go to **Classpath** and click **Advanced** on the right. Select **Add Folders**, and select **functional-test-1-5 > target > android-classes**. Also add the folder **functional-test-1-5 > bin > classes**
 
 >Notes:
 
