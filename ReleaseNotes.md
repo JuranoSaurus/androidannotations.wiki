@@ -2,7 +2,46 @@ Thanks a lot to all the [contributors](https://github.com/excilys/androidannotat
 
 Releases are available as [standalone jars](Download) or via [Maven](Building-Project-Maven-Eclipse).
 
-<h2>Latest stable release : 3.1 <a href="#wiki-3.1" name="3.1">#</a></h2>
+<h2>Latest stable release : 3.2 <a href="#wiki-3.2" name="3.2">#</a></h2>
+
+Released on November 9, 2014
+
+### Main changes
+* [#1100](https://github.com/excilys/androidannotations/pull/1100) Remove *GreenDroid* support
+* [#1099](https://github.com/excilys/androidannotations/pull/1099) Remove *HoloEverywhere* support
+* [#1058](https://github.com/excilys/androidannotations/pull/1058) Add `@Result` annotation for `@OnActivityResult`
+* [#1101](https://github.com/excilys/androidannotations/pull/1101) New `@Receiver` attribute: `scheme`
+* [#1130](https://github.com/excilys/androidannotations/pull/1130) Add `@WakeLock` annotation
+* [#1092](https://github.com/excilys/androidannotations/pull/1092) Add `@ReceiverAction` annotation
+* [#1181](https://github.com/excilys/androidannotations/pull/1181) Add `@Extra` annotation for `@Receiver`
+* [#1184](https://github.com/excilys/androidannotations/pull/1181) Add `dataSchemes` parameter for `@ReceiverAction`
+
+### Minor changes
+* [#1150](https://github.com/excilys/androidannotations/pull/1150) Improve JavaDoc on `@EditorAction`
+* [#1151](https://github.com/excilys/androidannotations/pull/1151) Add missing system services for `@SystemService`
+* [#1154](https://github.com/excilys/androidannotations/pull/1154) Update `@Receiver` JavaDoc
+* [#1155](https://github.com/excilys/androidannotations/pull/1155) Update RoboGuice example for RoboGuice 2.0
+* [#1159](https://github.com/excilys/androidannotations/pull/1159) `@AfterExtras` annotation also overrides the `onNewIntent` method
+* [#1214](https://github.com/excilys/androidannotations/pull/1155) Don't add the extra methods in `IntentBuilder` with `@ServiceAction`
+
+### Bug fixes
+* [#1124](https://github.com/excilys/androidannotations/pull/1124) Fix validation of `@SupposeXXX`
+* [#1134](https://github.com/excilys/androidannotations/pull/1134) Re-add *Otto* annotation handlers
+* [#1075](https://github.com/excilys/androidannotations/pull/1075) Fix issues with generic `@EView` and `@EViewGroup`
+* [#1117](https://github.com/excilys/androidannotations/pull/1117) Fix generic issues in `@EFragment`
+* [#1158](https://github.com/excilys/androidannotations/pull/1158) Fix classpath issues with *RoboGuice*
+* [#1171](https://github.com/excilys/androidannotations/pull/1171) Fix possible memory leaks with `@EFragment` and `setRetainsInstanceState(true)` (see details in the issue)
+* [#1179](https://github.com/excilys/androidannotations/pull/1179) Fix compilation error on enhanced protected inner classes
+
+### Contributors
+* Csaba Kozák [@WonderCsabo](https://github.com/excilys/androidannotations/commits?author=WonderCsabo)
+* Yoann Delouis [@yDeoluis](https://github.com/excilys/androidannotations/commits?author=yDeoluis)
+* [@dodgex](https://github.com/excilys/androidannotations/commits?author=dodgex)
+* Drozdov Artyom [@Artyomcool](https://github.com/excilys/androidannotations/commits?author=Artyomcool)
+* Nikolay Belikov [@nbelikov](https://github.com/excilys/androidannotations/commits?author=nbelikov)
+* [@simonz](https://github.com/excilys/androidannotations/commits?author=simonz)
+
+<h2>3.1 <a href="#wiki-3.1" name="3.1">#</a></h2>
 
 Released on September 7, 2014
 
