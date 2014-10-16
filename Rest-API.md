@@ -237,6 +237,18 @@ Of course, you can send a POST request without sending any entity.
   void addEvent();
 ```
 
+A form can be posted by using `FormHttpMessageConverter` as a converter and passing a `org.springframework.util.LinkedMultiValueMap` containing the form data to the `@Post` method.
+
+```java
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { FormHttpMessageConverter.class, MappingJacksonHttpMessageConverter.class })
+public interface MyRestClient {
+
+  @Post("/events/{id}")
+  void submitEventForm(long id, LinkedMultiValueMap<String, String> formData);
+}
+```
+
+
 ## @Put
 
 Send a PUT HTTP Method request.
