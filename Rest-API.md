@@ -27,6 +27,12 @@ public interface MyRestClient {
 **Important note:** Keep in mind that `HttpMessageConverter`s are provided by _Spring Android RestTemplate_, but it DOESN'T contains the implementation of the converter.
 For example : `MappingJacksonHttpMessageConverter` is using [Jackson](http://jackson.codehaus.org/) as converter but you still have to add this library in the classpath of you project.
 
+If multiple converters are defined, then Spring will run through them until it finds one which is able to handle the requests mime type.  For example:
+```java
+@Rest(converters = { MappingJacksonHttpMessageConverter.class, StringHttpMessageConverter.class })
+```
+Will first try to map the request using the `MappingJacksonHttpMessageConverter` which can only handle `application/json`.  If the `MappingJacksonHttpMessageConverter` cannot handle the request, then it will be passed to `StringHttpMessageConverter` which can map all mime types.
+
 ## Root url
 
 You will usually define a ROOT_URL in a `@Rest` annotation,
