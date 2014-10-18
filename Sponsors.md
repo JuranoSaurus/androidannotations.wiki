@@ -12,6 +12,6 @@ The core of the AndroidAnnotations team consists of current and former **eBusine
 
 ## CloudBees
 
-Through its [FOSS Free](http://www.cloudbees.com/foss) program, CloudBees provides AndroidAnnotations with cloud-based Continuous Integration on Jenkins instances.
+Through its [FOSS Free](http://www.cloudbees.com/resources/foss) program, CloudBees provides AndroidAnnotations with cloud-based Continuous Integration on Jenkins instances.
 
 [![Built on DEV@cloud](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)](https://androidannotations.ci.cloudbees.com)
