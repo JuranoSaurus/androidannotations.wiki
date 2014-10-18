@@ -4,7 +4,7 @@
 
 ## Creating / importing a project
 
-Follow the [Getting Started](http://code.google.com/a/eclipselabs.org/p/m2eclipse-android-integration/wiki/GettingStarted) page of the **m2eclipse-android-integration** plugin to create / import your project as a **Maven + Android** project.
+Follow the [Getting Started](http://rgladwell.github.io/m2e-android/) page of the **m2e-android** plugin to create / import your project as a **Maven + Android** project.
 
 ## Eclipse configuration
 The [[Maven configuration|Maven]] enables **AndroidAnnotations** usage from the command line (e.g using `mvn package`). However, since Eclipse uses its own compiler, you also need to configure it.
