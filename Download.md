@@ -1,6 +1,6 @@
-### [Download AndroidAnnotations 3.1](http://search.maven.org/remotecontent?filepath=org/androidannotations/androidannotations-bundle/3.1/androidannotations-bundle-3.1.zip)
+### [Download AndroidAnnotations 3.2](http://search.maven.org/remotecontent?filepath=org/androidannotations/androidannotations-bundle/3.2/androidannotations-bundle-3.2.zip)
 
-Older stable version : [Download AndroidAnnotations 3.0.1](http://search.maven.org/remotecontent?filepath=org/androidannotations/androidannotations-bundle/3.0.1/androidannotations-bundle-3.0.1.zip)
+Older stable version : [Download AndroidAnnotations 3.1](http://search.maven.org/remotecontent?filepath=org/androidannotations/androidannotations-bundle/3.1/androidannotations-bundle-3.1.zip)
 
 > Before downloading AndroidAnnotations, please read the [[Configuration]] page.
 
