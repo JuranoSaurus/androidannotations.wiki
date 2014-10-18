@@ -23,7 +23,7 @@ Depending on your IDE and build tool, the configuration instructions may change.
 ## Gradle
 
 * Configure your [[Gradle|Building-Project-Gradle]]
-* Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ|IntelliJIDEA]]
+* Configure [[Eclipse|Eclipse-Project-Configuration]] or [[IntelliJ / Android Studio|Gradle-IntelliJ]]
 * [[Customize|CustomizeAnnotationProcessing]] annotation processing
 * [[Start using|FirstActivity]] AndroidAnnotations
 
