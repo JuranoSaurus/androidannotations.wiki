@@ -28,7 +28,7 @@
 
 ![Linux Mag France](img/linux_mag_france.jpg "Linux Mag France") 
 
-* [Clean Code in Android Applications](http://blog.springsource.com/2011/08/26/clean-code-with-android/) on **SpringSource** blog
+* [Clean Code in Android Applications](http://spring.io/blog/2011/08/26/clean-code-in-android-applications) on **SpringSource** blog
 * A Russian [blog article](http://habrahabr.ru/blogs/android_development/123966), introducing **AndroidAnnotations**.
 * A French [blog article](http://labs.excilys.com/2011/03/14/androidannotations-ou-comment-simplifier-le-dev-android), introducing **AndroidAnnotations**.
 * A Spanish [blog article](http://quepagina.es/android/android-annotations-como-mejorar-la-legibilidad-de-nuestro-codigo-de-android.html), introducing **AndroidAnnotations**.
