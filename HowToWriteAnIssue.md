@@ -1,3 +1,5 @@
+> Please note GitHub issue tracker is not a user support forum, we discuss development here. If you have questions about just using AA, please go to [our mailing list](http://groups.google.com/group/androidannotations) or [stackoverflow](http://stackoverflow.com/questions/tagged/android-annotations). 
+
 ##Bug reports should be...
 
 ###...Clear
