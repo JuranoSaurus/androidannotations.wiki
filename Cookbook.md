@@ -82,4 +82,5 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * How to build an AndroidAnnotations project with [Maven and Eclipse](Building-Project-Maven-Eclipse)
 * How to build an AndroidAnnotations project with [Ant](Building-Project-Ant)
 * How to build an AndroidAnnotations project with [Gradle](Building-Project-Gradle)
+* How to build an AndroidAnnotations project with [Gradle and Android Studio/IntelliJ](Gradle-IntelliJ)
 * How to configure [Proguard](Proguard) for AndroidAnnotations
