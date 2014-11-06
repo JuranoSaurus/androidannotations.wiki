@@ -19,6 +19,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * How to enhance [custom views](Enhance custom views)
 * How to enhance your [Application class](Enhancing-the-Application-class)
 * How to enhance [Services](Enhance Services)
+* How to enhance [IntentServices](Enhance IntentServices)
 * How to enhance [BroadcastReceivers](Enhance BroadcastReceivers)
 * How to enhance [ContentProviders](Enhance ContentProviders)
 
