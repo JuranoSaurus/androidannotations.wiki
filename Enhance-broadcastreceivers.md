@@ -56,6 +56,26 @@ public class MyIntentService extends BroadcastReceiver {
 	}
 }
 ```
+### Data Schemes
+
+With the `dataScheme` parameter you can set one or more dataSchemes that should be handled by the Receiver.
+
+````java
+@EReceiver
+public class MyIntentService extends BroadcastReceiver {
+
+  @ReceiverAction(actions = android.content.Intent.VIEW, dataSchemes = "http")
+  protected void onHttp() {
+    // Will be called when an App wants to open a http website but not for https.
+  }
+  
+  @ReceiverAction(actions = android.content.Intent.VIEW, dataSchemes = {"http", "https"})
+  protected void onHttps() {
+    // Will be called when an App wants to open a http or https website.
+  }
+
+}
+````
  
 ## The @Receiver annotation
 Your activity/fragment/service can be notified of intents using the `@Receiver` annotation, instead of declaring a [`BroadcastReceiver`](http://developer.android.com/reference/android/content/BroadcastReceiver.html). 
