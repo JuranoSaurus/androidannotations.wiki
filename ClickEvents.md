@@ -8,7 +8,7 @@ The view id can be set in the annotation parameter, ie `@Click(R.id.myButton)`.<
 If the same method handles multiple views, multiple view ids can be given in the following format:<br>
 `@Click({R.id.myButton, R.id.myOtherButton})`.
 
-If the view id is **not set**, the **name of the method** will be used to guess the view id.
+If the view id is **not set**, the **[[name of the method|InferringIDFromMethodName]]** will be used to guess the view id.
 
 The method may have zero or one parameter, and this parameter can only be a View (the view that was clicked). The method must not be private. Two different methods cannot handle the same view.
 

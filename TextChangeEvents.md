@@ -2,7 +2,7 @@
 
 ## @TextChange
 
-This annotation is intended to be used on methods to receive events defined by `android.text.TextWatcher.onTextChanged(CharSequence s, int start, int before, int count)` when the text is changed on the targeted TextView or subclass of TextView. The annotation value should be one or several `R.id.*` fields that refers to TextView or subclasses of TextView. If not set, the method name will be used as the `R.id.*` field name. The method may have multiple parameter:
+This annotation is intended to be used on methods to receive events defined by `android.text.TextWatcher.onTextChanged(CharSequence s, int start, int before, int count)` when the text is changed on the targeted TextView or subclass of TextView. The annotation value should be one or several `R.id.*` fields that refers to TextView or subclasses of TextView. If not set, the [[method name|InferringIDFromMethodName]] will be used as the `R.id.*` field name. The method may have multiple parameter:
 
 * A `android.widget.TextView` parameter to know which view has received this event
 * A `java.lang.CharSequence` parameter to get the modified text.
@@ -36,7 +36,7 @@ Some usage examples of `@BeforeTextChange` annotation:
 
 ## @BeforeTextChange
 
-This annotation is intended to be used on methods to receive events defined by `android.text.TextWatcher.beforeTextChanged(CharSequence s, int start, int count, int after)` before the text is changed on the targeted TextView or subclass of TextView. The annotation value should be one or several `R.id.*` fields that refers to TextView or subclasses of TextView. If not set, the method name will be used as the `R.id.*` field name. The method may have multiple parameters:
+This annotation is intended to be used on methods to receive events defined by `android.text.TextWatcher.beforeTextChanged(CharSequence s, int start, int count, int after)` before the text is changed on the targeted TextView or subclass of TextView. The annotation value should be one or several `R.id.*` fields that refers to TextView or subclasses of TextView. If not set, the [[method name|InferringIDFromMethodName]] will be used as the `R.id.*` field name. The method may have multiple parameters:
 
 * A `android.widget.TextView` parameter to know which view has targeted this event
 * An `java.lang.CharSequence` parameter to get the text before modification.
@@ -71,7 +71,7 @@ Some usage examples of `@BeforeTextChange` annotation:
 
 ## @AfterTextChange
 
-This annotation is intended to be used on methods to receive events defined by `android.text.TextWatcher.afterTextChanged(Editable s)` after the text is changed on the targeted TextView or subclass of TextView. The annotation value should be one or several `R.id.*` fields that refers to TextView or subclasses of TextView. If not set, the method name will be used as the `R.id.*` field name. The method may have multiple parameter:
+This annotation is intended to be used on methods to receive events defined by `android.text.TextWatcher.afterTextChanged(Editable s)` after the text is changed on the targeted TextView or subclass of TextView. The annotation value should be one or several `R.id.*` fields that refers to TextView or subclasses of TextView. If not set, the [[method name|InferringIDFromMethodName]] will be used as the `R.id.*` field name. The method may have multiple parameter:
 
 * A `android.widget.TextView` parameter to know which view has targeted this event
 * `An android.text.Editable` to make changes on modified text.
@@ -106,7 +106,7 @@ Some usage examples of `@BeforeTextChange` annotation :
 
 This annotation is intended to be used on methods to receive events defined by `android.widget.TextView.OnEditorActionListener#onEditorAction(android.widget.TextView, int, android.view.KeyEvent)` when an action is performed on the editor.
 
-The annotation value should be one or several R.id.* fields that refers to `TextView` or subclasses of `TextView`. If not set, the method name will be used as the R.id.* field name.
+The annotation value should be one or several R.id.* fields that refers to `TextView` or subclasses of `TextView`. If not set, the [[method name|InferringIDFromMethodName]] will be used as the R.id.* field name.
 
 The method may have multiple parameters:
  * A `android.widget.TextView` parameter to know which view has targeted this event.
