@@ -18,22 +18,22 @@ public class MyActivity extends Activity {
 	MenuItem menuSearch;
 
 	@OptionsItem(R.id.menuShare)
-        void myMethod() {
-          // You can specify the ID in the annotation, or use the naming convention
-        }
+	void myMethod() {
+	  // You can specify the ID in the annotation, or use the naming convention
+	}
 
 	@OptionsItem
 	void homeSelected() {
 	  // home was selected in the action bar
-          // The "Selected" keyword is optional
+	  // The "Selected" keyword is optional
 	}
 
 	@OptionsItem
 	boolean menuSearch() {
-          menuSearch.setVisible(false);
-          // menuSearch was selected
-          // the return type may be void or boolean (false to allow normal menu processing to proceed, true to consume it here)
-          return true;
+	  menuSearch.setVisible(false);
+	  // menuSearch was selected
+	  // the return type may be void or boolean (false to allow normal menu processing to proceed, true to consume it here)
+	  return true;
 	}
 
 	@OptionsItem({ R.id.menu_search, R.id.menu_delete })
