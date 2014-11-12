@@ -130,6 +130,19 @@ public class MyFragment extends Fragment {
 }
 ```
 
+### Forcing layout injection
+
+> Since AndroidAnnotations **3.3**
+
+We only inject the layout passed as the first annotation parameter if the `onCreateView` method from the annotated class (or its superclass if the method is not overridden) returns `null`. This is because we do not want to override your custom non-null `View` returned from `onCreateView`. In some cases still that would be the desired behavior: for example if you extend from the `ListFragment` class, it returns a non-null `View` from `onCreateView`, and your layout does not get injected which is passed to the `@EFragment` annotation. To work around this, we added a boolean `forceLayoutInjection` annotation parameter, if it is set to **true**, the injection happens regardless of the return value of the super `onCreateView` method. It is **false** by default, so the old behavior takes place if you do not explicitly set `forceLayoutInjection` to **true**.
+
+```java
+@EFragment(R.layout.my_custom_layout)
+public class MyFragment extends ListFragment {
+  // R.layout.my_custom_layout will be injected
+}
+```
+
 ### Injecting Fragments
 
 You may inject fragments in classes annotated with `@EActivity`, `@EFragment`, `@EView`, `@EViewGroup`, `@EBean`, using `@FragmentById` or `@FragmentByTag`. If you don't specify any value on the annotation, the field name is used.
