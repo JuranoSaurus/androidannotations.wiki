@@ -6,7 +6,7 @@ You have the possibility to customize annotation processing to fit your needs if
 
 > **Type:** boolean
 
-`trace` is used to enable or disable [@Trace](https://github.com/DayS/androidannotations/wiki/Trace-Method-Execution) annotation processing. This annotation is used to trace the execution of a method by writing log entries. 
+`trace` is used to enable or disable [[@Trace|Trace-Method-Execution]] annotation processing. This annotation is used to trace the execution of a method by writing log entries. 
 
 
 ## androidManifestFile
@@ -49,6 +49,12 @@ The default log level is set to DEBUG. In case of issues, it could be useful to 
 > **Type:** boolean
 
 By default, AA uses two appenders : `FileAppender` and `MessagerAppender`. The former will write in the log file and the latter will show log messages in IDE messages. But, there is also a ConsoleAppender which could be activated by setting `true` to `logAppenderConsole` option.
+
+## threadControl
+
+> **Type:** boolean
+
+`threadControl` is used to enable or disable [[@SupposeUiThread and @SupposeBackground|WorkingWithThreads#supposebackground]] annotation processing. These annotations can ensure that a method is called from the good thread. It is enabled (`true`) by default.
 
 # How to use options
 
