@@ -9,6 +9,8 @@ The `@OrmLiteDao` has two mandatory attributes :
 * `helper` should hold the class of your database helper (which should extend `com.j256.ormlite.android.apptools.OrmLiteSqliteOpenHelper`)
 * `model` should point to the model class that the DAO relates to. It should match the type of the first generic parameter of your [Dao](http://ormlite.com/javadoc/ormlite-core/com/j256/ormlite/dao/Dao.html)
 
+**Note :** For getting and releasing the helper, we use the [`OpenHelperManager`](http://ormlite.com/javadoc/ormlite-android/com/j256/ormlite/android/apptools/OpenHelperManager.html) class, which cannot handle two different helpers at the same time. So if you are using multiple database helpers, be careful with `OrmLiteDao` annotations. 
+
 Usage:
 
 ```java
