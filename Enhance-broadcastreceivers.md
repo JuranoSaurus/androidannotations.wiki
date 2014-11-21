@@ -54,8 +54,17 @@ public class MyIntentService extends BroadcastReceiver {
 	void anotherAction(@ReceiverAction.Extra("specialExtraName") String valueString, @ReceiverAction.Extra long valueLong) {
 		// ...
 	}
+
+	@Override
+	public void onReceive(Context context, Intent intent) {
+		// empty, will be overridden in generated subclass
+	}
 }
 ```
+> Since AndroidAnnotations **3.3**
+
+**Note:** Since [`BroadcastReceiver#onReceive`](http://developer.android.com/reference/android/content/BroadcastReceiver.html#onReceive%28android.content.Context,%20android.content.Intent%29) is abstract, you have to add an empty implementation. For convenience, we provide the [`AbstractBroadcastReceiver`](https://github.com/excilys/androidannotations/blob/develop/AndroidAnnotations/androidannotations-api/src/main/java/org/androidannotations/api/support/content/AbstractBroadcastReceiver.java) class, which implements that method, so you do not have to do in your actual class if you derive it. 
+
 ### Data Schemes
 
 With the `dataScheme` parameter you can set one or more dataSchemes that should be handled by the Receiver.
