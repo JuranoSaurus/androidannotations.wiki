@@ -30,3 +30,6 @@ MyIntentService.intent(getApplication()) //
 	.myAction("test") //
 	.start();
 ```
+> Since AndroidAnnotations **3.3**
+
+**Note:** Since [`IntentService#onHandleIntent`](http://developer.android.com/reference/android/app/IntentService.html#onHandleIntent%28android.content.Intent%29) is abstract, you have to add an empty implementation. For convenience, we provide the [`AbstractIntentService`](https://github.com/excilys/androidannotations/blob/develop/AndroidAnnotations/androidannotations-api/src/main/java/org/androidannotations/api/support/app/AbstractIntentService.java) class, which implements that method, so you do not have to do in your actual class if you derive it. 
