@@ -65,6 +65,14 @@ public class MyIntentService extends BroadcastReceiver {
 
 **Note:** Since [`BroadcastReceiver#onReceive`](http://developer.android.com/reference/android/content/BroadcastReceiver.html#onReceive%28android.content.Context,%20android.content.Intent%29) is abstract, you have to add an empty implementation. For convenience, we provide the [`AbstractBroadcastReceiver`](https://github.com/excilys/androidannotations/blob/develop/AndroidAnnotations/androidannotations-api/src/main/java/org/androidannotations/api/support/content/AbstractBroadcastReceiver.java) class, which implements that method, so you do not have to do in your actual class if you derive it. 
 
+**Note:** You can now pass multiple actions that should be handled by using the value of `@ReceiverAction`.
+```java 
+    @ReceiverAction({"MULTI_BROADCAST_ACTION1", "MULTI_BROADCAST_ACTION2"})
+    void multiAction(Intent intent) {
+        // ...
+    }
+```
+
 ### Data Schemes
 
 With the `dataScheme` parameter you can set one or more dataSchemes that should be handled by the Receiver.
