@@ -35,7 +35,9 @@ dependencies {
 
 apt {
     arguments {
-        androidManifestFile variant.processResources.manifestFile 
+        androidManifestFile variant.outputs[0].processResources.manifestFile
+        // if you have multiple outputs (when using splits), you may want to have other index than 0
+
         resourcePackageName 'com.myproject.package'
 
         // If you're using Android NBS flavors you should use the following line instead of hard-coded packageName
