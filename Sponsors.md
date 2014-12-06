@@ -9,9 +9,3 @@ The core of the AndroidAnnotations team consists of current and former **eBusine
 * Demonstrate the company technical skills in Java and Android
 
 [![Supported by eBusiness Information (Excilys Group)](https://github.com/excilys/androidannotations/wiki/img/supportedbylogo.png)](http://www.ebusinessinformation.fr)
-
-## CloudBees
-
-Through its [FOSS Free](http://www.cloudbees.com/resources/foss) program, CloudBees provides AndroidAnnotations with cloud-based Continuous Integration on Jenkins instances.
-
-[![Built on DEV@cloud](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)](https://androidannotations.ci.cloudbees.com)
