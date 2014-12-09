@@ -13,9 +13,9 @@ buildscript {
     }
     dependencies {
         // replace with the current version of the Android plugin
-        classpath 'com.android.tools.build:gradle:0.12.+'
-        // Since Android's Gradle plugin 0.11, you have to use android-apt >= 1.3
-        classpath 'com.neenbedankt.gradle.plugins:android-apt:1.4+'
+        classpath 'com.android.tools.build:gradle:1.0.0'
+        // replace with the current version of the android-apt plugin
+        classpath 'com.neenbedankt.gradle.plugins:android-apt:1.4'
     }
 }
 
@@ -72,7 +72,7 @@ android {
 }
 ```
 
-**Note:** Don't forget to adjust `android.sourceSets.main` configuration to fit your needs if necessery. For example, in IntelliJ source files are in `src/main` folder while in Eclipse there are in `src` folder. You should also specify the folder where the generated classes will be written.
+**Note:** Don't forget to adjust `android.sourceSets.main` configuration to fit your needs if necessary. For example, in IntelliJ source files are in `src/main` folder while in Eclipse there are in `src` folder. You should also specify the folder where the generated classes will be written.
 
 ## AndroidAnnotations Gradle plugin
 
