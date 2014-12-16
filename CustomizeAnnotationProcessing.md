@@ -50,6 +50,12 @@ The default log level is set to DEBUG. In case of issues, it could be useful to 
 
 By default, AA uses two appenders : `FileAppender` and `MessagerAppender`. The former will write in the log file and the latter will show log messages in IDE messages. But, there is also a ConsoleAppender which could be activated by setting `true` to `logAppenderConsole` option.
 
+## logAppenderFile
+
+> **Type:** boolean
+
+The `FileAppender` is used by default, since it is useful to see historically what happened if the processing crashed or bad code got generated. Unfortunately in some cases this file can cause file locking [problems](https://github.com/excilys/androidannotations/issues/961), so this parameter offers a way to disable it.
+
 ## threadControl
 
 > **Type:** boolean
