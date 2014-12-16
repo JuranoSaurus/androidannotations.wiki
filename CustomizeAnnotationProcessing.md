@@ -93,7 +93,7 @@ To pass annotation processing argument with maven you MUST use the `maven-compil
 		<compilerArgs>
 			<arg>-Atrace=true</arg>
 			<arg>-AlogLevel=trace</arg>
-			<arg>-AlogConsoleAppender=true</arg>
+			<arg>-AlogAppenderConsole=true</arg>
 		</compilerArgs>
 	</configuration>
 </plugin>
@@ -115,7 +115,7 @@ apt {
     arguments {
         // you can set annotation processing options here
         logLevel TRACE
-        logConsoleAppender true
+        logAppenderConsole true
     }
 }
 ```
