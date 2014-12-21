@@ -29,12 +29,36 @@ public class MyActivity extends Activity {
 
 The `@OrmLiteDao` annotation can be used from within [all enhanced components](Cookbook#enhanced-components).
 
+> Since AndroidAnnotations **3.1**
+
+The parameter `model` is deprecated since AndroidAnnotations 3.1 because the model class is inferred from the class of the annotated field.
+The parameter will be removed in a next major version of AndroidAnnotations.
+
+### RuntimeExceptionDao
+
 > Since AndroidAnnotations **3.0**
 
 Before 3.0, only subclasses of `Dao` could be annotated with `@OrmLiteDao`.
 Now we also handle subclasses of [RuntimeExceptionDao](http://ormlite.com/javadoc/ormlite-core/doc-files/ormlite_4.html#RuntimeExceptionDao)
 
-> Since AndroidAnnotations **3.1**
+> Since AndroidAnnotations **3.3**
 
-The parameter `model` is deprecated since AndroidAnnotations 3.1 because the model class is inferred from the class of the annotated field.
-The parameter will be removed in a next major version of AndroidAnnotations.
+It's now possible to inject custom classes that extend from `RuntimeExceptionDao`. The class requires a constructor that takes a `Dao` for the Model that should be used.
+
+```java
+public class UserRuntimeExceptionDao extends RuntimeExceptionDao<User, Long> {
+
+	public UserRuntimeExceptionDao(Dao<User, Long> dao) {
+		super(dao);
+	}
+
+}
+
+@EActivity
+public class MyActivity extends Activity {
+
+	@OrmLiteDao(helper = DatabaseHelper.class)
+	UserRuntimeExceptionDao userDao;
+
+}
+```
