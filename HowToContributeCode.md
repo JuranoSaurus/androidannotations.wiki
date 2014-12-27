@@ -25,7 +25,7 @@ Commit messages should be clear and follow the
 [standard git format](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
   * Always test features on as many **IDEs** and **build environments** as possible. The main reason is IDEs handle annotation-processing differently, Eclipse for example even uses it's own Java compiler.
   * Every feature/fix should have at least a **functional-test**. **Compile-time** test (in the AA-core project) should also be considered.
-  * Pay attention to **indentation and notation**. Formatting rules for this project can be found [here](https://github.com/excilys/androidannotations/blob/develop/AndroidAnnotations/androidannotations/.settings/org.eclipse.jdt.core.prefs), if you use Eclipse you can automatically format with `Ctrl + Shift + F`.
+  * Pay attention to **indentation and notation**. Formatting rules for this project can be found [here](https://github.com/excilys/androidannotations/blob/develop/AndroidAnnotations/androidannotations/.settings/org.eclipse.jdt.core.prefs), if you use Eclipse you can automatically format with `Ctrl + Shift + F`. We also have **checkstyle rules** to keep the formatting consistent, you can run `mvn checkstyle:check` to see whether your code conforms them (the CI build will also check and fail on wrong format).
 
 ## Merging a pull request (Not up-to-date with move to Github)
 
