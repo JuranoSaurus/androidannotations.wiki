@@ -124,3 +124,73 @@ public class PersonListActivity extends Activity {
     }
 }
 ```
+
+## RecyclerView and ViewHolder
+
+If you are using `RecyclerView` instead of a simple `ListView`, you should treat the situation a little bit differently. `RecyclerView.Adapter` creates `ViewHolder`s, instead of `View`s. Unfortunately you cannot enhance and inject into `ViewHolder` classes, but you can easily use `@EViewGroup` as for `ListView`s with a help of a modified adapter.
+
+Create a generic class which can be used to wrap all kind of `View`s into a `ViewHolder`:
+```java
+public class ViewWrapper<V extends View> extends RecyclerView.ViewHolder {
+
+    private V view;
+    
+    public ViewWrapper(V itemView) {
+        super(itemView);
+        view = itemView;
+    }
+    
+    public V getView() {
+        return view;
+    }
+}
+```
+
+Create a common base class for all `RecyclerView` adapters:
+
+```java
+public abstract class RecyclerViewAdapterBase<T, V extends View> extends RecyclerView.Adapter<ViewWrapper<V>> {
+
+    protected List<T> items = new ArrayList<T>();
+
+    @Override
+    public int getItemCount() {
+        return items.size();
+    }
+
+    @Override
+    public final ViewWrapper<V> onCreateViewHolder(ViewGroup parent, int viewType) {
+        return new ViewWrapper<V>(onCreateItemView(parent, viewType));
+    }
+    
+    protected abstract V onCreateItemView(ViewGroup parent, int viewType);
+
+    // additional methods to manipulate the items
+}
+```
+You can utilize the two classes with our `Person` example as follows:
+
+```java
+@EBean
+public class PersonAdapter extends RecyclerViewAdapterBase<Person, PersonItemView> {
+
+    @RootContext
+    Context context;
+    
+    @Override
+    protected PersonItemView onCreateItemView(ViewGroup parent, int viewType) {
+        return PersonItemView_.build(context);
+    }
+
+    @Override
+    public void onBindViewHolder(ViewWrapper<PersonItemView> viewHolder, int position) {
+        PersonItemView view = viewHolder.getView();
+        Person person = items.get(position);
+        
+        view.bind(person);
+    }
+
+}
+```
+
+If you create an interface for the `bind` method, you can even move up the implementation of `onBindViewHolder` to the base class.
