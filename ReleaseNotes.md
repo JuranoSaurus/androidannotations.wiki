@@ -22,7 +22,7 @@ Released on November 9, 2014
 * [#1154](https://github.com/excilys/androidannotations/pull/1154) Update `@Receiver` JavaDoc
 * [#1155](https://github.com/excilys/androidannotations/pull/1155) Update RoboGuice example for RoboGuice 2.0
 * [#1159](https://github.com/excilys/androidannotations/pull/1159) `@AfterExtras` annotation also overrides the `onNewIntent` method
-* [#1214](https://github.com/excilys/androidannotations/pull/1155) Don't add the extra methods in `IntentBuilder` with `@ServiceAction`
+* [#1214](https://github.com/excilys/androidannotations/pull/1214) Don't add the extra methods in `IntentBuilder` with `@ServiceAction`
 
 ### Bug fixes
 * [#1124](https://github.com/excilys/androidannotations/pull/1124) Fix validation of `@SupposeXXX`
