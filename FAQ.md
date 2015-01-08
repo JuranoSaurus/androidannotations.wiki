@@ -43,9 +43,9 @@ Some people will argue that generating code should be avoided as much as possibl
 
 ↑[Back to top](#wiki-general-questions)
 
-### <a href="#wiki-compare-roboguice" name="compare-roboguice">Q</a>  How do you compare to [RoboGuice](http://code.google.com/p/roboguice) ?
+### <a href="#wiki-compare-roboguice" name="compare-roboguice">Q</a>  How do you compare to [RoboGuice](https://github.com/roboguice/roboguice/) ?
 
-[RoboGuice](http://code.google.com/p/roboguice) is a great project that enables dependency injection on Android, using Guice. It also provides specific annotations that are very similar to **AndroidAnnotations** ones (injection of views, etc).
+[RoboGuice](https://github.com/roboguice/roboguice/) is a great project that enables dependency injection on Android, using Guice. It also provides specific annotations that are very similar to **AndroidAnnotations** ones (injection of views, etc).
 
 However, **RoboGuice** read those annotations at **runtime**, and injects the fields using reflection, which may impact the runtime **performances**.
 
