@@ -114,8 +114,8 @@ dependencies {
 apt {
     arguments {
         // you can set annotation processing options here
-        logLevel TRACE
-        logAppenderConsole true
+        logLevel 'TRACE'
+        logAppenderConsole 'true'
     }
 }
 ```
