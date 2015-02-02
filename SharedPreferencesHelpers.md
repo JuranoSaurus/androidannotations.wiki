@@ -96,8 +96,8 @@ public interface MyPrefs {
     @DefaultString(value = "John", keyRes = R.string.myPrefKey)
     String name();
 
-    @DefaultRes
-    String defaultPrefAge(keyRes = R.string.myOtherPrefKey);
+    @DefaultRes(keyRes = R.string.myOtherPrefKey)
+    String defaultPrefAge();
 }
 ```
 
