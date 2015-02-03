@@ -79,7 +79,7 @@ public interface MyPrefs {
     @DefaultRes(R.string.defaultPrefName)
     String resourceName();
 
-    @DefaultRes
+    @DefaultRes // uses 'R.string.defaultPrefAge' to set default value
     String defaultPrefAge();
 }
 ```
