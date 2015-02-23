@@ -30,7 +30,7 @@ public class MyIntentService extends IntentService {
 
 You can start an enhanced IntentService via the inner Builder :
 ```java
-MyIntentService.intent(getApplication()) //
+MyIntentService_.intent(getApplication()) //
 	.myAction("test") //
 	.start();
 ```
