@@ -7,6 +7,10 @@ As for `@EService`, you can then start using most AA annotations, except the one
 @EIntentService
 public class MyIntentService extends IntentService {
 
+	public MyIntentService() {
+		super("MyIntentService");
+	}
+
 	@ServiceAction
 	void mySimpleAction() {
 		// ...
