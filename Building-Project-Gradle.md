@@ -41,7 +41,7 @@ apt {
         resourcePackageName 'com.myproject.package'
 
         // If you're using Android NBS flavors you should use the following line instead of hard-coded packageName
-        // resourcePackageName android.defaultConfig.packageName
+        // resourcePackageName android.defaultConfig.applicationId
 
         // You can set optional annotation processing options here, like these commented options:
         // logLevel 'INFO'
