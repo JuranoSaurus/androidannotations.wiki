@@ -1,6 +1,6 @@
 Thanks a lot to all the [contributors](https://github.com/excilys/androidannotations/graphs/contributors)!
 
-Releases are available as [standalone jars](Download) or via [Maven](Building-Project-Maven-Eclipse).
+Releases are available as [standalone jars](Download) or via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
 <h2>Latest stable release : 3.2 <a href="#wiki-3.2" name="3.2">#</a></h2>
 
