@@ -56,7 +56,7 @@ The main.xml layout works as usual :
 </LinearLayout>
 ```
 
-* Save the file (Eclipse will compile it, and generate a subclass of `MyActivity`, named `MyActivity_`)
+* Save the file (Eclipse will compile it, and generate a subclass of `MyActivity`, named `MyActivity_`). In IntelliJ / Android Studio, click *Make* to generate.
 
 * Register `MyActivity_` instead of `MyActivity` in your manifest :
 
