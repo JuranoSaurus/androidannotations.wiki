@@ -13,13 +13,13 @@ Add the following dependencies:
 	<dependency>
 		<groupId>org.androidannotations</groupId>
 		<artifactId>androidannotations</artifactId>
-		<version>3.1</version>
+		<version>3.2</version>
 		<scope>provided</scope>
 	</dependency>
 	<dependency>
 		<groupId>org.androidannotations</groupId>
 		<artifactId>androidannotations-api</artifactId>
-		<version>3.1</version>
+		<version>3.2</version>
 	</dependency>
 </dependencies>
 ```
@@ -32,7 +32,7 @@ Make sure your project is built at least with Java 1.6:
 		<!-- [...] -->
 		<plugin>
 			<artifactId>maven-compiler-plugin</artifactId>
-			<version>3.1</version>
+			<version>3.3</version>
 			<configuration>
 				<source>1.6</source>
 				<target>1.6</target>
@@ -57,13 +57,13 @@ If you want to use snapshot versions of **AndroidAnnotations**, you should confi
 	<dependency>
 		<groupId>org.androidannotations</groupId>
 		<artifactId>androidannotations</artifactId>
-		<version>3.2-SNAPSHOT</version>
+		<version>3.3-SNAPSHOT</version>
 		<scope>provided</scope>
 	</dependency>
 	<dependency>
 		<groupId>org.androidannotations</groupId>
 		<artifactId>androidannotations-api</artifactId>
-		<version>3.2-SNAPSHOT</version>
+		<version>3.3-SNAPSHOT</version>
 	</dependency>
 </dependencies>
 <!-- [...] -->
