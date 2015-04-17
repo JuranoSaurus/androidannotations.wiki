@@ -1,3 +1,7 @@
+## Note
+* Please read the [[Configuration]] page first
+* Looking for an example? See [this project](https://github.com/excilys/androidannotations/tree/master/examples/gradle).
+
 ## Annotation processor Gradle plugin
 
 > Preferred way
@@ -83,3 +87,6 @@ There is also a [Gradle AndroidAnnotations Plugin](https://github.com/ealden/gra
 Unfortunately this plugin seems to not be maintained anymore.
 
 Instructions can be found in the [plugin wiki](https://github.com/ealden/gradle-androidannotations-plugin/wiki).
+
+## Next step
+* [[Start using|FirstActivity]] AndroidAnnotations
