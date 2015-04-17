@@ -1,5 +1,9 @@
 > Since Android Studio [removes](https://groups.google.com/forum/?fromgroups#!topic/maven-android-developers/BQAODDIrASo) the Maven-related configurations, it is recommended to use IntelliJ IDEA instead
 
+## Note
+* Please read the [[Configuration]] page first
+* Looking for an example? See [this project](https://github.com/excilys/androidannotations/tree/master/examples/maveneclipse).
+
 ## Importing your project into IntelliJ
 
 * In IntelliJ, go to **Open...**
