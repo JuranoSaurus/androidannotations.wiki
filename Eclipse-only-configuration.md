@@ -30,3 +30,6 @@ Please note that there are two important JARs in AndroidAnnotations:
 * If you get a `java.lang.IllegalArgumentException: already added: Lorg/androidannotations/annotations/AfterInject;` when compiling, please check that you did **not** put the processor jar `androidannotations-X.X.X.jar` in the `libs` folder.
 
 * If you get a `java.lang.NoClassDefFoundError` at runtime, please verify in `project properties > Java Build Path > Order and Export` that `androidannotations-xxx-api.jar` is checked.
+
+## Next step
+* [[Start using|FirstActivity]] AndroidAnnotations
