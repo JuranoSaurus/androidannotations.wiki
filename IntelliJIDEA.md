@@ -1,3 +1,7 @@
+## Notes
+
+* Please read the [[Configuration]] page first
+
 ## Setting up the project
 
 Please note that there are two important JARs in AndroidAnnotations:
