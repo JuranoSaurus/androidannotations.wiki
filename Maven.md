@@ -13,13 +13,13 @@ Add the following dependencies:
 	<dependency>
 		<groupId>org.androidannotations</groupId>
 		<artifactId>androidannotations</artifactId>
-		<version>3.2</version>
+		<version>XXX</version>
 		<scope>provided</scope>
 	</dependency>
 	<dependency>
 		<groupId>org.androidannotations</groupId>
 		<artifactId>androidannotations-api</artifactId>
-		<version>3.2</version>
+		<version>XXX</version>
 	</dependency>
 </dependencies>
 ```
@@ -57,13 +57,13 @@ If you want to use snapshot versions of **AndroidAnnotations**, you should confi
 	<dependency>
 		<groupId>org.androidannotations</groupId>
 		<artifactId>androidannotations</artifactId>
-		<version>3.3-SNAPSHOT</version>
+		<version>YYY-SNAPSHOT</version>
 		<scope>provided</scope>
 	</dependency>
 	<dependency>
 		<groupId>org.androidannotations</groupId>
 		<artifactId>androidannotations-api</artifactId>
-		<version>3.3-SNAPSHOT</version>
+		<version>YYY-SNAPSHOT</version>
 	</dependency>
 </dependencies>
 <!-- [...] -->
