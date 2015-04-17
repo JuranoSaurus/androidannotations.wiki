@@ -112,11 +112,11 @@ If you don't have access to the configuration of this repository to add **Androi
                                <activeByDefault>true</activeByDefault>
                        </activation>
                        <repositories>
-				<repository>
-					<id>snapshots-repository</id>
-					<name>Sonatype oss snapshot repo</name>
-					<url>https://oss.sonatype.org/content/repositories/snapshots</url>
-				</repository>
+                               <repository>
+                                       <id>snapshots-repository</id>
+                                       <name>Sonatype oss snapshot repo</name>
+                                       <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+                               </repository>
                        </repositories>
                </profile>
        </profiles>
