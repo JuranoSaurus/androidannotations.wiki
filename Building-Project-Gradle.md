@@ -1,6 +1,3 @@
-## Note
-* Looking for an example? See [this project](https://github.com/excilys/androidannotations/tree/master/examples/gradle).
-
 ## Annotation processor Gradle plugin
 
 > Preferred way
@@ -88,4 +85,4 @@ Unfortunately this plugin seems to not be maintained anymore.
 Instructions can be found in the [plugin wiki](https://github.com/ealden/gradle-androidannotations-plugin/wiki).
 
 ## Next step
-* [[Start using|FirstActivity]] AndroidAnnotations
+* Configure [[Eclipse|Eclipse-Project-Configuration]] or [[Intellij / Android Studio|Gradle-IntelliJ]]
