@@ -68,3 +68,6 @@ Now ivy is retrieving the dependencies (and the source files if available): the 
 * When AndroidAnnotations is activated, You should now see any annotation problem as a regular error marker within the editor and in the _**Problem**_ view.
 
 * Your project name should be identical to the name of the folder containing the project. When importing a project in Eclipse, the project name used is the name of the folder. Since the annotation jar is referenced by `projectName/lib/androidannotations-X.X.X.jar`, you may otherwise encounter errors when coworkers import your project.
+
+## Next step
+* [[Start using|FirstActivity]] AndroidAnnotations
