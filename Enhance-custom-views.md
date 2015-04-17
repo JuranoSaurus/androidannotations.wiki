@@ -4,8 +4,6 @@
 
 If you notice that you're **duplicating** some parts of your layouts in different locations in your app, and that you're duplicating and calling the same methods **again and again** to control these parts, then a custom component can probably make your life **a lot easier** !
 
-![Custom component usage example](http://img32.imageshack.us/img32/603/evg.png)
-
 # Custom Views with **@EView**
 
 > Since AndroidAnnotations **2.4**
@@ -92,7 +90,7 @@ First of all, let's create a layout XML file for this component.
 </merge>
 ```
 
-> Did you know about [the merge tag](http://img43.imageshack.us/img43/2214/device20120117235606.png) ? When this layout will get inflated, the childrens will be added directly to the parent, you'll save a level in the view hierarchy. 
+> Did you know about [the merge tag](http://developer.android.com/training/improving-layouts/reusing-layouts.html#Merge) ? When this layout will get inflated, the childrens will be added directly to the parent, you'll save a level in the view hierarchy. 
 
 As you can see I used some **RelativeLayout specific layout attributes** (*layout_alignParentRight*, *layout_alignBottom*, *layout_toLeftOf*, etc...), it's because I'm *assuming* my layout will be inflated in a *RelativeLayout*. And that's indeed what I'll do !
 
