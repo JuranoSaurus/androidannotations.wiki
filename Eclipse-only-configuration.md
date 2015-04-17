@@ -1,3 +1,6 @@
+## Note
+* Looking for an example? See [this project](https://github.com/excilys/androidannotations/tree/master/examples/HelloWorldEclipse).
+
 ## Configuring Eclipse
 
 Please note that there are two important JARs in AndroidAnnotations:
