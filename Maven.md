@@ -32,7 +32,7 @@ Make sure your project is built at least with Java 1.6:
 		<!-- [...] -->
 		<plugin>
 			<artifactId>maven-compiler-plugin</artifactId>
-			<version>3.3</version>
+			<version>3.1</version>
 			<configuration>
 				<source>1.6</source>
 				<target>1.6</target>
