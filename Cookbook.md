@@ -67,7 +67,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * How to use the simple [Rest API](Rest API)
 * [[Authenticated Rest Client]]
 * How to [trace the execution of your code](Trace-Method-Execution)
-* Easily setting your activity to [[no title / fullscreen|NoTitleAndFullscreen]]
+* Easily setting your activity [window features][WindowFeatureAndFullscreen]
 * How to [[unit test your application]]
 * How to use typesafe [SharedPreferences](SharedPreferencesHelpers) 
 * How to handle [SQLite Transactions](SQLiteTransactions)
