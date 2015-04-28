@@ -2,7 +2,65 @@ Thanks a lot to all the [contributors](https://github.com/excilys/androidannotat
 
 Releases are available as [standalone jars](Download) or via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 3.2 <a href="#wiki-3.2" name="3.2">#</a></h2>
+<h2>Latest stable release : 3.3 <a href="#wiki-3.3" name="3.3">#</a></h2>
+
+Released on April 30, 2015
+
+### Main changes
+* [#1110](https://github.com/excilys/androidannotations/pull/1110) New [processing option](CustomizeAnnotationProcessing#logappenderfile) `logAppenderFile`, which can be used to turn off logging to file
+* [#1162](https://github.com/excilys/androidannotations/pull/1162) [New set of annotations](PreferenceHelpers) for injecting `Preference` and co. : `@PreferenceScreen`, `@PreferenceByKey`, `@PreferenceChange`, `@PreferenceClick`, `@AfterPreferences`, `@PreferenceHeaders`
+* [#1166](https://github.com/excilys/androidannotations/pull/1166) Support for *Spring for Android* (rest-template) 2.0 in the [Rest API](Rest API)
+* [#1186](https://github.com/excilys/androidannotations/pull/1186) Add `forceLayoutInjection` parameter to [`@EFragment`](Enhance-Fragments#forcing-layout-injection), to override layout from super classes (useful for `ListFragment`)
+* [#1195](https://github.com/excilys/androidannotations/pull/1195) New [processing option](CustomizeAnnotationProcessing#threadcontrol) `threadControl`, which can turn off [thread control](WorkingWithThreads#supposebackground) (`@SupposeBackground`, `@SupposeUi`)
+* [#1234](https://github.com/excilys/androidannotations/pull/1234) Allow multiple actions for [`@ReceiverAction`](Enhance BroadcastReceivers#receiveraction)
+* [#1252](https://github.com/excilys/androidannotations/pull/1252) Allow injection of custom `RuntimeExceptionDao` with [`@OrmLiteDao`](Ormlite)
+* [#1292](https://github.com/excilys/androidannotations/pull/1292) *RoboGuice* 3 [integration](RoboGuiceIntegration)
+* [#1297](https://github.com/excilys/androidannotations/pull/1297) Add support for `Bundle` [parameter](http://developer.android.com/reference/android/app/ActivityOptions.html) when starting `Activity` with the generated builder
+
+### Minor changes
+* [#1379](https://github.com/excilys/androidannotations/pull/1379) Add [`@SystemService`](SystemServices) support for new services in API 21 and 22
+* [#1364](https://github.com/excilys/androidannotations/pull/1364) Allow abstract [`@EApplication`](Enhancing-the-Application-class) not registered in the manifest
+* [#1330](https://github.com/excilys/androidannotations/pull/1330) Make injected [beans](Enhance-custom-classes) available in `Activity.onPrepareOptionsMenu`
+* [#1361](https://github.com/excilys/androidannotations/pull/1361) Clarify license of generated code (there is absolutely no license)
+* [#1296](https://github.com/excilys/androidannotations/pull/1296) Allow subclasses to override [`@OptionsItem`](Handling-options-menu) handling
+* [#1281](https://github.com/excilys/androidannotations/pull/1281) Do not copy [`@Inherited`](https://docs.oracle.com/javase/7/docs/api/java/lang/annotation/Inherited.html) annotations to generated subclasses and overriden methods
+* [#1255](https://github.com/excilys/androidannotations/pull/1255) Add abstract convenience classes, to remove the need of dummy override with [`@ReceiverAction`](Enhance-broadcastreceivers) and [`@ServiceAction`](Enhance-IntentServices)
+* [#1272](https://github.com/excilys/androidannotations/pull/1272) Make `AbstractPrefField` class generic, which is used by [`SharedPreferences` helpers](SharedPreferencesHelpers)
+
+### Bug fixes
+* [#1224](https://github.com/excilys/androidannotations/pull/1224) Fix `BLUETOOTH_SERVICE` injection with [`@SystemService`](SystemServices)
+* [#1245](https://github.com/excilys/androidannotations/pull/1245) Release `OpenHelperManager` with [`@OrmLiteDao`](Ormlite) to avoid unnecessary database lock
+* [#1267](https://github.com/excilys/androidannotations/pull/1267) Fix possible repeated `@SuppressWarnings` with [`@EView`](Enhance-custom-views), which cause compilation error
+* [#1275](https://github.com/excilys/androidannotations/pull/1275) Fix [`@AfterViews`](Injecting-Views) being called multiple times when same `Fragment` instance is re-added
+* [#1282](https://github.com/excilys/androidannotations/pull/1282) Fix `camelCase` to `snake_case` conversion (used by a bunch of annotations)
+* [#1283](https://github.com/excilys/androidannotations/pull/1283) Fix NPE when AA tries to inject into an already invalidated enhanced class
+* [#1286](https://github.com/excilys/androidannotations/pull/1286) Fix [`@Receiver`](Receiving-intents) not being called with `OnAttachOndetach` and `LocalBroadcastManager`
+* [#1289](https://github.com/excilys/androidannotations/pull/1289) Fix log file being resolved multiple times
+* [#1293](https://github.com/excilys/androidannotations/pull/1293) Improve fix [#1289](https://github.com/excilys/androidannotations/pull/1289)
+* [#1294](https://github.com/excilys/androidannotations/pull/1294) Fix for `Parcelable[]` `ClassCastException` when restoring from `Bundle` (used by a bunch of annotations)
+* [#1325](https://github.com/excilys/androidannotations/pull/1325) Fix stackoverlow when [`@InstanceState`](Save-instance-state) is used on a `Bundle` field
+* [#1328](https://github.com/excilys/androidannotations/pull/1328) Fix constructor validation with [`@EIntentService`](Enhance-IntentServices), no-arg constructor is required
+* [#1342](https://github.com/excilys/androidannotations/pull/1342) Fix classpath of [`HelloWorldEclipse`](https://github.com/excilys/androidannotations/tree/master/examples/HelloWorldEclipse) example
+* [#1353](https://github.com/excilys/androidannotations/pull/1353) Fix [`@ViewById`](Injecting-Views) with generic types
+* [#1357](https://github.com/excilys/androidannotations/pull/1357) [`@DefaultStringSet`](SharedPreferenceHelpers) now returns an empty set by default
+* [#1370](https://github.com/excilys/androidannotations/pull/1370) Fix [`@RoboGuice`](RoboGuiceIntegration) listener field injections
+* [#1371](https://github.com/excilys/androidannotations/pull/1371) Fix infinite processing when a non-abstract enhanced inner class is present in an abstract class (this is not allowed since now)
+* [#1380](https://github.com/excilys/androidannotations/pull/1380) Fix injecting `AppWidgetManager` with [`@SystemService`](SystemServices)
+* [#1382](https://github.com/excilys/androidannotations/pull/1382) Fix `Serializable` `List` not working with [`@FragmentArg`](FragmentArg) and others, now only classes implementing `Serializable` can be used (like `ArrayList`)
+
+### Contributors
+* Csaba Kozák [@WonderCsabo](https://github.com/excilys/androidannotations/commits?author=WonderCsabo)
+* Yoann Delouis [@yDeoluis](https://github.com/excilys/androidannotations/commits?author=yDeoluis)
+* [@dodgex](https://github.com/excilys/androidannotations/commits?author=dodgex)
+* Jiongxuan Zhang [@jiongxuan](https://github.com/excilys/androidannotations/commits?author=jiongxuan)
+* Nils Andreas Svee [@Lochnair](https://github.com/excilys/androidannotations/commits?author=Lochnair)
+* Roy Clarkson [@royclarkson](https://github.com/excilys/androidannotations/commits?author=royclarkson)
+* Vincent Pizzo [@vincentjames501](https://github.com/excilys/androidannotations/commits?author=vincentjames501)
+* [@chvndb](https://github.com/excilys/androidannotations/commits?author=chvndb)
+* [@honghe](https://github.com/excilys/androidannotations/commits?author=honghe)
+* Ar Ruf [@arnaudruffin](https://github.com/excilys/androidannotations/commits?author=arnaudruffin)
+
+<h2>3.2 <a href="#wiki-3.2" name="3.2">#</a></h2>
 
 Released on November 9, 2014
 
