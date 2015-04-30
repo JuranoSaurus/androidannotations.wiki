@@ -6,13 +6,17 @@
 
 Since this release RoboGuice 1 support has been dropped in favor of RoboGuice 2.
 
+> Since AndroidAnnotations **3.3**
+
+Since this release RoboGuice 3 and newer is only supported.
+
 [![Android Annotations Logo](https://github.com/excilys/androidannotations/wiki/img/aa-logo.png)](https://github.com/excilys/androidannotations/wiki/GettingStarted) | [![Roboguice Logo](http://roboguice.googlecode.com/files/roboguice.png)](http://code.google.com/p/roboguice) |
 ---|---------------|
 
-## Integrating RoboGuice and AndroidAnnotation
+## Integrating RoboGuice and AndroidAnnotations
 
   1. [Add AndroidAnnotations](GettingStarted) to your project.
-  2. [Add RoboGuice](http://code.google.com/p/roboguice/wiki/Installation) to your project.
+  2. [Add RoboGuice](https://github.com/roboguice/roboguice/wiki) to your project.
   3. Instead of having activities that inherit from `RoboActivity`, simply annotate them with `@RoboGuice`.
   4. Looking for a working example ? Have a look [RoboGuiceExample](https://github.com/excilys/androidannotations/tree/develop/examples/RoboGuiceExample)!
 ```java
@@ -46,9 +50,9 @@ public class AstroListener {
 ```
 
 ## What are the advantages of using RoboGuice?
-[RoboGuice](http://code.google.com/p/roboguice/) brings the power of the [Guice framework](http://code.google.com/p/google-guice/) to your Android application. It means that you can benefit from dependency injection advantages : low coupling, higher maintainability.
+[RoboGuice](https://github.com/roboguice/roboguice/) brings the power of the [Guice framework](https://github.com/google/guice) to your Android application. It means that you can benefit from dependency injection advantages : low coupling, higher maintainability.
 
 ## What are the advantages of using AndroidAnnotations?
   * Compile time injection of Android components (=> no perf impact)
   * Extending `RoboActivity` is not needed any more. This basically mean that you can inherit from any activity class, even those not supported by `RoboGuice`. Think about it if you want to use other frameworks that require you to extends their own base activity class.
-  * Support for `@Click`, `@Background`, `@UiThread`, `@UiThreadDelayed`, `@ItemSelected`, etc.
+  * Support for `@Click`, `@Background`, `@UiThread`, `@ItemSelect`, etc.
