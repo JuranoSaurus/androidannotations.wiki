@@ -27,13 +27,6 @@ This page is addressed to **AndroidAnnotations** developers. It documents the st
 </settings>
 ```
 
-## Before releasing
-
-  * Update the **HelloWorldEclipse** project with the new **AndroidAnnotation** version number : In project properties, fix build path and annotation processing factory path.
-  * Update the **RoboGuiceExample** project with the new **AndroidAnnotation** version number : In project properties, fix build path and annotation processing factory path. Update RoboGuice jars if necessary.
-  * Update the **MavenEclipse** project with the new **AndroidAnnotation** version number: update the version in the POM.
-  * Update the **Gradle** project with the new **AndroidAnnotation** version number: update the version in the build.gradle file.
-
 ## Releasing
 
   * To create a new release, simply enter the following commands, after replacing `<release-ver>` (e.g. **2.0**) and `<next-dev-ver>` (e.g **2.1-SNAPSHOT**) with the good values. 
@@ -55,7 +48,10 @@ git push origin :release/<release-ver>
 Then you need to close and release the staging repository on [Sonatype Nexus OSS](https://oss.sonatype.org/index.html). Once done, it will be synced to Maven Central a few hours later.
 
 ## After releasing
-
+  * Update the **HelloWorldEclipse** project with the new **AndroidAnnotation** version number : In project properties, fix build path and annotation processing factory path.
+  * Update the **RoboGuiceExample** project with the new **AndroidAnnotation** version number : update the version in the build.gradle file.
+  * Update the **MavenEclipse** project with the new **AndroidAnnotation** version number: update the version in the POM.
+  * Update the **Gradle** project with the new **AndroidAnnotation** version number: update the version in the build.gradle file.
   * Update the [Download](Download) wiki page with the latest version number (2 places)
   * Update the [Release Notes](ReleaseNotes) wiki page with this release notes (new features, bug fixes, etc)
   * Update the [sidebar](https://github.com/excilys/androidannotations/wiki/_Sidebar/_edit)
