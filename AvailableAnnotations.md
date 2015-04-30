@@ -131,3 +131,11 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@DefaultRes|SharedPreferencesHelpers#default-resource-value]]
 * [[@Pref|SharedPreferencesHelpers]]
 * [[@SharedPref|SharedPreferencesHelpers]]
+
+## Preference API helpers
+* [[@PreferenceScreen|PreferenceHelpers]]
+* [[@PreferenceHeaders|PreferenceHelpers]]
+* [[@PreferenceByKey|PreferenceHelpers]]
+* [[@PreferenceChange|PreferenceHelpers]]
+* [[@PreferenceClick|PreferenceHelpers]]
+* [[@AfterPreferences|PreferenceHelpers]]
