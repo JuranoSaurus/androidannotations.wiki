@@ -69,6 +69,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * Easily setting your activity [window features][WindowFeatureAndFullscreen]
 * How to [[unit test your application]]
 * How to use typesafe [SharedPreferences](SharedPreferencesHelpers) 
+* How to use [`PreferenceActivity`, `PreferenceFragment` and `Preference`s](PreferenceHelpers) 
 * How to handle [SQLite Transactions](SQLiteTransactions)
 * How to handle [Android backward compatibility](Android-Backward-Compatibility)
 * How to handle [Activity results](OnActivityResult)
