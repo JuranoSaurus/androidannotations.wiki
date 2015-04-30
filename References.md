@@ -37,6 +37,7 @@
 * Quick [reference](http://ttlnews.blogspot.com/2011/08/using-dependency-injection-and.html) to **AndroidAnnotations** and **RoboGuice**.
 * [Article](http://mdbsoftwares.blogspot.com/2011/07/android-annotations.html) describing **AndroidAnnotations**.
 * The author of ActiveAndroid [suggest](http://tracker.activeandroid.com/boards/2/topics/307) to someone that he should use **AndroidAnnotations**.
+* A Brazilian [article](http://www.devmedia.com.br/android-annotations-reduza-a-quantidade-de-codigo/31171) about **AndroidAnnotations**
 
 ## Quotes
 
