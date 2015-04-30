@@ -4,7 +4,7 @@
 
 > Since AndroidAnnotations **3.1**
 
-Since this release RoboGuice 1 support has been dropped in favor of RogoGuice 2.
+Since this release RoboGuice 1 support has been dropped in favor of RoboGuice 2.
 
 [![Android Annotations Logo](https://github.com/excilys/androidannotations/wiki/img/aa-logo.png)](https://github.com/excilys/androidannotations/wiki/GettingStarted) | [![Roboguice Logo](http://roboguice.googlecode.com/files/roboguice.png)](http://code.google.com/p/roboguice) |
 ---|---------------|
@@ -14,7 +14,7 @@ Since this release RoboGuice 1 support has been dropped in favor of RogoGuice 2.
   1. [Add AndroidAnnotations](GettingStarted) to your project.
   2. [Add RoboGuice](http://code.google.com/p/roboguice/wiki/Installation) to your project.
   3. Instead of having activities that inherit from `RoboActivity`, simply annotate them with `@RoboGuice`.
-  4. Looking for a working example ? Have a look [RoboGuiceExample](http://code.google.com/p/androidannotations/source/browse/RoboGuiceExample)!
+  4. Looking for a working example ? Have a look [RoboGuiceExample](https://github.com/excilys/androidannotations/tree/develop/examples/RoboGuiceExample)!
 ```java
 @EActivity(R.layout.main)
 @RoboGuice({AstroListener.class, AnotherListener.class})
