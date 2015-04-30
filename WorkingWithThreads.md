@@ -1,6 +1,6 @@
 > Since AndroidAnnotations **1.0**
 
-**Get rid of AsyncTasks!!**
+**Get rid of AsyncTasks!**
 
 ## @Background
 
