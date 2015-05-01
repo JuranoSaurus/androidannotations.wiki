@@ -50,7 +50,7 @@ Released on April 30, 2015
 
 ### Contributors
 * Csaba Kozák [@WonderCsabo](https://github.com/excilys/androidannotations/commits?author=WonderCsabo)
-* Yoann Delouis [@yDeoluis](https://github.com/excilys/androidannotations/commits?author=yDeoluis)
+* Yoann Delouis [@yDelouis](https://github.com/excilys/androidannotations/commits?author=yDelouis)
 * [@dodgex](https://github.com/excilys/androidannotations/commits?author=dodgex)
 * Jiongxuan Zhang [@jiongxuan](https://github.com/excilys/androidannotations/commits?author=jiongxuan)
 * Nils Andreas Svee [@Lochnair](https://github.com/excilys/androidannotations/commits?author=Lochnair)
