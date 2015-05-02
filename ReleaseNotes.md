@@ -93,7 +93,7 @@ Released on November 9, 2014
 
 ### Contributors
 * Csaba Kozák [@WonderCsabo](https://github.com/excilys/androidannotations/commits?author=WonderCsabo)
-* Yoann Delouis [@yDeoluis](https://github.com/excilys/androidannotations/commits?author=yDeoluis)
+* Yoann Delouis [@yDelouis](https://github.com/excilys/androidannotations/commits?author=yDelouis)
 * [@dodgex](https://github.com/excilys/androidannotations/commits?author=dodgex)
 * Drozdov Artyom [@Artyomcool](https://github.com/excilys/androidannotations/commits?author=Artyomcool)
 * Nikolay Belikov [@nbelikov](https://github.com/excilys/androidannotations/commits?author=nbelikov)
