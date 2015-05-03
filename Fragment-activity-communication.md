@@ -1,4 +1,6 @@
-> Since AndroidAnnotations 3.1
+# This is a planned feature, does not exist yet
+
+> Since AndroidAnnotations X.Y
 
 ## Introduction
 The `@Shared` and `@Share` annotations enable an `Activity` to share complex objects with its `Fragment`.
