@@ -62,6 +62,12 @@ The `FileAppender` is used by default, since it is useful to see historically wh
 
 `threadControl` is used to enable or disable [[@SupposeUiThread and @SupposeBackground|WorkingWithThreads#supposebackground]] annotation processing. These annotations can ensure that a method is called from the good thread. It is enabled (`true`) by default.
 
+## classSuffix
+
+> **Type:** String
+
+`classSuffix` is used to change the suffix of enhanced classes like Activities with `@EActivity`. The default value is `_`.
+
 # How to use options
 
 You should first check the [configuration](https://github.com/DayS/androidannotations/wiki/Configuration) page to verify your configuration is fine according to your build tool and IDE. Then, please follow one of these instructions to customize annotation processing.
