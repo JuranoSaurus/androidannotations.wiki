@@ -83,6 +83,27 @@ For example, this can be used to log each request or to handle custom authentica
 
 Before this version you can manualy add interceptors into RestTemplate instance by adding a `getRestTemplate` method in your interface. [[More information|Rest-API#resttemplate]] about this on this page.
 
+> Since AndroidAnnotations **3.1**
+
+It is possible to inject an [`@EBean`](Enhance custom classes) interceptor easily. Just add your annotated class to the `interceptors` parameter, and AA will inject the interceptor with all its dependencies.
+
+```java
+@EBean
+public class MyInterceptor implements ClientHttpRequestInterceptor {
+    @RootContext
+    Context context;
+
+    // ...
+}
+
+
+@Rest(converters = { MappingJacksonHttpMessageConverter.class }, interceptors = { MyInterceptor.class })
+public interface MyRestClient {
+    @Get("/events")
+    EventList getEvents();
+}
+```
+
 ## Error handler
 
 > Since AndroidAnnotations **3.0**
