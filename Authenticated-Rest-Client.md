@@ -8,7 +8,7 @@ AndroidAnnotations `@Rest` annotation generates an implementation that uses [Spr
 
 Let's say we have the following rest client:
 ```java
-@Rest("http://some.server.com/services")
+@Rest(rootUrl = "http://some.server.com/services", interceptors = MyAuthInterceptor.class)
 public interface RestClient {
     @Get("/events")
     EventList getEvents();
@@ -48,7 +48,9 @@ public class MyAuthInterceptor implements ClientHttpRequestInterceptor {
 }
 ```
 
-Then, it's just a matter of manually adding the `ClientHttpRequestInterceptor` to the `RestTemplate` used by our `RestClient`:
+> Before AndroidAnnotations **3.1**
+ 
+It was not possible to inject an [`@EBean`](Enhance custom classes) `ClientHttpRequestInterceptor` interceptor object to the `RestTemplate` via the `interceptors` parameter, so you had to do it manually:
 
 ```java
 @EActivity
@@ -69,5 +71,3 @@ public class MyActivity extends Activity {
     }
 }
 ```
-
-> We agree that manual binding is not perfect, and we may provide better ways in the future
