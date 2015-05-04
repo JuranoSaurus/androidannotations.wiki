@@ -104,6 +104,29 @@ public interface MyRestClient {
 }
 ```
 
+## RequestFactory
+
+> Since AndroidAnnotations **3.1**
+
+You can also set the `RequestFactory` of your choice. Just as for `Interceptors`, you can inject an [`@EBean`](Enhance custom classes) request factory.
+
+```java
+@EBean
+public class MyRequestFactory implements ClientHttpRequestFactory {
+    @RootContext
+    Context context;
+
+    // ...
+}
+
+
+@Rest(converters = { MappingJacksonHttpMessageConverter.class }, requestFactory = MyRequestFactory.class)
+public interface MyRestClient {
+    @Get("/events")
+    EventList getEvents();
+}
+```
+
 ## Error handler
 
 > Since AndroidAnnotations **3.0**
