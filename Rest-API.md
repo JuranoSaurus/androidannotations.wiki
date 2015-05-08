@@ -17,7 +17,7 @@ The Rest API works with a `@Rest` annotated interface. It's the entry point.
 You **MUST** define `converters` field on this `@Rest` annotation, which corresponds to the Spring `HttpMessageConverter`s that will be provided to the `RestTemplate`.
 
 ```java
-@Rest(converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
     @Get("/events")
     EventList getEvents();
@@ -26,19 +26,19 @@ public interface MyRestClient {
 
 If multiple converters are defined, then Spring will run through them until it finds one able to handle the requests mime type.  For example:
 ```java
-@Rest(converters = { MappingJacksonHttpMessageConverter.class, StringHttpMessageConverter.class })
+@Rest(converters = { MappingJackson2HttpMessageConverter.class, StringHttpMessageConverter.class })
 ```
-Will first try to map the request using the `MappingJacksonHttpMessageConverter` which can only handle `application/json`.  If the `MappingJacksonHttpMessageConverter` cannot map the request, then it will be passed to `StringHttpMessageConverter` which accepts all mime types.
+Will first try to map the request using the `MappingJackson2HttpMessageConverter` which can only handle `application/json`.  If the `MappingJackson2HttpMessageConverter` cannot map the request, then it will be passed to `StringHttpMessageConverter` which accepts all mime types.
 
 **Important note:** Keep in mind that `HttpMessageConverter`s are provided by _Spring Android RestTemplate_, but it DOESN'T contains the implementation of the converter.
-For example : `MappingJacksonHttpMessageConverter` is using [Jackson](http://jackson.codehaus.org/) as converter but you still have to add this library in the classpath of you project.
+For example : `MappingJackson2HttpMessageConverter` is using [Jackson](http://jackson.codehaus.org/) as converter but you still have to add this library in the classpath of you project.
 
 ## Root url
 
 You will usually define a ROOT_URL in a `@Rest` annotation,
  
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
     @Get("/events")
     EventList getEvents();
@@ -48,7 +48,7 @@ public interface MyRestClient {
 but you can omit the ROOT_URL and define a complete URL on each method.
 
 ```java
-@Rest(converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
     @Get("http://company.com/ajax/services/events")
     EventList getEvents();
@@ -62,7 +62,7 @@ public interface MyRestClient {
 It may be useful to add an [interceptor](http://static.springsource.org/spring-android/docs/1.0.x/api/org/springframework/http/client/ClientHttpRequestInterceptor.html) to your Rest client. You can do that with the `interceptors` field in `@Rest` annotation.
 
 ```java
-@Rest(converters = { MappingJacksonHttpMessageConverter.class }, interceptors = { HttpBasicAuthenticatorInterceptor.class })
+@Rest(converters = { MappingJackson2HttpMessageConverter.class }, interceptors = { HttpBasicAuthenticatorInterceptor.class })
 public interface MyRestClient {
     @Get("/events")
     EventList getEvents();
@@ -97,7 +97,7 @@ public class MyInterceptor implements ClientHttpRequestInterceptor {
 }
 
 
-@Rest(converters = { MappingJacksonHttpMessageConverter.class }, interceptors = { MyInterceptor.class })
+@Rest(converters = { MappingJackson2HttpMessageConverter.class }, interceptors = { MyInterceptor.class })
 public interface MyRestClient {
     @Get("/events")
     EventList getEvents();
@@ -120,7 +120,7 @@ public class MyRequestFactory implements ClientHttpRequestFactory {
 }
 
 
-@Rest(converters = { MappingJacksonHttpMessageConverter.class }, requestFactory = MyRequestFactory.class)
+@Rest(converters = { MappingJackson2HttpMessageConverter.class }, requestFactory = MyRequestFactory.class)
 public interface MyRestClient {
     @Get("/events")
     EventList getEvents();
@@ -183,7 +183,7 @@ Let's clarify some points before starting with REST API methods.
 For each type of REST call you can add URL parameters by writing the parameter names in brackets and you **MUST** define them all as parameters of your method.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
 
   // OK
@@ -256,7 +256,7 @@ Send a request with POST HTTP method.
 The POST HTTP method is used to add objects to a REST resource. You only need to add a parameter representing the object to your annotated method. The allowed return types are the same as `@Get`.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
 
   @Post("/events")
@@ -284,7 +284,7 @@ Of course, you can send a POST request without sending any entity.
 A form can be posted by using `FormHttpMessageConverter` as a converter and passing a `org.springframework.util.LinkedMultiValueMap` containing the form data to the `@Post` method.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { FormHttpMessageConverter.class, MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { FormHttpMessageConverter.class, MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
 
   @Post("/events/{id}")
@@ -299,7 +299,7 @@ Send a PUT HTTP Method request.
 The allowed return types are the same as `@Get`.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
 
   @Put("/events")
@@ -323,7 +323,7 @@ Send a DELETE HTTP Method request. Quite similar to the @Put annotation.
 The allowed return types are the same as `@Get`.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
 
   @Delete("/events")
@@ -343,7 +343,7 @@ Send a OPTIONS HTTP Method request.
 `@Options` annotated methods **must** return a set of `HttpMethod`.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
 
   @Options("/events")
@@ -360,7 +360,7 @@ Send a HEAD HTTP Method request.
 `@Head` annotated methods **must** return `HttpHeaders`.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
 
   @Head("/events")
@@ -384,7 +384,7 @@ You can negotiate the response format expected by your REST client (JSON, XML, T
 `@Accept` can **only** be used on `@Get` and `@Post` methods.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
 
   @Get("/events/{id}")
@@ -401,7 +401,7 @@ public interface MyRestClient {
 You can directly annotate the `@Rest` interface but only `@Get` and `@Post` will use it.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 @Accept(MediaType.APPLICATION_XML)
 public interface MyService {
 }
@@ -420,7 +420,7 @@ Inject a header in the request based on the given key.
 To set the header's value you have to create a `void setHeader(String name, String value)` method in your REST API interface. It will be automaticaly handle and implemented by AA.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
   @Get("/events/{id}")
   @RequiresHeader("myHeader")
@@ -442,7 +442,7 @@ Inject a cookie in the request based on the given key.
 To set the cookie's value you have to create a `void setCookie(String name, String value)` method in your REST API interface. It will be automaticaly handle and implemented by AA.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
   @Get("/events/{id}")
   @RequiresCookie("session")
@@ -470,7 +470,7 @@ Use the previously configured `org.springframework.http.HttpAuthentication` to i
 To set the authentication object you have to create `void setAuthentication(HttpAuthentication auth)` and/or `setHttpBasicAuth(String username, String password)` methods in your REST API interface. The former is a generic method and the latter is just a shortcut for `setAuthentication(new HttpBasicAuthentication(username, password))`. It will be automaticaly handle and implemented by AA.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
   @Get("/events/{id}")
   @RequiresAuthentication
@@ -489,7 +489,7 @@ In this example your code should call `setHttpBasicAuth("username", "pass")` bef
 This annotation is used to retrieve and store cookies from the HTTP response. After being set, the can be retrieve by `@RequiresCookie` and `@RequiresCookieInUrl` annotation and `getCookie` method.
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
   @Get("/events/{id}")
   @SetsCookie({"xt"})
@@ -508,7 +508,7 @@ AndroidAnnotation `@Rest` will automaticaly detect and handle some methods in yo
 If you need to dynamicaly set ROOT_URL values, you can add a `void setRootUrl(String rootUrl)` method to the interface.
 
 ```java
-@Rest(converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(converters = { MappingJackson2HttpMessageConverter.class })
 public interface MyRestClient {
     @Get("/events")
     EventList getEvents();
@@ -598,7 +598,7 @@ If you just want to log the error for every calls you can just add an intercepto
 # A Full REST API example
 
 ```java
-@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJacksonHttpMessageConverter.class })
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
 // if defined, the url will be added as a prefix to every request
 public interface MyService extends RestClientHeaders {
 
