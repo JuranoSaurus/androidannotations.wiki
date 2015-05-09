@@ -86,20 +86,23 @@ mvn deploy:deploy-file -Dfile=/home/pyricau/.m2/repository/com/sun/codemodel/cod
 
 
 ## Releasing a bugfix version
-  * Create a hotfix branch from master `git flow hotfix start <previous-release>`
+  * Create a hotfix branch from master `git checkout -b hotfix/<hotfix-ver> master`
+  * Update the version number `mvn versions:set -DnewVersion=<hotfix-ver>-SNAPSHOT -DgenerateBackupPoms=false`
   * Make the required changes
   * Run `mvn license:check` to check the license headers
   * Commit the needed changes
-  * If you want to deploy a hotfix snapshot, update the version number to be a hotfix snapshot version number `mvn versions:set -DnewVersion=2.1.1-SNAPSHOT -DgenerateBackupPoms=false`
   * Create a new hotfix release 
 ```
-mvn clean release:prepare --batch-mode -DdevelopmentVersion=<develop-version>-SNAPSHOT -DreleaseVersion=<hotfix-ver> -Dtag=androidannotations-<hotfix-ver>
+mvn clean release:prepare -DdevelopmentVersion=<develop-version>-SNAPSHOT -DreleaseVersion=<hotfix-ver> -Dtag=androidannotations-<hotfix-ver>
 mvn release:perform
 ```
-  * Merge hotfix back on master: `git flow hotfix finish <previous-release>`
-  * Merge the changes back on develop
+  * Merge hotfix back on master: `git checkout master && git merge hotfix/<hotfix-ver> --no-ff`
+  * Merge the changes back on develop `git checkout develop && git merge hotfix/<hotfix-ver> --no-ff`
+  * Delete the hotfix branch `git branch -d`
+  * Push the whole thing:
+````
+git push origin master
+git push origin develop
+git push origin :hotfix/<hotfix-ver>
+git push --tags && git push --tags
 ```
-git checkout develop
-git merge--no-ff hotfix/<hotfix-ver>
-```
-  * Push the whole thing: `git push && git push --tags`
