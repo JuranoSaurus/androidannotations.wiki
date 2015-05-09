@@ -88,6 +88,18 @@ void preferenceChangeOnMyPref() {
 }
 ```
 
+> Since AndroidAnnotations **3.3.1**
+
+`Float`, `Integer`, `Long` and corresponding primitive types are now supported for the `newValue` parameter. Because Android `Preference` classes use `String`s instead of `Number`s, AndroidAnnotations automatically parses it and pass the `Number` object to the `@PreferenceChange` annotated method.
+
+Usage example:
+```java
+@PreferenceChange(R.string.myPref1)
+void preferenceChangeIntParameter(Preference preference, int newValue) {
+    // Something Here
+}
+```
+
 ## @PreferenceClick
 
 The `@PreferenceClick` annotation indicates that the annotated method will be called when the corresponding [`Preference`](http://developer.android.com/reference/android/preference/Preference.html) is clicked by the user, and will receive events defined by [`OnPreferenceClickListener#onPreferenceClick`](http://developer.android.com/reference/android/preference/Preference.OnPreferenceClickListener.html).
