@@ -2,7 +2,21 @@ Thanks a lot to all the [contributors](https://github.com/excilys/androidannotat
 
 Releases are available as [standalone jars](Download) or via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 3.3 <a href="#wiki-3.3" name="3.3">#</a></h2>
+<h2>Latest stable release : 3.3.1 <a href="#wiki-3.3.1" name="3.3.1">#</a></h2>
+
+### Minor changes
+* [#1399](https://github.com/excilys/androidannotations/pull/1399) Support more parameter types (`Float`, `Integer`, `Long`) in [`@PreferenceChange`](PreferenceHelpers#preferencechange) annotated methods, parse `String` `newValue` param into desired `Number`
+* [#1397](https://github.com/excilys/androidannotations/pull/1397) Allow  `android.support.v4.preference.PreferenceFragment` with 
+[`@PreferenceScreen`](PreferenceHelpers#preferencescreen)
+
+### Bug fixes
+* [#1398](https://github.com/excilys/androidannotations/pull/1398) Fix `PreferenceActivity` `RuntimeException` with [`@PreferenceScreen`](PreferenceHelpers#preferencescreen)
+* [#1399](https://github.com/excilys/androidannotations/pull/1399) Fix allowed parameters on [`@PreferenceChange`](PreferenceHelpers#preferencechange) annotated methods
+
+### Contributors
+* Csaba Kozák [@WonderCsabo](https://github.com/excilys/androidannotations/commits?author=WonderCsabo)
+
+<h2>3.3 <a href="#wiki-3.3" name="3.3">#</a></h2>
 
 Released on April 30, 2015
 
