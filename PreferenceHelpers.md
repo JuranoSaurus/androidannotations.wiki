@@ -25,6 +25,10 @@ public class SettingsActivity extends PreferenceActivity {
 }
 ```
 
+> Since AndroidAnnotations **3.3.1**
+
+`@PreferenceScreen` can be also used on [`android.support.v4.PreferenceFragment`](https://github.com/kolavar/android-support-v4-preferencefragment) and [`com.github.machinarius.preferencefragment.PreferenceFragment`](https://github.com/Machinarius/PreferenceFragment-Compat). Please note these are not official Android classes, but unfortunately `PreferenceFragment` is not yet available in the official Support Library.
+
 ## @PreferenceByKey
 
 This annotation can be used to inject a [`Preference`](http://developer.android.com/reference/android/preference/Preference.html) or [`Preference`](http://developer.android.com/reference/android/preference/Preference.html) subclass object to the annotated field. This annotation only can be used in subclasses of [`PreferenceActivity`](http://developer.android.com/reference/android/preference/PreferenceActivity.html) or [`PreferenceFragment`](http://developer.android.com/reference/android/preference/PreferenceFragment.html), and the annotated must have `@EActivity` or `@EFragment` according to the type.
