@@ -4,10 +4,9 @@ Thanks to [Johan Poirier](https://github.com/johanpoirier), you may inject your 
 
 **Note : The minimum version required of ORMLite is 4.21**
 
-The `@OrmLiteDao` has two mandatory attributes :
+The `@OrmLiteDao` has one mandatory attribute :
 
 * `helper` should hold the class of your database helper (which should extend `com.j256.ormlite.android.apptools.OrmLiteSqliteOpenHelper`)
-* `model` should point to the model class that the DAO relates to. It should match the type of the first generic parameter of your [Dao](http://ormlite.com/javadoc/ormlite-core/com/j256/ormlite/dao/Dao.html)
 
 **Note :** For getting and releasing the helper, we use the [`OpenHelperManager`](http://ormlite.com/javadoc/ormlite-android/com/j256/ormlite/android/apptools/OpenHelperManager.html) class, which cannot handle two different helpers at the same time. So if you are using multiple database helpers, be careful with `OrmLiteDao` annotations. 
 
@@ -18,10 +17,10 @@ Usage:
 public class MyActivity extends Activity {
 
 	// UserDao is a Dao<User, Long>
-	@OrmLiteDao(helper = DatabaseHelper.class, model = User.class)
+	@OrmLiteDao(helper = DatabaseHelper.class)
 	UserDao userDao;
 
-	@OrmLiteDao(helper = DatabaseHelper.class, model = Car.class)
+	@OrmLiteDao(helper = DatabaseHelper.class)
 	Dao<Car, Long> carDao;
 
 }
@@ -29,10 +28,9 @@ public class MyActivity extends Activity {
 
 The `@OrmLiteDao` annotation can be used from within [all enhanced components](Cookbook#enhanced-components).
 
-> Since AndroidAnnotations **3.1**
+> Before AndroidAnnotations **4.0**
 
-The parameter `model` is deprecated since AndroidAnnotations 3.1 because the model class is inferred from the class of the annotated field.
-The parameter will be removed in a next major version of AndroidAnnotations.
+In earlier versions of AndroidAnnotations `@OrmLiteDao` had `model` as second mandatory attribute. It was required to point to the model class that the DAO relates to. It should match the type of the first generic parameter of your [Dao](http://ormlite.com/javadoc/ormlite-core/com/j256/ormlite/dao/Dao.html)
 
 ### RuntimeExceptionDao
 
