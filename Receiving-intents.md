@@ -29,6 +29,21 @@ Method annotated with `@Receiver` may have the following parameters :
  - An `android.content.Intent` which will be the intent given in `void onReceive(Context context, Intent intent)`
  - Any native, `android.os.Parcelable` or `java.io.Serializable` parameters annotated with `@Receiver.Extra` which will be the extra put in the intent. The key of this extra is the value of the annotation `@Receiver.Extra` if set or the name of the parameter.
 
+````java
+@EActivity
+public class MyActivity extends Activity {
+
+  @Receiver
+  void myAction(@Receiver.Extra String valueString, Context context) {
+    // ...
+  }
+
+  @Receiver
+  void anotherAction(@Receiver.Extra("specialExtraName") String valueString, @Receiver.Extra long valueLong) {
+    // ...
+  }
+}
+````
 
 ## Data Schemes
 > Since AndroidAnnotations **3.2**
