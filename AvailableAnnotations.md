@@ -64,7 +64,6 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@InstanceState|Save-instance-state]]
 * [[@WindowFeature|WindowFeatureAndFullscreen]]
 * [[@Fullscreen|WindowFeatureAndFullscreen]]
-* [[@NoTitle|WindowFeatureAndFullscreen]]
 * [[@CustomTitle|CustomTitle]]
 * [[@OptionsMenu|Handling Options Menu]]
 * [[@OptionsMenuItem|Handling Options Menu]]

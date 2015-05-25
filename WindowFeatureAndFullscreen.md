@@ -13,21 +13,6 @@ public class MyActivity extends Activity {
 }
 ```
 
-## @NoTitle
-
-> Since AndroidAnnotations **2.2**
-
-> Since AndroidAnnotations **3.0** this annotation is deprecated and `@WindowFeature` should be used instead
-
-This annotation requests the Window feature `Window.FEATURE_NO_TITLE`.
-
-```java
-@NoTitle
-public class MyActivity extends Activity {
-
-}
-```
-
 ## @Fullscreen
 
 > Since AndroidAnnotations **2.2**
