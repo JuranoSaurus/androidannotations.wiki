@@ -53,7 +53,6 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 
 * How to combine [AndroidAnnotations with RoboGuice](RoboGuiceIntegration)
 * How to get RoboGuice `@Inject` to [work in a `@EBean`](RoboGuice-in-@EBean)
-* How to combine [[AndroidAnnotations with ActionBarSherlock|ActionBarSherlockIntegration]]
 * How to use AndroidAnnotations in [[Library Projects]]
 * How to use [OrmLite daos](Ormlite)
 * How to use [Otto event bus](OttoIntegration)
