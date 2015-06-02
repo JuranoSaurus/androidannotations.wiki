@@ -142,7 +142,7 @@ import org.androidannotations.api.rest.RestErrorHandler;
 @EBean
 public class MyErrorHandler implements RestErrorHandler {
     @Override
-    public void onRestClientExceptionThrown(RestClientException e) {
+    public void onRestClientExceptionThrown(NestedRuntimeException e) {
         // Do whatever you want here.
     }
 }
