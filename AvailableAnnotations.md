@@ -133,9 +133,9 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@SharedPref|SharedPreferencesHelpers]]
 
 ## Preference API helpers
-* [[@PreferenceScreen|PreferenceHelpers]]
-* [[@PreferenceHeaders|PreferenceHelpers]]
-* [[@PreferenceByKey|PreferenceHelpers]]
-* [[@PreferenceChange|PreferenceHelpers]]
-* [[@PreferenceClick|PreferenceHelpers]]
-* [[@AfterPreferences|PreferenceHelpers]]
+* [[@PreferenceScreen|PreferenceHelpers#preferencescreen]]
+* [[@PreferenceHeaders|PreferenceHelpers#preferenceheaders]]
+* [[@PreferenceByKey|PreferenceHelpers#preferencebykey]]
+* [[@PreferenceChange|PreferenceHelpers#preferencechange]]
+* [[@PreferenceClick|PreferenceHelpers#preferenceclick]]
+* [[@AfterPreferences|PreferenceHelpers#afterpreferences]]
