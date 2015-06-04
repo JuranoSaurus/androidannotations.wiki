@@ -1,27 +1,9 @@
 > Since AndroidAnnotations **3.0**
 
-**AndroidAnnotations** integrates with [Otto](http://square.github.io/otto/) **2.0-wip**. 
-
-This version has yet to be released and is developed in a specific [2.0-wip branch] (https://github.com/square/otto/tree/2.0-wip).
-[This ticket] (https://github.com/square/otto/issues/61) tracks Otto's progress on that matter. 
-
-## Getting Otto 2.0-wip
-
-You can download a [build here] (https://dl.dropboxusercontent.com/u/17850028/otto-2.0.0-SNAPSHOT.jar) or build it yourself: 
-```
-
-git clone https://github.com/square/otto -b2.0-wip 
-cd otto  
-mvn clean install -DskipTests  
-
-```
-
-The output jar `otto-2.0.0-SNAPSHOT.jar` is located in `projects/libraries/otto`.
-
-## Integrating Otto and AndroidAnnotation
+## Integrating Otto and AndroidAnnotations
 
   1. [Add AndroidAnnotations](GettingStarted) to your project.
-  2. Add `otto-2.0.0-SNAPSHOT` to your project.
+  2. [Add `otto`](http://square.github.io/otto/#download) to your project.
   3. Create a `singleton` class for the bus that can be injected with AA using the `@EBean` annotation.  
   4. Create the event class that will transit through the bus.
   5. Post a new event to the bus: `bus.post( ...)`
@@ -92,12 +74,4 @@ public class HelloFragment extends Fragment {
 }
 ```
 
-## The `@Subscribe` annotation
-The `@Subscribe` annotation can be used from within the following classes:
-  - [Activity] (Enhance-activities)
-  - [Fragment](Enhance-Fragments)
-  - [Bean] (Enhance-custom-classes)
-
-## The `@Produce` annotation
-The `@Produce` annotation can be used from within the following classes:
-  - [Bean] (Enhance-custom-classes)
+The `@Subscribe` and `@Produce`annotations can be used in any [enhanced component](Cookbook#enhanced-components).
