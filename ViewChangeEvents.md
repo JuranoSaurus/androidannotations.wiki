@@ -29,6 +29,10 @@ void focusChangedOnHelloTextView() {
 }
 ```
 
+> Since AndroidAnnotations **4.0**
+
+As of AndroidAnnotations 4.0 any subclass of `View` can be passed to the methods (eg. `EditText`).
+
 ## @CheckedChange
 
 This annotation is intended to be used on methods to receive events defined by android.widget.CompoundButton.OnCheckedChangeListener.onCheckedChanged(CompoundButton buttonView, boolean isChecked) when the check state of a compound button has changed. The annotation value should be one or several R.id.* fields that refers to a subclass of View. If not set, the [[method name|InferringIDFromMethodName]] will be used as the R.id.* field name. The method may have multiple parameters:
@@ -57,3 +61,7 @@ void checkedChangedOnHelloCheckBox() {
 	// Something Here
 }
 ```
+
+> Since AndroidAnnotations **4.0**
+
+As of AndroidAnnotations 4.0 any subclass of `CompoundButton` can be passed to the methods (eg. `CheckBox`).

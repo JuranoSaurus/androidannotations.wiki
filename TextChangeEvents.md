@@ -144,3 +144,7 @@ Some usage examples of `@EditorAction` annotation:
     return false;
   }
 ```
+
+> Since AndroidAnnotations **4.0**
+
+As of AndroidAnnotations 4.0 any subclass of `TextView` can be passed to the methods (eg. `EditText`).
