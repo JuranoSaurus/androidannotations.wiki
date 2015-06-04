@@ -100,6 +100,11 @@ void preferenceChangeIntParameter(Preference preference, int newValue) {
 }
 ```
 
+> Since AndroidAnnotations **4.0**
+
+As of AndroidAnnotations 4.0 any subclass of `Preference` can be passed to the methods (eg. `ListPreference`).
+
+
 ## @PreferenceClick
 
 The `@PreferenceClick` annotation indicates that the annotated method will be called when the corresponding [`Preference`](http://developer.android.com/reference/android/preference/Preference.html) is clicked by the user, and will receive events defined by [`OnPreferenceClickListener#onPreferenceClick`](http://developer.android.com/reference/android/preference/Preference.OnPreferenceClickListener.html).
@@ -121,6 +126,10 @@ void myPrefPreferenceClicked(Preference preference) {
     // Something Here
 }
 ```
+
+> Since AndroidAnnotations **4.0**
+
+As of AndroidAnnotations 4.0 any subclass of `Preference` can be passed to the methods (eg. `ListPreference`).
 
 ## @PreferenceHeaders
 

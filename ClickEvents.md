@@ -18,10 +18,12 @@ Usage example:
 void myButtonWasClicked() {
     [...]
 }
+
 @Click
 void anotherButton() {
     [...]
 }
+
 @Click
 void yetAnotherButton(View clickedView) {
     [...]
@@ -32,6 +34,11 @@ void handlesTwoButtons() {
     [...]
 }
 ```
+
+> Since AndroidAnnotations **4.0**
+
+As of AndroidAnnotations 4.0 any subclass of `View` can be passed to the methods (eg. `Button`).
+
 
 ## Other events
 
