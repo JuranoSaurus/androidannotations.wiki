@@ -8,14 +8,13 @@ Developing an AnnotationProcessor is not something very common, but hopefully we
   * Install [Maven >= 3.1](http://maven.apache.org/download.cgi#Maven_3.1.1)
   * Install [Eclipse Luna](https://www.eclipse.org/downloads)
   * Install the [latest version](http://developer.android.com/sdk/installing.html) of the **Android SDK** and the **Android Eclipse Plugin** (ADT)
-  * Install the latest version of the **m2e**, **m2e-apt** and **m2e-android** and **PDE** plugins:
+  * Install the latest version of the **m2e**, **m2e-android** and **PDE** plugins:
     * Start Eclipse, then select **Help > Install New Software**.
     * Click **Add**, in the top-right corner.
     * In the Add Repository dialog that appears, enter "m2e-android" for the Name and the following URL for the Location: `http://rgladwell.github.io/m2e-android/updates`
     * In the **Available Software** dialog, select the checkbox next to **Android for Maven Eclipse** and click **Next**.
     * In the next window, you'll see a list of the tools to be downloaded. Click **Next**.
     * Read and accept the license agreements, then click **Finish**. If you get a security warning saying that the authenticity or validity of the software can't be established, click **OK**.
-    * Install **Maven Integration for Eclipse JDT APT** from `http://download.jboss.org/jbosstools/updates/m2e-extensions/m2e-apt` with the same method.
     * Install **PDE**: work with *All Available Sites* and install **General Purpose Tools -> Eclipse Plug-in Development Environment**.
     * When the installation completes, restart Eclipse.
 
@@ -49,9 +48,6 @@ git clone git@github.com:YOUR_USERNAME/androidannotations.git
 ## Importing the test project
 
   * Go to **File > Import > Maven > Existing Maven Projects**, click **Browse**, select the **AndroidAnnotations/functional-test-1-5** folder and click **Open** and then **Finish**.
-  * Right-click the project, choose **Properties**, go to **Maven > Annotation Processing**
-  * Check **Enable project specific settings**
-  * Select **Automatically configure JDT APT**
   * If you get weird errors about some Android or JDK classes not being found and see `unable to get system library for the project on eclipse ide` when looking at the build path, [check this out](http://stackoverflow.com/a/12613023/703646).
 
   * The generated classes may not be there yet, so do a **Project > Clean...** to let **AndroidAnnotations** generate them.
