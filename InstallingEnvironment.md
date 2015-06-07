@@ -44,7 +44,7 @@ git clone git@github.com:YOUR_USERNAME/androidannotations.git
 
   * This new eclipse is launched on a new workspace.
 
-> Note: you can use a [free jrebel license](https://my.jrebel.com) (free for OSS projects) and use it for automatic class reloading. You just need to add `${jrebel_args}` to the VM arguments, and enable jrebel.
+> Note: you can use a [free jrebel license](https://my.jrebel.com) (free for OSS projects) and use it for automatic class reloading. You just need to add `${jrebel_args}` to the VM arguments, and enable jrebel (right click the **androidannotations** project > **JRebel** > **Add JRebel Nature**).
 > You may also start this new Eclipse instance in Debug, put breakpoints in AndroidAnnotations code and benefit from hot code swapping.
 
 ## Importing the test project
