@@ -7,6 +7,8 @@ Developing an AnnotationProcessor is not something very common, but hopefully we
   * Install [Git](http://git-scm.com/)
   * Install [Maven >= 3.1](http://maven.apache.org/download.cgi#Maven_3.1.1)
   * Install [Eclipse Luna](https://www.eclipse.org/downloads)
+  * Install the [latest version](http://developer.android.com/sdk/installing.html) of the **Android SDK**
+    * In the SDK Manager, Install the latest **SDK Tools**, **Build Tools**, **Platform Tools** and **SDK Platform 16**
   * Install the [latest version](http://developer.android.com/sdk/installing.html) of the **Android SDK** and the **Android Eclipse Plugin** (ADT)
   * Install the latest version of the **m2e**, **m2e-android** and **PDE** plugins:
     * Start Eclipse, then select **Help > Install New Software**.
