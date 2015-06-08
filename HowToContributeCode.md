@@ -18,9 +18,9 @@ You should provide contributions by pushing changes on your fork of androidannot
   * All files should have an [Apache 2 License](http://www.apache.org/licenses/LICENSE-2.0) header. To do so, simply run this command in the **AndroidAnnotations** parent project: `mvn license:format`
   * **Do not put any `@author` comment**. Git keeps track of all your changes and `@author` does more harm then good.
   * All annotations should have proper **JavaDoc**. Describe the feature, how it can be used and what limitation the annotation have and code examples. You can look at existing annotations for examples.
-  * **Commits** should be traceable and grouped according to their intention as
+  * **Commits** should be clear, traceable and grouped according to their intention as
 outlined in the
-[Government Digital Service Manual](https://www.gov.uk/service-manual/making-software/version-control.html).
+[this style guide](https://github.com/agis-/git-style-guide/blob/master/README.md).
 Commit messages should be clear and follow the
 [standard git format](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
   * Always test features on as many **IDEs** and **build environments** as possible. The main reason is IDEs handle annotation-processing differently, Eclipse for example even uses it's own Java compiler.
