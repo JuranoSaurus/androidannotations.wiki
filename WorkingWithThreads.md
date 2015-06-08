@@ -112,6 +112,26 @@ void runInSameThreadIfOnUiThread() {
 
 **Note**: If combined with delay, propagation will be ignored and the call will always be posted in handler execution queue.
 
+### Id
+
+> Since AndroidAnnotations **4.0**
+
+If you want to cancel a UI thread task, you can use the `id` field. Every task could then be cancelled by `UiThreadExecutor.cancelAll("id");`:
+```java
+void myMethod() {
+    someCancellableUiThreadMethod("hello", 42);
+    [...]
+    UiThreadExecutor.cancelAll("cancellable_task");
+}
+
+@UiThread(id="cancellable_task")
+void someCancellableUiThreadMethod(String aParam, long anotherParam) {
+    [...]
+}
+```
+
+If the task is already started its execution, it will not be cancelled. Tasks with `propagation` `REUSE` cannot have an `id`, and cannot be cancelled.
+
 ## @SupposeBackground
 
 > Since AndroidAnnotations **3.1**
