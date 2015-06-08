@@ -461,13 +461,13 @@ In this example your code should call `setCookie("session", "MyUID")` before cal
 
 Works exactly as `@RequiresCookie` but it will inject the cookie in the url instead of in headers. It could be helpful in some cases.
 
-## @RequiresAuthentication / setAuthentication / setHttpBasicAuth
+## @RequiresAuthentication / setAuthentication / setHttpBasicAuth / setBearerAuth
 
 > Since AndroidAnnotations **3.0**
 
 Use the previously configured `org.springframework.http.HttpAuthentication` to inject authentication value in  the `Authorization` request header.
 
-To set the authentication object you have to create `void setAuthentication(HttpAuthentication auth)` and/or `setHttpBasicAuth(String username, String password)` methods in your REST API interface. The former is a generic method and the latter is just a shortcut for `setAuthentication(new HttpBasicAuthentication(username, password))`. It will be automaticaly handle and implemented by AA.
+To set the authentication object you have to create `void setAuthentication(HttpAuthentication auth)` and/or `setHttpBasicAuth(String username, String password)` and/or `void setBearerAuth(String token)` methods in your REST API interface. The first is a generic method, the second is just a shortcut for `setAuthentication(new HttpBasicAuthentication(username, password))`, the last is a shortcut for `setAuthentication(new HttpAuthentication { public String getHeaderValue() { return ("Bearer "+ token); } } )`. They will be automatically handled and implemented by AA.
 
 ```java
 @Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
@@ -557,7 +557,7 @@ Provide `getRestTemplate` and `setRestTemplate` methods. [[See above|Rest-API#re
 
 ## RestClientHeaders
 
-Provide `setHeader`, `getHeader`, `getHeader`, `setHeader`, `setAuthentication` and `setHttpBasicAuth` methods.  [[See above|Rest-API#configure-your-rest-api-methods]] for more information.
+Provide `setHeader`, `getHeader`, `getHeader`, `setHeader`, `setAuthentication`, `setHttpBasicAuth` and `setBearerAuth` methods.  [[See above|Rest-API#configure-your-rest-api-methods]] for more information.
 
 
 # Using your REST client
