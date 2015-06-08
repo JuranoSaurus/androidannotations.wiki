@@ -56,6 +56,26 @@ public class MyActivity extends Activity {
 
 **Be careful** : Injected menu items can't be used in `@AfterInject` nor `@AfterViews` annotated methods, because of Android activity lifecycle. More information are [available here](https://github.com/excilys/androidannotations/pull/567#issuecomment-23622188).
 
+## Inject Menu
+
+> Since AndroidAnnotations **4.0**
+
+With `@InjectMenu` you can inject the Fragment's or the Activity's `Menu` object. 
+
+**Be careful** : The menu also can't be used in `@AfterInject` nor `@AfterViews` as `@OptionsMenuItem`.
+
+One example for the use:
+
+```java
+@EActivity
+public class MyActivity extends Activity {
+
+	@InjectMenu
+	Menu menu;
+	
+}
+```
+
 ## Multiple Options Menu
 
 > Since AndroidAnnotations **2.7**
