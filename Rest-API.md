@@ -292,6 +292,30 @@ public interface MyRestClient {
 }
 ```
 
+A multipart POST request can be created in the following way, for example file upload:
+```java
+@Rest(rootUrl = "http://company.com/ajax/services", converters = FormHttpMessageConverter.class)
+public interface UploadClient extends RestClientHeaders {
+    @Post("/Image/{id}")
+    @RequiresHeader(HttpHeaders.CONTENT_TYPE)  
+    String uploadImage(int id, MultiValueMap<String, Object> data);     
+}
+```
+```java
+MultiValueMap<String, Object> data = new LinkedMultiValueMap<>();
+
+FileSystemResource image = new FileSystemResource("path_to_image");
+String description = "description";
+String title = "title";
+
+data.put("image", image);
+data.put("description", description);
+data.put("title", title);
+
+client.setHeader(HttpHeaders.CONTENT_TYPE, MediaType.MULTIPART_FORM_DATA_VALUE);
+
+client.uploadImage(1, data);
+```
 
 ## @Put
 
