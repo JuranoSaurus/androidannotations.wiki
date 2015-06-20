@@ -51,6 +51,11 @@ Programmatically:
 MyFragment fragment = new MyFragment_();
 ```
 
+Or you can use the fluent builder:
+```java
+MyFragment fragment = MyFragment_.builder().build();
+```
+
 You can now use all kind of annotations in your fragment:
 
 ```java
