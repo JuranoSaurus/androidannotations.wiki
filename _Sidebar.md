@@ -16,6 +16,7 @@
 * Join the [Mailing list](http://groups.google.com/group/androidannotations)
 * Create [an issue](https://github.com/excilys/androidannotations/issues)
 * Tag on [Stack Overflow](http://stackoverflow.com/questions/tagged/android-annotations)
+* Ask on [Gitter](https://gitter.im/excilys/androidannotations)
 
 ### Enjoying AndroidAnnotations
 
