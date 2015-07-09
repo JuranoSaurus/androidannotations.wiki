@@ -2,7 +2,17 @@ Thanks a lot to all the [contributors](https://github.com/excilys/androidannotat
 
 Releases are available as [standalone jars](Download) or via [Maven](Maven) or [Gradle](Building-Project-Gradle).
 
-<h2>Latest stable release : 3.3.1 <a href="#wiki-3.3.1" name="3.3.1">#</a></h2>
+<h2>Latest stable release : 3.3.2 <a href="#wiki-3.3.2" name="3.3.2">#</a></h2>
+
+Released on July 10, 2015
+
+### Bug fixes
+* [#1435](https://github.com/excilys/androidannotations/issues/1435) Fix compilation crash due to [broken Android Support library](http://b.android.com/175086)
+
+### Contributors
+* Csaba Kozák [@WonderCsabo](https://github.com/excilys/androidannotations/commits?author=WonderCsabo)
+
+<h2>3.3 <a href="#wiki-3.3.1" name="3.3.1">#</a></h2>
 
 Released on May 9, 2015
 
