@@ -99,13 +99,14 @@ mvn deploy:deploy-file -Dfile=/home/pyricau/.m2/repository/com/sun/codemodel/cod
 mvn clean release:prepare -DdevelopmentVersion=<develop-version>-SNAPSHOT -DreleaseVersion=<hotfix-ver> -Dtag=androidannotations-<hotfix-ver>
 mvn release:perform
 ```
-  * Merge hotfix back on master: `git checkout master && git merge hotfix/<hotfix-ver> --no-ff`
+  * Merge hotfix back on master: `git checkout master && git merge hotfix/<hotfix-ver>~1 --no-ff`
   * Merge the changes back on develop `git checkout develop && git merge hotfix/<hotfix-ver> --no-ff`
-  * Delete the hotfix branch `git branch -d`
+  * Delete the hotfix branch `git branch -d hotfix/<hotfix-ver>`
   * Push the whole thing:
 ````
 git push origin master
 git push origin develop
 git push origin :hotfix/<hotfix-ver>
-git push --tags && git push --tags
+git push --tags
 ```
+Then you need to close and release the staging repository on [Sonatype Nexus OSS](https://oss.sonatype.org/index.html). Once done, it will be synced to Maven Central a few hours later.
