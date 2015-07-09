@@ -8,6 +8,10 @@ It is a wrapper around the great [Spring Android](http://www.springsource.org/sp
 
 You should also read the Spring Android [RestTemplate Module Documentation](http://static.springsource.org/spring-android/docs/1.0.x/reference/htmlsingle/#rest-template), to know more about entity serialization / deserialization and how the RestTemplate works.
 
+> Since AndroidAnnotations **3.3**
+
+From this release, you can use *Spring for Android* version *2.0*. Only *1.0* can be used with older AndroidAnnotations releases.
+
 # Create your REST API interface
 
 The Rest API works with a `@Rest` annotated interface. It's the entry point.
