@@ -12,7 +12,7 @@ Released on July 10, 2015
 ### Contributors
 * Csaba Kozák [@WonderCsabo](https://github.com/excilys/androidannotations/commits?author=WonderCsabo)
 
-<h2>3.3 <a href="#wiki-3.3.1" name="3.3.1">#</a></h2>
+<h2>3.3.1 <a href="#wiki-3.3.1" name="3.3.1">#</a></h2>
 
 Released on May 9, 2015
 
