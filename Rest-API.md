@@ -312,9 +312,9 @@ FileSystemResource image = new FileSystemResource("path_to_image");
 String description = "description";
 String title = "title";
 
-data.put("image", image);
-data.put("description", description);
-data.put("title", title);
+data.set("image", image);
+data.set("description", description);
+data.set("title", title);
 
 client.setHeader(HttpHeaders.CONTENT_TYPE, MediaType.MULTIPART_FORM_DATA_VALUE);
 
