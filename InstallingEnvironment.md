@@ -32,7 +32,7 @@ git clone git@github.com:YOUR_USERNAME/androidannotations.git
 ## Importing in Eclipse
 
   * Go to **File > Import > General > Existing Projects into Workspace**, click **Browse**, select the **eclipse-dependencies** folder and click **Open**. Click **Finish**.
-  * Go to **File > Import > Maven > Existing Maven Projects**, click **Browse**, select the **AndroidAnnotations** folder and click **Open** then uncheck the last two to keep only `/pom.xml` and `androidannotations/pom.xml` checked. Click **Finish**.
+  * Go to **File > Import > Maven > Existing Maven Projects**, click **Browse**, select the **AndroidAnnotations** folder and click **Open** then uncheck everything except `androidannotations/pom.xml` and `androidannotations-api/pom.xml`. Click **Finish**.
 
   * In the **androidannotations** project, right click on **`src/main/eclipse`** and select **Build Path > Use as source folder**.
   * Right click on the **androidannotations** project, select **Build Path > Add Libraries...**. Select **Plug-in Dependencies**, select **org.eclipse.core.runtime_XXX.jar** and click **Finish**.
