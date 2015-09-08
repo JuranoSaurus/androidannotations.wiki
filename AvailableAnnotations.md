@@ -51,6 +51,10 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@SeekBarProgressChange|SeekBarEvents#seekbarprogresschange]]
 * [[@SeekBarTouchStart|SeekBarEvents#seekbartouchstart-and-seekbartouchstop]]
 * [[@SeekBarTouchStop|SeekBarEvents#seekbartouchstart-and-seekbartouchstop]]
+* [[@KeyDown|KeyEvents]]
+* [[@KeyUp|KeyEvents]]
+* [[@KeyLongPress|KeyEvents]]
+* [[@KeyMultiple|KeyEvents]]
 
 ## Threading
 
