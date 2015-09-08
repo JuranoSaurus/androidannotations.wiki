@@ -41,6 +41,7 @@ You can also check the list of all [[available annotations|AvailableAnnotations]
 * Listening to [SeekBar events](SeekBarEvents) 
 * Listening to [text changes](TextChangeEvents) 
 * How to simplify handling of [Options Menu](Handling Options Menu)
+* Handling [key events](KeyEvents)
 
 ### Simple threading
 
