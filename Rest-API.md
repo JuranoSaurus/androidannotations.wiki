@@ -131,6 +131,40 @@ public interface MyRestClient {
 }
 ```
 
+## ResponseErrorHandler
+
+> Since AndroidAnnotations **4.0**
+
+You can also set the `ResponseErrorHandler` of your choice. Just as for `RequestFactory`, you can inject an [`@EBean`](Enhance custom classes) response error handler or a simple response error handler class which has no-argument constructor.
+
+```java
+@EBean
+public class MyResponseErrorHandlerBean implements ResponseErrorHandler {
+    @RootContext
+    Context context;
+
+    // ...
+}
+
+@Rest(converters = { MappingJackson2HttpMessageConverter.class }, responseErrorHandler = MyResponseErrorHandlerBean.class)
+public interface MyRestClient {
+    @Get("/events")
+    EventList getEvents();
+}
+
+public class MyResponseErrorHandler implements ResponseErrorHandler {
+    public MyResponseErrorHandler() {}
+
+    // ...
+}
+
+@Rest(converters = { MappingJackson2HttpMessageConverter.class }, responseErrorHandler = MyResponseErrorHandler.class)
+public interface MyRestClient {
+    @Get("/events")
+    EventList getEvents();
+}
+```
+
 ## Error handler
 
 > Since AndroidAnnotations **3.0**
