@@ -24,7 +24,7 @@ Please note that there are two important JARs in AndroidAnnotations:
     * Select **JARs or directories...**
     * Select the `libs` folder -> **OK**
     * Toggle the first checkmark so the jar is exported
-* Open **File** -> **Settings** -> **Build, Execution, Deployment** -> **Compiler** -> **Annotation processing** and add the AndrodidAnnotations processor
+* Open **File** -> **Settings** -> **Build, Execution, Deployment** -> **Compiler** -> **Annotation processing** and add the AndroidAnnotations processor
     * Select your project in the left pane
     * Toggle *Enable annotation processing*
     * Select **Processor path**
