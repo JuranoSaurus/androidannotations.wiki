@@ -238,6 +238,23 @@ public interface MyRestClient {
 }
 ```
 
+### @Path annotation
+
+> Since AndroidAnnotations **4.0**
+
+You can annotate your method parameters with the `@Path` annotation, to explicitly mark them as path variables. You **MUST** add the corresponding placeholder in the URL. You can also set a different URL variable name than the method parameter name, by using the `@Path` annotation parameter.
+```java
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
+public interface MyRestClient {
+
+  @Get("/events/{year}/{location}")
+  EventList getEventsByYearAndLocation(@Path int year, String location);
+
+  @Get("/events/{year}/{location}")
+  EventList getEventsByLocationAndYear(String @Path("location") place, int year);
+}
+```
+
 ### Parameterized class
 
 > Since AndroidAnnotations **3.0**
@@ -353,6 +370,35 @@ data.set("title", title);
 client.setHeader(HttpHeaders.CONTENT_TYPE, MediaType.MULTIPART_FORM_DATA_VALUE);
 
 client.uploadImage(1, data);
+```
+> Note: you can use the [[@Part|Rest-API#Part]] annotation to pass the parts to individual method parameters.
+
+### @Field
+
+> Since AndroidAnnotations **4.0**
+
+This annotation can be used to add a form-encoded parameter to the request from a method parameter. The annotation value should be the name of the form-encoded parameter, if not specified, the method parameter name will be used as the name of the form-encoded parameter. This annotation only can be used with POST requests, hence the method must be annotated with `@Post`. To use this annotation, you must add `FormHttpMessageConverter` to the list of converters.
+```java
+@Rest(rootUrl = "http://myserver", converters = FormHttpMessageConverter.class)
+public interface RestClient {
+
+       @Post("/events/{id}")
+       EventList addEvent(String id, @Field String eventName);
+}
+```
+
+### @Part
+
+> Since AndroidAnnotations **4.0**
+
+This annotation can be used to add a multi-part parameter to the request from a method parameter. The annotation value should be the name of the multi-part parameter, if not specified, the method parameter name will be used as the name of the multi-part parameter. This annotation only can be used with POST requests, hence the method must be annotated with `@Post`. To use this annotation, you must add `FormHttpMessageConverter` to the list of converters. 
+```java
+@Rest(rootUrl = "http://myserver", converters = FormHttpMessageConverter.class)
+public interface RestClient {
+
+       @Post("/events/{id}")
+       EventList addEvent(String id, @Part FileResource image);
+}
 ```
 
 ## @Put
