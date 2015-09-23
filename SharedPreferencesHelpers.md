@@ -117,29 +117,22 @@ public interface MyPrefs {
 ...
 ```
 ## Using it with a `PreferenceActivity`
-The Android `PreferenceActivity` can edit the values of your shared preferences.
+The Android `PreferenceActivity` or `PreferenceFragment` can edit the values of your shared preferences.
 
 ```java
-@SharedPref()
+@SharedPref(SharedPref.Scope.UNIQUE)
 public interface MyPrefs {
 ...
 }
 ```
-
 ```java
-public class PrefsActivity extends PreferenceActivity {
+public static String PREF_NAME = "MyPrefs";
 
-	public static String PREF_NAME = "MyPrefs";
+// in onCreate
 
-	@Override
-	public void onCreate(Bundle savedInstanceState) {
-		super.onCreate(savedInstanceState);
+// Using your MyPrefs values 
+this.getPreferenceManager().setSharedPreferencesName(PREF_NAME);
 
-                // Using your MyPrefs values 
-		this.getPreferenceManager().setSharedPreferencesName(PREF_NAME);
-
-                // Opening the layout 
-		addPreferencesFromResource(R.xml.prefs);
-	}
-}
+// Opening the layout 
+addPreferencesFromResource(R.xml.prefs);
 ```
