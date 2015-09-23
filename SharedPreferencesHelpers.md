@@ -136,3 +136,5 @@ this.getPreferenceManager().setSharedPreferencesName(PREF_NAME);
 // Opening the layout 
 addPreferencesFromResource(R.xml.prefs);
 ```
+
+> You may want to check out the [[@Preference API helpers|PreferenceHelpers]].
