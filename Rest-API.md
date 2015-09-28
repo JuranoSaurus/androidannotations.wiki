@@ -541,6 +541,30 @@ public interface MyRestClient {
 
 In this example your code should call `setHeader("myHeader", "My Value")` before calling `getEvent(…)`. AA will is also handle `String getHeader(String name)` method to let you retrieve a specific header's value.
 
+## @Header / Headers
+
+> Since AndroidAnnotations **4.0**
+
+You can add static headers to your requests by annotating them with the `@Headers` annotated. If you just want to add one header, you can use `@Header` instead.
+
+```java
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
+public interface MyRestClient {
+  @Get("/events/{id}")
+  @Header(name = "Cache-Control", value = "max-age=640000")
+  Event getEvent(long id);
+
+  @Get("/events/")
+  @Headers({
+          @Header(name = "Cache-Control", value = "max-age=640000"),
+          @Header(name = "keep-alive", value = "360")})
+  Event getEvents();
+  
+  void setHeader(String name, String value);
+  String getHeader(String name);
+ }
+```
+
 ## @RequiresCookie / setCookie / getCookie
 
 > Since AndroidAnnotations **3.0**
