@@ -545,7 +545,7 @@ In this example your code should call `setHeader("myHeader", "My Value")` before
 
 > Since AndroidAnnotations **4.0**
 
-You can add static headers to your requests by annotating them with the `@Headers` annotated. If you just want to add one header, you can use `@Header` instead.
+You can add static headers to your requests by annotating them with the `@Headers`. If you just want to add one header, you can use `@Header` instead.
 
 ```java
 @Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
