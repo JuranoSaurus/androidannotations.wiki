@@ -124,6 +124,11 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@RequiresAuthentication|Rest API#requiresauthentication--setauthentication--sethttpbasicauth]]
 * [[@SetsCookie|Rest API#setscookie]]
 * [[@RequiresCookieInUrl|Rest API#requirescookieinurl]]
+* [[@Path|Rest API#path-annotation]]
+* [[@Field|Rest API#field]]
+* [[@Part|Rest API#part]]
+* [[@Header|Rest API#header--headers]]
+* [[@Headers|Rest API#header--headers]]
 
 ## Typesafe SharedPreferences
 
