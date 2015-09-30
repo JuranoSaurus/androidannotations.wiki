@@ -20,7 +20,7 @@ If you prefer to use **snake_case** for your resource names, but still you want 
 
 ```java
 @Click
-void loginButtonClick() {
+void loginButtonClicked() {
 
 }
 ```
