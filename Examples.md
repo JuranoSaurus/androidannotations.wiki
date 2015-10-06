@@ -1,7 +1,7 @@
-* [MyActivity](https://github.com/excilys/androidannotations/blob/develop/examples/HelloWorldEclipse/src/org/androidannotations/helloworldeclipse/MyActivity.java)
-* [ActivityWithExtra](https://github.com/excilys/androidannotations/blob/develop/examples/HelloWorldEclipse/src/org/androidannotations/helloworldeclipse/ActivityWithExtra.java)
-* [MyListActivity](https://github.com/excilys/androidannotations/blob/develop/examples/HelloWorldEclipse/src/org/androidannotations/helloworldeclipse/MyListActivity.java)
+* [MyActivity](https://github.com/excilys/androidannotations/blob/develop/examples/gradle/src/main/java/org/androidannotations/sample/MyActivity.java)
+* [ActivityWithExtra](https://github.com/excilys/androidannotations/blob/develop/examples/gradle/src/main/java/org/androidannotations/sample/ActivityWithExtra.java)
+* [MyListActivity](https://github.com/excilys/androidannotations/blob/develop/examples/gradle/src/main/java/org/androidannotations/sample/MyListActivity.java)
 * [@RoboGuice](https://github.com/excilys/androidannotations/blob/develop/examples/RoboGuiceExample/src/main/java/org/androidannotations/roboguiceexample/AstroGirl.java)
-* [Maven + Eclipse](https://github.com/excilys/androidannotations/tree/develop/examples/maveneclipse)
+* [Maven](https://github.com/excilys/androidannotations/tree/develop/examples/maven)
 * [Gradle](https://github.com/excilys/androidannotations/tree/develop/examples/gradle)
  
