@@ -1,25 +1,14 @@
 ## Introduction
 
-Developing an AnnotationProcessor is not something very common, but hopefully we went through many different bugs and solved them. We now have a quite stable and clean dev environment, so you should be able to contribute to **AndroidAnnotations** by following these simple steps.
+Developing an annotation processor is not something very common, but hopefully we went through many different bugs and solved them. We now have a quite stable and clean dev environment, so you should be able to contribute to **AndroidAnnotations** by following these simple steps.
 
 ## Installing the environment
 
   * Install [Git](http://git-scm.com/)
-  * Install [Maven >= 3.1](http://maven.apache.org/download.cgi#Maven_3.1.1)
-  * Install [Eclipse Luna](https://www.eclipse.org/downloads)
-  * Install the [latest version](http://developer.android.com/sdk/installing.html) of the **Android SDK**
+  * Install [Maven >= 3.2.1](http://maven.apache.org/download.cgi)
+  * Install [IntelliJ 15 EAP](https://confluence.jetbrains.com/display/IDEADEV/IDEA+15+EAP)
+  * Install the [latest version](http://developer.android.com/sdk/installing/index.html) of the **Android SDK**
     * In the SDK Manager, Install the latest **SDK Tools**, **Build Tools**, **Platform Tools** and **SDK Platform 16**
-  * Install the [latest version](http://developer.android.com/sdk/installing.html) of the **Android SDK** and the [**Android Eclipse Plugin**](http://developer.android.com/sdk/installing/installing-adt.html) (ADT)
-  * Install the latest version of the **m2e**, **m2e-android**, **m2e-checkstyle** and **PDE** plugins:
-    * Start Eclipse, then select **Help > Install New Software**.
-    * Click **Add**, in the top-right corner.
-    * In the Add Repository dialog that appears, enter "m2e-android" for the Name and the following URL for the Location: `http://rgladwell.github.io/m2e-android/updates`
-    * In the **Available Software** dialog, select the checkbox next to **Android for Maven Eclipse** and click **Next**.
-    * In the next window, you'll see a list of the tools to be downloaded. Click **Next**.
-    * Read and accept the license agreements, then click **Finish**. If you get a security warning saying that the authenticity or validity of the software can't be established, click **OK**.
-    * Install **Checkstyle configuration plugin for M2Eclipse** from the `http://m2e-code-quality.github.io/m2e-code-quality/site/` update site with the same steps as *m2e-android*.
-    * Install **PDE**: work with *All Available Sites* and install **General Purpose Tools -> Eclipse Plug-in Development Environment**.
-    * When the installation completes, restart Eclipse.
 
 ## Getting the sources
 
@@ -29,42 +18,64 @@ Developing an AnnotationProcessor is not something very common, but hopefully we
 git clone git@github.com:YOUR_USERNAME/androidannotations.git
 ```
 
-## Importing in Eclipse
+## Importing into IntelliJ
+  * First make sure the project builds on the command line. Open a terminal in the *AndroidAnnotations* folder inside the repository, then execute `mvn install`.
+  * Go to **File** > **Open** > browse folder the *AndroidAnnotations/pom.xml* file in the repository and double-click it.
+  * Unfortunately, due to an [IntelliJ bug](https://youtrack.jetbrains.com/issue/IDEA-137516), you have to adjust the *AndroidManifest.xml* and *res* folder paths manually. Go to **File** > **Project structure** > **Facets**. For each facet, in the **Structure** tab, change the manifest to point to *src/main/AndroidManifest.xml* inside the module,  and the resources directory to point to *src/main/res* inside the module. In the **Maven** tab, uncheck the *Manifest* and *Resources directory* checkboxes, so IntelliJ will not undo your settings when you reimport the project.
 
-  * Go to **File > Import > General > Existing Projects into Workspace**, click **Browse**, select the **eclipse-dependencies** folder and click **Open**. Click **Finish**.
-  * Go to **File > Import > Maven > Existing Maven Projects**, click **Browse**, select the **AndroidAnnotations** folder and click **Open** then uncheck everything except `androidannotations/pom.xml` and `androidannotations-api/pom.xml`. Click **Finish**.
+## Running the compile-time tests
 
-  * In the **androidannotations** project, right click on **`src/main/eclipse`** and select **Build Path > Use as source folder**.
-  * Right click on the **androidannotations** project, select **Build Path > Add Libraries...**. Select **Plug-in Dependencies**, select **org.eclipse.core.runtime_XXX.jar** and click **Finish**.
+Compile-tests can be found under the *src/test/java* folder of the processor modules. These tests can verify the validation, and also check whether the generated compiles, and contains the expected strings. But does not run the generated code. 
 
-## Running the dev Eclipse instance
-
-  * Go to **Run > Run Configurations...** and double click on **Eclipse Application**. Go to the **Arguments** tab and add `-XX:MaxPermSize=256m` in **VM arguments**. Then click Run.
-
-> Note: I encountered a problem with running Eclipse on a 32bits JVM [with a 64bits Mac](http://ysasaki600.wordpress.com/2009/09/19/week2-tutorial-for-eclipse-wtp/), which was simply solved by adding **-D32** to the VM arguments of the run configuration.
-
-  * This new eclipse is launched on a new workspace.
-
-> Note: you can use a [free JRebel license](https://my.jrebel.com) (free for OSS projects) and use it for automatic class reloading. You need to [install](http://manuals.zeroturnaround.com/jrebel/ide/eclipse.html) the **Eclipse JRebel** plugin and **JRebel m2eclipse**. Then you just need to add `${jrebel_args}` to the VM arguments, and enable JRebel (right click the **androidannotations** project > **JRebel** > **Add JRebel Nature**).
-> You may also start this new Eclipse instance in Debug, put breakpoints in AndroidAnnotations code and benefit from hot code swapping.
-
-## Importing the test project
-
-  * Go to **File > Import > Maven > Existing Maven Projects**, click **Browse**, select the **AndroidAnnotations/functional-test-1-5** folder and click **Open** and then **Finish**.
-  * If you get weird errors about some Android or JDK classes not being found and see `unable to get system library for the project on eclipse ide` when looking at the build path, [check this out](http://stackoverflow.com/a/12613023/703646).
-
-  * The generated classes may not be there yet, so do a **Project > Clean...** to let **AndroidAnnotations** generate them.
-  * A bit of dark magic: if you still have compilation errors on a project, claiming that the generated classes are missing, open the project **Properties > Java compiler > Annotation Processing** and change the name of the Generated source directory. Click Apply, then change it back to **target/generated-sources/annotations** and apply again. You should be good to go, if not, then let us know ;-) .
+* To run these tests, simply open a test class, and in the left side of the editor, click the test marker. You can also debug them in this way, the debugger will hit the breakpoints you put in the processor code.
+* Alternatively, you can right click a package, or the processor module itself in the Project explorer, then select *Run tests in* or *Debug tests in*.
 
 ## Running the functional tests
 
-* Right click on  **functional-test-1-5** and select **Run As > JUnit Test**. Check **Use configuration specific settings**, select **Eclipse JUnit Launcher** and click **OK**.
-* If the test fails to start due to no test cases, go to **Run configurations** -> **JUnit** -> *functional-test-1-5*. Select **Run all test in the selected project** and browse the project by after clicking the **Search** button. In the **Test runner** configuration, choose *JUnit 4*, then **Apply**.
+These tests can be found in the test modules (*xx-test*) under the *src/test/java* folder. These tests verify that the generated code compiles, and also run it then assert the expected runtime behavior.
 
-* The test may take a bit of time to run, because Robolectric has to load tons of classes.
+* Go to **Run** > **Edit configurations**.
+* Click the green button, and add a new *JUnit* configuration.
+* Choose *All in directory* in **Test kind**, then browse for the *src/test/java* folder of the desired module.
+* Under the **Choose classpath of module** spinner, selected the same module.
 
->Notes:
+Now you can run the configuration in the **Run** menu or from the toolbar. If you want, you can create configurations for single packages, classes or even methods. Unfortunately you cannot run the tests right from the editor like the compile-time tests, due to an [IntelliJ bug](https://youtrack.jetbrains.com/issue/IDEA-144779).
 
->To start the tests, just run the previously created Run Configuration
+## Debugging processing in the test projects
 
->To see your changes in the code, you have to restart the 2nd eclipse. We didn't find any better solution, but tell us if you do!
+It is little bit trickier to debug the code generation of the *xx-test* modules, because you have to attach the debugger to the compiler itself.
+
+* Go to **File** > **Settings** > **Build, Execution, Deployment** > **Compiler**. In the *Shared build process VM options* field, enter *-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=5005*, then click **OK**.
+* Go to **Run** > **Edit configurations**. Add a new **Remote** configuration with the green plus button.
+* Go to an annotated class in a test module, change it. Then click **Build** > **Make module**. The compilation will wait for you to attach the debugger.
+* Run the previously created remote configuration. Now you are debugging the processing, and which will stop at breakpoints.
+
+> Note: You may have to run the remote configuration several times, as the compiler will wait when building the other dependent modules. We did not found a way to modify the compiler settings only for the test module, please share it, if you do.
+
+> Note: Do not forget to remove the flags in *Shared build process VM options* if you do not want to debug, because the build will always pause if you hit **Make** (due to *suspend=y*).
+
+
+
+## Adjusting IntelliJ settings for our code style
+
+We require strict rules for coding styles, and this is enforced in the command line build. However it is much more convenient to setup the code formatter instead of fixing it manually after broken builds.
+
+* Install the *Checkstyle IDEA* and *Eclipse Code Formatter* plugins into IntelliJ.
+  * **File** > **Settings** > **Plugins** > **Browse repositories**.
+  * Search for these plugins, select them and install them with the green *Install* button.
+  * Restart IntelliJ.
+* You can adjust the formatter settings to meet with the conventions which AndroidAnnotations uses.
+  * Go to **File** > **Settings** > **Other settings** > **Eclipse Code Formatter**.
+  * Check *Use the Eclipse code formatter*, and browse for the *Eclipse Java Formatter config file*, select *AndroidAnnotations/eclipse-formatter.xml*.
+  * Under the imports section, check **From file** and browse for *AndroidAnnotations/eclipse.importorder*.
+  * We disallow star imports, so you have to disable them:
+    * go to **Editor** > **Code style** > **Java** > **Imports**.
+    * In the `Class count to use import with '*'` and `Names count to use import with '*'` boxes, enter *100000*.
+    * Click **OK**.
+* You can setup the Checkstyle plugin, so the coding style is verified right inside the IDE editor.
+  * Go to **File** > **Settings** > **Other settings** > **Checkstyle**.
+  * Check the *Scan test classes* box.
+  * Hit the green plus button. 
+  * In the opening window, enter *AA* in the *Description* and in the *File* field, browse for the *AndroidAnnotations/checkstyle-checks.xml* file inside the repository, click **Next**.
+  * In the next window, under the *value* field, enter the full path of the *AndroidAnnotations/checkstyle-suppressions.xml* file, and click **Next**.
+  * Check the *Active* checkbox next to your newly added configuration, and click **OK** to close the settings window.

@@ -51,6 +51,10 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@SeekBarProgressChange|SeekBarEvents#seekbarprogresschange]]
 * [[@SeekBarTouchStart|SeekBarEvents#seekbartouchstart-and-seekbartouchstop]]
 * [[@SeekBarTouchStop|SeekBarEvents#seekbartouchstart-and-seekbartouchstop]]
+* [[@KeyDown|KeyEvents]]
+* [[@KeyUp|KeyEvents]]
+* [[@KeyLongPress|KeyEvents]]
+* [[@KeyMultiple|KeyEvents]]
 
 ## Threading
 
@@ -120,6 +124,11 @@ This page contains the list of all the annotations provided by AndroidAnnotation
 * [[@RequiresAuthentication|Rest API#requiresauthentication--setauthentication--sethttpbasicauth]]
 * [[@SetsCookie|Rest API#setscookie]]
 * [[@RequiresCookieInUrl|Rest API#requirescookieinurl]]
+* [[@Path|Rest API#path-annotation]]
+* [[@Field|Rest API#field]]
+* [[@Part|Rest API#part]]
+* [[@Header|Rest API#header--headers]]
+* [[@Headers|Rest API#header--headers]]
 
 ## Typesafe SharedPreferences
 

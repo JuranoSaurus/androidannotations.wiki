@@ -131,6 +131,40 @@ public interface MyRestClient {
 }
 ```
 
+## ResponseErrorHandler
+
+> Since AndroidAnnotations **4.0**
+
+You can also set the `ResponseErrorHandler` of your choice. Just as for `RequestFactory`, you can inject an [`@EBean`](Enhance custom classes) response error handler or a simple response error handler class which has no-argument constructor.
+
+```java
+@EBean
+public class MyResponseErrorHandlerBean implements ResponseErrorHandler {
+    @RootContext
+    Context context;
+
+    // ...
+}
+
+@Rest(converters = { MappingJackson2HttpMessageConverter.class }, responseErrorHandler = MyResponseErrorHandlerBean.class)
+public interface MyRestClient {
+    @Get("/events")
+    EventList getEvents();
+}
+
+public class MyResponseErrorHandler implements ResponseErrorHandler {
+    public MyResponseErrorHandler() {}
+
+    // ...
+}
+
+@Rest(converters = { MappingJackson2HttpMessageConverter.class }, responseErrorHandler = MyResponseErrorHandler.class)
+public interface MyRestClient {
+    @Get("/events")
+    EventList getEvents();
+}
+```
+
 ## Error handler
 
 > Since AndroidAnnotations **3.0**
@@ -201,6 +235,23 @@ public interface MyRestClient {
   // WRONG
   @Get("/events/{year}/{location}")
   EventList getEventsByLocation(String location); // Wrong, "year" must be defined.
+}
+```
+
+### @Path annotation
+
+> Since AndroidAnnotations **4.0**
+
+You can annotate your method parameters with the `@Path` annotation, to explicitly mark them as path variables. You **MUST** add the corresponding placeholder in the URL. You can also set a different URL variable name than the method parameter name, by using the `@Path` annotation parameter.
+```java
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
+public interface MyRestClient {
+
+  @Get("/events/{year}/{location}")
+  EventList getEventsByYearAndLocation(@Path int year, String location);
+
+  @Get("/events/{year}/{location}")
+  EventList getEventsByLocationAndYear(String @Path("location") place, int year);
 }
 ```
 
@@ -319,6 +370,35 @@ data.set("title", title);
 client.setHeader(HttpHeaders.CONTENT_TYPE, MediaType.MULTIPART_FORM_DATA_VALUE);
 
 client.uploadImage(1, data);
+```
+> Note: you can use the [[@Part|Rest-API#Part]] annotation to pass the parts to individual method parameters.
+
+### @Field
+
+> Since AndroidAnnotations **4.0**
+
+This annotation can be used to add a form-encoded parameter to the request from a method parameter. The annotation value should be the name of the form-encoded parameter, if not specified, the method parameter name will be used as the name of the form-encoded parameter. This annotation only can be used with POST requests, hence the method must be annotated with `@Post`. To use this annotation, you must add `FormHttpMessageConverter` to the list of converters.
+```java
+@Rest(rootUrl = "http://myserver", converters = FormHttpMessageConverter.class)
+public interface RestClient {
+
+       @Post("/events/{id}")
+       EventList addEvent(String id, @Field String eventName);
+}
+```
+
+### @Part
+
+> Since AndroidAnnotations **4.0**
+
+This annotation can be used to add a multi-part parameter to the request from a method parameter. The annotation value should be the name of the multi-part parameter, if not specified, the method parameter name will be used as the name of the multi-part parameter. This annotation only can be used with POST requests, hence the method must be annotated with `@Post`. To use this annotation, you must add `FormHttpMessageConverter` to the list of converters. 
+```java
+@Rest(rootUrl = "http://myserver", converters = FormHttpMessageConverter.class)
+public interface RestClient {
+
+       @Post("/events/{id}")
+       EventList addEvent(String id, @Part FileResource image);
+}
 ```
 
 ## @Put
@@ -460,6 +540,30 @@ public interface MyRestClient {
 ```
 
 In this example your code should call `setHeader("myHeader", "My Value")` before calling `getEvent(…)`. AA will is also handle `String getHeader(String name)` method to let you retrieve a specific header's value.
+
+## @Header / Headers
+
+> Since AndroidAnnotations **4.0**
+
+You can add static headers to your requests by annotating them with the `@Headers`. If you just want to add one header, you can use `@Header` instead.
+
+```java
+@Rest(rootUrl = "http://company.com/ajax/services", converters = { MappingJackson2HttpMessageConverter.class })
+public interface MyRestClient {
+  @Get("/events/{id}")
+  @Header(name = "Cache-Control", value = "max-age=640000")
+  Event getEvent(long id);
+
+  @Get("/events/")
+  @Headers({
+          @Header(name = "Cache-Control", value = "max-age=640000"),
+          @Header(name = "keep-alive", value = "360")})
+  Event getEvents();
+  
+  void setHeader(String name, String value);
+  String getHeader(String name);
+ }
+```
 
 ## @RequiresCookie / setCookie / getCookie
 

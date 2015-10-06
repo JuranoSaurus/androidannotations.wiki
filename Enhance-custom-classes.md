@@ -55,7 +55,7 @@ public class MyChildActivity extends MyActivity {
 
 >Since AndroidAnnotations **2.5**
 
-If you want to use a dependency in your code through its API (either a superclass or an interface), you can specify the implementation class as the value parameter of the `@Bean` annotation.
+If you want to use a dependency in your code through its API (either a superclass or an interface), you can specify the implementation class as the value parameter of the `@Bean` annotation. In latter case you must annotate the implementation class and not the interface.
 
 ```java
 @EActivity
